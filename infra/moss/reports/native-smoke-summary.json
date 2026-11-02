@@ -1,0 +1,22 @@
+{
+  "finished_at": "2026-10-18T13:03:46.884384+00:00",
+  "http_health": true,
+  "synthetic_exit": 0,
+  "music_exit": 0,
+  "synthetic": {
+    "parse_status": "valid",
+    "elapsed_seconds": 2.5680847708135843,
+    "audio_duration": 8.0,
+    "chord_count": 5
+  },
+  "music": {
+    "parse_status": "valid",
+    "elapsed_seconds": 0.9560174606740475,
+    "audio_duration": 20.0,
+    "chord_count": 4
+  },
+  "peak_gpu_memory_mib": 19166,
+  "repeat_output_equal": true,
+  "accuracy_validated": false,
+  "synthetic_correct": false
+}

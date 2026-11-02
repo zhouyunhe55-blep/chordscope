@@ -1,0 +1,18 @@
+{
+  "finished_at": "2026-10-18T12:57:48.768522+00:00",
+  "http_health": true,
+  "synthetic_exit": 2,
+  "music_exit": 2,
+  "synthetic": {
+    "parse_status": "failed",
+    "elapsed_seconds": 4.353522922843695,
+    "audio_duration": 8.0,
+    "chord_count": 0
+  },
+  "music": {
+    "parse_status": "failed",
+    "elapsed_seconds": 9.12782190553844,
+    "audio_duration": 20.0,
+    "chord_count": 0
+  }
+}

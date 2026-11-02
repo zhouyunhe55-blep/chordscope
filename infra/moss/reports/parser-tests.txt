@@ -1,0 +1,12 @@
+test_missing_json_label_fails (test_chord_parser.ChordParserTest.test_missing_json_label_fails) ... ok
+test_nonfinite_json_timestamp_rejected (test_chord_parser.ChordParserTest.test_nonfinite_json_timestamp_rejected) ... ok
+test_nonmonotonic_rejected (test_chord_parser.ChordParserTest.test_nonmonotonic_rejected) ... ok
+test_onsets_preserve_unknown_prefix_and_derive_end (test_chord_parser.ChordParserTest.test_onsets_preserve_unknown_prefix_and_derive_end) ... ok
+test_outside_audio_rejected (test_chord_parser.ChordParserTest.test_outside_audio_rejected) ... ok
+test_unrecognized_text_not_silently_dropped (test_chord_parser.ChordParserTest.test_unrecognized_text_not_silently_dropped) ... ok
+test_unsupported_label_keeps_raw_and_marks_unknown (test_chord_parser.ChordParserTest.test_unsupported_label_keeps_raw_and_marks_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

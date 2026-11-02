@@ -1,0 +1,130 @@
+{
+  "schema_version": "0.2",
+  "audio": {
+    "path": "/root/autodl-tmp/chordscope/samples/synthetic-C-Am-F-G.wav",
+    "duration": 8.0
+  },
+  "prompt": "请转录这段音乐的和弦，包含每个和弦的起止时间和名称。",
+  "prompt_version": "native-onset-v1",
+  "elapsed_seconds": 2.5680847708135843,
+  "response": {
+    "text": "[0.46s] Gm\n[1.95s] Cm7\n[3.90s] Dm7\n[5.85s] Ebmaj7",
+    "output_ids": [
+      58,
+      15,
+      13,
+      19,
+      21,
+      82,
+      60,
+      479,
+      76,
+      198,
+      58,
+      16,
+      13,
+      24,
+      20,
+      82,
+      60,
+      356,
+      76,
+      22,
+      198,
+      58,
+      18,
+      13,
+      24,
+      15,
+      82,
+      60,
+      422,
+      76,
+      22,
+      198,
+      58,
+      20,
+      13,
+      23,
+      20,
+      82,
+      60,
+      25570,
+      95195,
+      22,
+      151645
+    ],
+    "meta_info": {
+      "id": "ec05e39af16241afa15594d3ab69a5ba",
+      "finish_reason": {
+        "type": "stop",
+        "matched": 151645
+      },
+      "prompt_tokens": 145,
+      "weight_version": "default",
+      "total_retractions": 0,
+      "completion_tokens": 43,
+      "cached_tokens": 0,
+      "cached_tokens_details": null,
+      "dp_rank": null,
+      "e2e_latency": 2.5625202357769012,
+      "response_sent_to_client_ts": 1792328625.5892901
+    }
+  },
+  "parse_status": "valid",
+  "analysis_status": "partial",
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 0.46,
+      "label": "X",
+      "raw_label": null,
+      "source": "uncovered_prefix",
+      "needs_review": true,
+      "end_source": "first_model_onset"
+    },
+    {
+      "start": 0.46,
+      "end": 1.95,
+      "label": "G:min",
+      "raw_label": "Gm",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "next_model_onset"
+    },
+    {
+      "start": 1.95,
+      "end": 3.9,
+      "label": "C:min7",
+      "raw_label": "Cm7",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "next_model_onset"
+    },
+    {
+      "start": 3.9,
+      "end": 5.85,
+      "label": "D:min7",
+      "raw_label": "Dm7",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "next_model_onset"
+    },
+    {
+      "start": 5.85,
+      "end": 8.0,
+      "label": "Eb:maj7",
+      "raw_label": "Ebmaj7",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "audio_duration"
+    }
+  ],
+  "warnings": [
+    "accuracy_not_evaluated",
+    "ends_derived_from_next_onset_or_audio_end",
+    "leading_unknown_region",
+    "onset_only_output"
+  ],
+  "validation_error": null
+}

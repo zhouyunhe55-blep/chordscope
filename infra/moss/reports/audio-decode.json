@@ -1,0 +1,6 @@
+{
+  "valid": true,
+  "sample_rate": 16000,
+  "samples": 320000,
+  "finite": true
+}

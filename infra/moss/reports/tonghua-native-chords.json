@@ -1,0 +1,106 @@
+{
+  "schema_version": "0.2",
+  "audio": {
+    "path": "/root/autodl-tmp/chordscope/samples/tonghua-20s.wav",
+    "duration": 20.0
+  },
+  "prompt": "请转录这段音乐的和弦，包含每个和弦的起止时间和名称。",
+  "prompt_version": "native-onset-v1",
+  "elapsed_seconds": 0.9560174606740475,
+  "response": {
+    "text": "[0.46s] F#\n[4.09s] B\n[8.17s] F#",
+    "output_ids": [
+      58,
+      15,
+      13,
+      19,
+      21,
+      82,
+      60,
+      434,
+      4956,
+      58,
+      19,
+      13,
+      15,
+      24,
+      82,
+      60,
+      425,
+      198,
+      58,
+      23,
+      13,
+      16,
+      22,
+      82,
+      60,
+      434,
+      2,
+      151645
+    ],
+    "meta_info": {
+      "id": "bb1f6ae42ce444bbb049f119aec53e6f",
+      "finish_reason": {
+        "type": "stop",
+        "matched": 151645
+      },
+      "prompt_tokens": 307,
+      "weight_version": "default",
+      "total_retractions": 0,
+      "completion_tokens": 28,
+      "cached_tokens": 0,
+      "cached_tokens_details": null,
+      "dp_rank": null,
+      "e2e_latency": 0.9491855762898922,
+      "response_sent_to_client_ts": 1792328626.7858522
+    }
+  },
+  "parse_status": "valid",
+  "analysis_status": "partial",
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 0.46,
+      "label": "X",
+      "raw_label": null,
+      "source": "uncovered_prefix",
+      "needs_review": true,
+      "end_source": "first_model_onset"
+    },
+    {
+      "start": 0.46,
+      "end": 4.09,
+      "label": "F#:maj",
+      "raw_label": "F#",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "next_model_onset"
+    },
+    {
+      "start": 4.09,
+      "end": 8.17,
+      "label": "B:maj",
+      "raw_label": "B",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "next_model_onset"
+    },
+    {
+      "start": 8.17,
+      "end": 20.0,
+      "label": "F#:maj",
+      "raw_label": "F#",
+      "source": "moss",
+      "needs_review": true,
+      "end_source": "audio_duration"
+    }
+  ],
+  "warnings": [
+    "accuracy_not_evaluated",
+    "ends_derived_from_next_onset_or_audio_end",
+    "leading_unknown_region",
+    "onset_only_output"
+  ],
+  "validation_error": null
+}

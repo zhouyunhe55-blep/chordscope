@@ -1,0 +1,159 @@
+{
+  "repo_id": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
+  "revision": "fce7f8304e96cc2d3398b8106456cbb2ecec3139",
+  "endpoint": "https://hf-mirror.com",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1760,
+      "lfs": "None"
+    },
+    {
+      "path": "README.md",
+      "size": 19323,
+      "lfs": "None"
+    },
+    {
+      "path": "README_zh.md",
+      "size": 19307,
+      "lfs": "None"
+    },
+    {
+      "path": "added_tokens.json",
+      "size": 801,
+      "lfs": "None"
+    },
+    {
+      "path": "assets/MOSS-Music.png",
+      "size": 1583520,
+      "lfs": {
+        "size": 1583520,
+        "sha256": "af7e90d50967384f1a2b129d1af8d8dcd02ba19d00cdf2b53cab63711f9226ce",
+        "pointer_size": 132
+      }
+    },
+    {
+      "path": "assets/moss-music_img.png",
+      "size": 2015562,
+      "lfs": {
+        "size": 2015562,
+        "sha256": "8f50404c6a31d207213e2c0d9865c37e0b63fb6681295ae45f084f8666b95fba",
+        "pointer_size": 132
+      }
+    },
+    {
+      "path": "assets/music_bench.png",
+      "size": 3350271,
+      "lfs": {
+        "size": 3350271,
+        "sha256": "d13681917bd7d3b61360c22147ab76f2639218835cb717083a6b2a7fc6724bf3",
+        "pointer_size": 132
+      }
+    },
+    {
+      "path": "assets/music_pipeline.png",
+      "size": 2088899,
+      "lfs": {
+        "size": 2088899,
+        "sha256": "1e5358e1e0e16b8452e58a4aad6750bd7f6d1357957c7c2611549cb4d5f5d8a2",
+        "pointer_size": 132
+      }
+    },
+    {
+      "path": "chat_template.jinja",
+      "size": 4116,
+      "lfs": "None"
+    },
+    {
+      "path": "config.json",
+      "size": 2762,
+      "lfs": "None"
+    },
+    {
+      "path": "configuration_moss_music.py",
+      "size": 3587,
+      "lfs": "None"
+    },
+    {
+      "path": "generation_config.json",
+      "size": 120,
+      "lfs": "None"
+    },
+    {
+      "path": "merges.txt",
+      "size": 1671853,
+      "lfs": "None"
+    },
+    {
+      "path": "model-00001-of-00004.safetensors",
+      "size": 4931219872,
+      "lfs": {
+        "size": 4931219872,
+        "sha256": "63edf20789c6fa3bac2fb635a097a927a64237d488ffa29c2e1a946c84490f3f",
+        "pointer_size": 135
+      }
+    },
+    {
+      "path": "model-00002-of-00004.safetensors",
+      "size": 4983069688,
+      "lfs": {
+        "size": 4983069688,
+        "sha256": "b2473dec1d6a648372beaf906d26477f73e271de8f0c8eaa8d5b7147518c666c",
+        "pointer_size": 135
+      }
+    },
+    {
+      "path": "model-00003-of-00004.safetensors",
+      "size": 4999847576,
+      "lfs": {
+        "size": 4999847576,
+        "sha256": "5b00d237df0fc68b5d17504ce02dcdae1a724424042d47d6156c5cf60706f4e6",
+        "pointer_size": 135
+      }
+    },
+    {
+      "path": "model-00004-of-00004.safetensors",
+      "size": 3190899504,
+      "lfs": {
+        "size": 3190899504,
+        "sha256": "e598e7a6d470f4766639abafef01670dff46cda3c636aea64d0801cc26309584",
+        "pointer_size": 135
+      }
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "size": 83741,
+      "lfs": "None"
+    },
+    {
+      "path": "modeling_moss_music.py",
+      "size": 17119,
+      "lfs": "None"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "size": 130,
+      "lfs": "None"
+    },
+    {
+      "path": "processing_moss_music.py",
+      "size": 14984,
+      "lfs": "None"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 613,
+      "lfs": "None"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 6114,
+      "lfs": "None"
+    },
+    {
+      "path": "vocab.json",
+      "size": 3383407,
+      "lfs": "None"
+    }
+  ]
+}

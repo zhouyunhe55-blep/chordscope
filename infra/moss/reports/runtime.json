@@ -1,0 +1,27 @@
+{
+  "python": "3.12.15",
+  "packages": {
+    "torch": "2.9.1",
+    "torchaudio": "2.9.1",
+    "torchcodec": "0.8.0",
+    "transformers": "4.57.1",
+    "sglang": "0.0.0.dev0",
+    "sgl-kernel": "0.3.21",
+    "flashinfer-python": "0.6.4",
+    "nvidia-cudnn-cu12": "9.16.0.29"
+  },
+  "cuda_available": true,
+  "torch_build": "2.9.1+cu128",
+  "torch_cuda": "12.8",
+  "cudnn": 91600,
+  "upstream_commit": "ad107c7ddaa06de168a0dfbc18d3e1e6a40c0e5e",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4080 SUPER",
+    "total_bytes": 33796456448,
+    "capability": [
+      8,
+      9
+    ]
+  },
+  "gpu_matmul_finite": true
+}

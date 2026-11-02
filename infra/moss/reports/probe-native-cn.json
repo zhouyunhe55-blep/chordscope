@@ -1,0 +1,53 @@
+{
+  "prompt": "请转录这段音乐的和弦，包含每个和弦的起止时间和名称。",
+  "elapsed_seconds": 0.7711530067026615,
+  "response": {
+    "text": "[0.46s] F#\n[4.09s] B\n[8.17s] F#",
+    "output_ids": [
+      58,
+      15,
+      13,
+      19,
+      21,
+      82,
+      60,
+      434,
+      4956,
+      58,
+      19,
+      13,
+      15,
+      24,
+      82,
+      60,
+      425,
+      198,
+      58,
+      23,
+      13,
+      16,
+      22,
+      82,
+      60,
+      434,
+      2,
+      151645
+    ],
+    "meta_info": {
+      "id": "e48065beaff84d9f986dc993c3283647",
+      "finish_reason": {
+        "type": "stop",
+        "matched": 151645
+      },
+      "prompt_tokens": 307,
+      "weight_version": "default",
+      "total_retractions": 0,
+      "completion_tokens": 28,
+      "cached_tokens": 283,
+      "cached_tokens_details": null,
+      "dp_rank": null,
+      "e2e_latency": 0.7631975039839745,
+      "response_sent_to_client_ts": 1792328315.3938942
+    }
+  }
+}

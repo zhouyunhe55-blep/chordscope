@@ -1,0 +1,14 @@
+{
+  "id": "877447209fd14421a82cca559f78a319",
+  "asset_id": "8f3f89786bdb4218b4217336f59d4388",
+  "style": "unknown",
+  "status": "succeeded",
+  "error": null,
+  "created": 1793537759.290197,
+  "asset": {
+    "id": "8f3f89786bdb4218b4217336f59d4388",
+    "name": "validation-30s.wav",
+    "duration": 30.0,
+    "created": 1793537759.2812073
+  }
+}
