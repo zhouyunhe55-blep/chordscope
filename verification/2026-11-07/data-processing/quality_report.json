@@ -1,0 +1,134 @@
+{
+  "processing_version": "reference-processing-v1",
+  "input_manifest_sha256": "1aa9016dab2693f8987beafab9a0511af89083bd23ba5e2d970e9738844d5a3b",
+  "input_plan_sha256": "6c7e76a16e043569d0cdc52a4d5c639f22271bb539d647d66e88c85de57513ad",
+  "annotation_sha256": {
+    "prepared/sync/songs/50-almost_like_being_in_love/preferred/annotations/chords.raw.json": "7f3fb396fedc884bdb40f7e061b772a2f8b9628275f148c89dd08ff1f656a0f3",
+    "prepared/sync/songs/51-amazing_grace/preferred/annotations/chords.raw.json": "f1690a0e72fb14ddf49586a1e097b3a27eddf2aea7fac13e353544ef3209d578",
+    "prepared/sync/songs/52-bernies_tune/preferred/annotations/chords.raw.json": "68bc03c81ca7e6e588992154abc50174e258670252207853c1cf07dd37e6abfb",
+    "prepared/sync/songs/53-black_orpheus/preferred/annotations/chords.raw.json": "65ffeaa13d81302b60c8d907b8930bcc10f33cad7acc0ba3a611f1ad251e7fd0",
+    "prepared/sync/songs/54-boplicity/preferred/annotations/chords.raw.json": "2f3d014a4607044d9ea09e0abea54b4561af5e19e7e4792a7120804def260d89",
+    "prepared/sync/songs/55-bye_bye_blackbird/preferred/annotations/chords.raw.json": "3c5bcf88dd3ebef51c065fc012995a3d25d80eb3c1eab2ae84fbd28ff6f0ad73",
+    "prepared/sync/songs/56-ceora/preferred/annotations/chords.raw.json": "a276a4f2f6f4eaccd42db366c8916b03b8dba32f5b48b23c7d059a61384fbc6b",
+    "prepared/sync/songs/57-chega_de_saudade/preferred/annotations/chords.raw.json": "48a468e0f811285bbf5637e5d1bb02a896910e1d3ab0a4e3d48e1c80bbf21f82",
+    "prepared/sync/songs/58-dont_fence_me_in/preferred/annotations/chords.raw.json": "80d4215b05c25c149a7f0f520867c0688ce587d1a1badcd9c10d50c0bd1797d5",
+    "prepared/sync/songs/59-groovin_high/preferred/annotations/chords.raw.json": "6b740bb2359c1bd8d94d284f834a151afa1e2206d87a78de45024c051b6879ca",
+    "prepared/sync/songs/60-in_a_sentimental_mood/preferred/annotations/chords.raw.json": "510a58ed88082f67f55d2bdc1f8b4c2fb39f0a38f5f3dcc250f730222d364432",
+    "prepared/sync/songs/61-invitation/preferred/annotations/chords.raw.json": "c6f4c30668b4295fe10944336c624f9708a603e385de81886adcaa12d4933a41",
+    "prepared/sync/songs/62-it_dont_mean_a_thing/preferred/annotations/chords.raw.json": "7cc0ba9f01c107020f0f3a4285973f013308ddd9568e431622f37f53c72f673b",
+    "prepared/sync/songs/63-la_vie_en_rose/preferred/annotations/chords.raw.json": "cff5ed3738a17c77590b5c8371b52774aaee4d3b301bc243b4dcf461b8de6da6",
+    "prepared/sync/songs/64-love/preferred/annotations/chords.raw.json": "2108fa523f4d911df5e90527a8a7b1e07dd9f249783aa1ad83cec75120a25f4c",
+    "prepared/sync/songs/65-misty/preferred/annotations/chords.raw.json": "18e63f43ed98d1c6bf1afe0dd355713da86ff0aefbde1a77a3aca0730f35b611",
+    "prepared/sync/songs/66-nardis/preferred/annotations/chords.raw.json": "e443f9c41e59981912b883bac3ce802d63fee02bc372ff1064a623c7ff14f48d",
+    "prepared/sync/songs/67-on_green_dolphin_street/preferred/annotations/chords.raw.json": "581067b4232d29a57740f95aafb4fb42582b904588ab22ff26358487e1976484",
+    "prepared/sync/songs/68-on_the_sunny_side_of_the_street/preferred/annotations/chords.raw.json": "f485700db1a4147814df5e899205dcaecf551e65d8663b14c55c7e1dbb208d4c",
+    "prepared/sync/songs/69-one_note_samba/preferred/annotations/chords.raw.json": "208ec19edf2f248620ad0dc913f316943a89b955e1eff6043fe45400fe23da2f",
+    "prepared/sync/songs/70-samba_de_orfeu/preferred/annotations/chords.raw.json": "d1a15df3fdc6a4d20d77765b69b5c74f08040f1ea52b6c781e09c05bdacdcbcf",
+    "prepared/sync/songs/71-some_day_my_prince_will_come/preferred/annotations/chords.raw.json": "7377379a22c6f7b280a9b70388e42d53a3b5d7e1106c0f9575748a8fe6cfba1d",
+    "prepared/sync/songs/72-sway/preferred/annotations/chords.raw.json": "4e7ca9b853b7af0aeea67ae541e55d06173d149a95dd6fb957087d60ab1f9d7c",
+    "prepared/sync/songs/73-triste/preferred/annotations/chords.raw.json": "2a871ac9180a29fbc1f467a33516d75b55387a20df452f9925858ade01172aa5",
+    "prepared/sync/songs/74-waltz_for_debby/preferred/annotations/chords.raw.json": "56e6d31602f2afde7a44f8a32aa694d77d8db4c20846e4a4bce1b4a1f331f4b1",
+    "prepared/sync/songs/75-when_the_saints_go_marching_in/preferred/annotations/chords.raw.json": "06dd06f593dc9e983ad1170106393a2e66fc090bc61d3fa0dce1ae59ce358054"
+  },
+  "recordings": 32,
+  "clips": 371,
+  "quarantined_recordings": 6,
+  "timing_issues": [
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "52-bernies_tune/preferred",
+      "source_row": 214,
+      "reasons": [
+        "out_of_bounds_or_nonpositive"
+      ],
+      "start": 218.376,
+      "end": 218.376
+    },
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "57-chega_de_saudade/preferred",
+      "source_row": 487,
+      "reasons": [
+        "overlap_or_out_of_order"
+      ],
+      "start": 7.125,
+      "end": 7.758
+    },
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "64-love/preferred",
+      "source_row": 178,
+      "reasons": [
+        "overlap_or_out_of_order"
+      ],
+      "start": 328.6955,
+      "end": 329.09025
+    },
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "65-misty/preferred",
+      "source_row": 360,
+      "reasons": [
+        "out_of_bounds_or_nonpositive"
+      ],
+      "start": 804.542,
+      "end": 804.542
+    },
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "67-on_green_dolphin_street/preferred",
+      "source_row": 203,
+      "reasons": [
+        "out_of_bounds_or_nonpositive"
+      ],
+      "start": 246.486,
+      "end": 246.486
+    },
+    {
+      "dataset": "JazzSAMBA-sync",
+      "recording_id": "70-samba_de_orfeu/preferred",
+      "source_row": 331,
+      "reasons": [
+        "out_of_bounds_or_nonpositive"
+      ],
+      "start": 411.070958,
+      "end": 411.070958
+    }
+  ],
+  "missing_reference_recordings": 6,
+  "raw_label_count": 7061,
+  "unique_raw_labels": 142,
+  "unsupported_labels": {
+    "Bb9sus4": 18,
+    "G7sus4": 6,
+    "G9sus4": 6,
+    "C7sus4": 22,
+    "G-(M7)": 6,
+    "A7sus4": 21,
+    "C-(M7)": 18,
+    "F-(M7)": 18,
+    "Eb-(M7)": 7,
+    "F7sus4": 21,
+    "D9sus4": 7,
+    "C6/9": 16,
+    "Db#5": 1
+  },
+  "unsupported_rows": 167,
+  "valid_annotated_seconds": 6506.892167999999,
+  "mapped_seconds": 6356.1590019999985,
+  "mapped_time_fraction": 0.9768348449446749,
+  "pilot_counts": {
+    "rock": 15,
+    "jazz": 15
+  },
+  "pilot_unique_works": {
+    "jazz": 15,
+    "rock": 6
+  },
+  "notes": [
+    "Not human reviewed. No formal evaluation eligibility granted.",
+    "Timing-affected recordings quarantined in full; original rows retained.",
+    "Unsupported labels preserved as raw_label and mapped to X; no chord-tone guessing.",
+    "Pilot uses train or pilot_unassigned only; not an independent test set."
+  ]
+}

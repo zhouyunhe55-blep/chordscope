@@ -41,6 +41,8 @@ Run the data/offline regression suite from the repository root:
 python -m unittest discover -s evaluation -p 'test_*.py' -v
 ```
 
-These eight tests use the Python standard library; actual clip preparation additionally needs `soundfile` and FFmpeg. For the application, use `backend/requirements.txt` and the existing deployment instructions. Server paths in the guides are examples: replace them with your local dataset directory when running on another machine. Keep generated data under the ignored `datasets/` directory.
+These twelve tests use the Python standard library; actual clip preparation additionally needs `soundfile` and FFmpeg. For the application, use `backend/requirements.txt` and the existing deployment instructions. Server paths in the guides are examples: replace them with your local dataset directory when running on another machine. Keep generated data under the ignored `datasets/` directory.
 
 The current pilot contains 26 jazz recordings and six rock candidates, with 371 review windows. Six jazz recordings require timing review; the rock candidates still need manually reviewed chord references. The raw data is ready for engineering work, but formal evaluation references are not complete. No model accuracy or training result is claimed. Full extraction completed with 1,091 archive members (approximately 19.45 GiB); archives and audio are intentionally not uploaded to GitHub.
+
+Reference preparation now includes [annotation processing](docs/ANNOTATION_PROCESSING.md): conservative label conversion, timing quarantine, clip-relative references and a balanced engineering review selection. Run `python evaluation/process_annotations.py --root /path/to/datasets` after preparing the recording and clip manifests. Raw references are retained; generated outputs do not receive automatic human-review approval.
