@@ -4,7 +4,12 @@ ROOT=/root/autodl-tmp/chordscope
 cd "$ROOT"
 exec >> "$ROOT/logs/datasets-supervisor.log" 2>&1
 printf '\n[%s] Starting resumable downloads\n' "$(date -Is)"
-source /etc/network_turbo >/dev/null 2>&1
+# Use direct connections by default; opt in with DATASET_NETWORK=accelerated.
+unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY all_proxy ALL_PROXY
+if [[ "${DATASET_NETWORK:-direct}" == "accelerated" ]]; then
+  source /etc/network_turbo >/dev/null 2>&1
+fi
+printf '[%s] Network route: %s\n' "$(date -Is)" "${DATASET_NETWORK:-direct}"
 trap 'unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY all_proxy ALL_PROXY' EXIT
 /root/miniconda3/envs/chord-api/bin/python application/evaluation/finalize_downloads.py --root "$ROOT/datasets" --progress "$ROOT/application/进度.md" >> logs/datasets-verify.log 2>&1 &
 VERIFY_PID=$!
