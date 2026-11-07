@@ -2,6 +2,12 @@
 
 An English-language chord review workspace for rock and jazz music, built with Next.js, FastAPI, and SQLite. MOSS-Music provides the existing inference adapter; human review works independently of the GPU service.
 
+## Local startup
+
+Run `./start.sh` from the repository root, or double-click `start.command` on macOS. The first run prepares missing dependencies, then starts the frontend at http://127.0.0.1:3000 and the backend at http://127.0.0.1:18000. Press Ctrl+C to stop both services. A GPU is not required for local review; MOSS inference is started separately.
+
+See [Local startup guide](docs/LOCAL_START.md) for prerequisites, ports, environment selection and troubleshooting.
+
 ## Available
 
 - Audio upload and a single-task analysis workflow when MOSS is online.
