@@ -1,0 +1,156 @@
+{
+  "vocabulary_version": "harte-pitchset-family-v1",
+  "feature_version": "fft-chroma-bass-v1",
+  "architecture": "context-mlp-v1",
+  "hidden": 96,
+  "context": 2,
+  "seed": 1738,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_recordings_per_dataset": 3,
+  "max_chunks_per_record": 1,
+  "train_sha256": "66b335db46aa099a93f4fbd3f23045035c8fb26a909f221fd60311405ec911a0",
+  "val_sha256": "aa3dbdaab9c15731034bcf14bcc2f15641c5c40e484ced1d6b8f4f544303631a",
+  "data_metadata_sha256": "ce97f36f8f860d2d80289a45bdca93868d2eb5fe65660a8b1950e17063b3a1f1",
+  "qualities": [
+    "maj",
+    "min",
+    "7",
+    "maj7",
+    "min7",
+    "dim",
+    "dim7",
+    "hdim7",
+    "aug",
+    "sus2",
+    "sus4",
+    "5",
+    "maj6",
+    "min6",
+    "minmaj7"
+  ],
+  "device": "cuda",
+  "implementation_sha256": "046dfe6d6dabd3be45ddb83ade2835e3764bf75b6c78b44efc8179c94d596bcb",
+  "signature": "ba5ee506d5c5a8086bf3307ce7261cd40425799f1aacc1d7fefd191b6d56ca76",
+  "train_records": [
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "50-almost_like_being_in_love/preferred",
+      "group_id": "JazzSAMBA:50-almost_like_being_in_love",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "51-amazing_grace/preferred",
+      "group_id": "JazzSAMBA:51-amazing_grace",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "54-boplicity/preferred",
+      "group_id": "JazzSAMBA:54-boplicity",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P001",
+      "group_id": "RWC-Pop:RWC_P001",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P003",
+      "group_id": "RWC-Pop:RWC_P003",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P004",
+      "group_id": "RWC-Pop:RWC_P004",
+      "style": "popular",
+      "split": "train"
+    }
+  ],
+  "val_records": [
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "60-in_a_sentimental_mood/preferred",
+      "group_id": "JazzSAMBA:60-in_a_sentimental_mood",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P002",
+      "group_id": "RWC-Pop:RWC_P002",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P015",
+      "group_id": "RWC-Pop:RWC_P015",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P017",
+      "group_id": "RWC-Pop:RWC_P017",
+      "style": "popular",
+      "split": "val"
+    }
+  ],
+  "train_frames": 2629,
+  "val_frames": 2027,
+  "test_evaluated": false,
+  "purpose": "engineering smoke test",
+  "note": "No MOSS pseudo-labels. Frame metrics are not formal transcription benchmark scores."
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": "chordscope-training-v1",
+  "vocabulary_version": "harte-pitchset-family-v1",
+  "seed": 1738,
+  "data_root": "/root/autodl-tmp/chordscope/datasets",
+  "qualities": [
+    "maj",
+    "min",
+    "7",
+    "maj7",
+    "min7",
+    "dim",
+    "dim7",
+    "hdim7",
+    "aug",
+    "sus2",
+    "sus4",
+    "5",
+    "maj6",
+    "min6",
+    "minmaj7"
+  ],
+  "split_policy": "JazzSAMBA official; RWC grouped by recording; GuitarSet grouped across style/tempo/key/performer/take by progression family",
+  "source_counts": {
+    "RWC-Pop": {
+      "recordings": 100,
+      "ready": 97,
+      "split_train": 70,
+      "annotated_seconds": 23456.306190475898,
+      "root_supervised_seconds": 23456.306190475898,
+      "family_supervised_seconds": 22968.930999999702,
+      "split_val": 15,
+      "split_test": 15,
+      "quarantined": 3
+    },
+    "GuitarSet": {
+      "recordings": 144,
+      "ready": 143,
+      "split_test": 48,
+      "annotated_seconds": 3954.29730612247,
+      "root_supervised_seconds": 3954.29730612247,
+      "family_supervised_seconds": 3632.872882476426,
+      "split_train": 48,
+      "split_val": 48,
+      "quarantined": 1
+    },
+    "JazzSAMBA": {
+      "recordings": 26,
+      "ready": 20,
+      "split_train": 20,
+      "annotated_seconds": 6506.892168000034,
+      "root_supervised_seconds": 6506.419502000034,
+      "family_supervised_seconds": 6505.911836000034,
+      "quarantined": 6,
+      "split_test": 3,
+      "split_val": 3
+    }
+  },
+  "projection_loss_seconds": {
+    "inversion_preserved_not_trained": 3572.3369255032662,
+    "extensions_or_alterations_projected": 2494.572516632494,
+    "family_masked_missing_defining_tones": 227.41588260694894,
+    "omitted_perfect_fifth": 581.4480325805807,
+    "family_masked_unrepresented_pitchset": 157.3955410390928,
+    "parse_failed": 0.4726660000000038
+  },
+  "warnings": [
+    "RWC-Pop is auxiliary popular music, not rock ground truth.",
+    "Source references reused without new annotation; not claimed locally human reviewed.",
+    "GuitarSet has three progression groups; one per split. This is a strict structural split, not a standard published benchmark.",
+    "Root/family baseline does not predict bass, extensions or omissions; exact pitchsets and source symbols retained.",
+    "Source ID/duration checks do not certify every musical boundary."
+  ]
+}

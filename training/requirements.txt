@@ -1,0 +1,4 @@
+mir_eval==0.8.2
+numpy>=1.26,<3
+soundfile>=0.13,<1
+torch>=2.6,<3

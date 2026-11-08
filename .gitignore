@@ -18,3 +18,5 @@ node_modules/
 *.sqlite
 *.sqlite-*
 /backend/.pytest_cache/
+
+/runs/
