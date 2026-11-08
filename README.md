@@ -52,3 +52,5 @@ Reference preparation now includes [annotation processing](docs/ANNOTATION_PROCE
 [Unified training guide](docs/TRAINING.md) covers RWC-Pop and GuitarSet adapters, JazzSAMBA integration, loss-aware Harte vocabulary conversion, automatic structural checks and quarantine, grouped splits, the shared loader and a resumable root/family MLP baseline. It reuses published labels; no MOSS reannotation is required. Small GPU smoke runs validate engineering behavior, not final recognition quality. The production inference service still uses MOSS until the new baseline has a separately evaluated integration.
 
 [Model serving guide](docs/MODEL_SERVING.md) describes publishing completed best checkpoints, CPU inference on server/Mac, backend engine selection, model provenance and rollback. The lightweight model is integrated as an optional engine; MOSS remains supported.
+
+See [accuracy optimization](docs/OPTIMIZATION.md) for controlled experiments and [product status](docs/PROJECT_STATUS.md) for completed and pending frontend/backend capabilities. New GPU experiments are pending server connectivity; the existing serving artifact is retained.

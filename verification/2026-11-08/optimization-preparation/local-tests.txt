@@ -1,0 +1,22 @@
+test_distribution_metric (test_optimization.OptimizationTests.test_distribution_metric) ... ok
+test_equal_source_and_record_sampling (test_optimization.OptimizationTests.test_equal_source_and_record_sampling) ... ok
+test_expansion_preserves_held_out_bytes (test_optimization.OptimizationTests.test_expansion_preserves_held_out_bytes) ... ok
+test_macro_metrics_not_dominated_by_long_records (test_optimization.OptimizationTests.test_macro_metrics_not_dominated_by_long_records) ... ok
+test_optimization_cpu_train_and_resume (test_optimization.OptimizationTests.test_optimization_cpu_train_and_resume) ... ok
+test_relative_pitch_invariance_and_masks (test_optimization.OptimizationTests.test_relative_pitch_invariance_and_masks) ... ok
+test_terminal_no_chord_recovery_never_clips_chords (test_optimization.OptimizationTests.test_terminal_no_chord_recovery_never_clips_chords) ... ok
+test_zero_span_recovery_is_training_only (test_optimization.OptimizationTests.test_zero_span_recovery_is_training_only) ... ok
+test_incomplete_run_cannot_publish (test_serving.ServingTests.test_incomplete_run_cannot_publish) ... ok
+test_portable_cpu_inference_and_tamper (test_serving.ServingTests.test_portable_cpu_inference_and_tamper) ... ok
+test_root_relative_release (test_serving.ServingTests.test_root_relative_release) ... ok
+test_masks (test_training.LoaderTrainingTests.test_masks) ... ok
+test_real_training_resume_and_hash_guard (test_training.LoaderTrainingTests.test_real_training_resume_and_hash_guard) ... ok
+test_group_split (test_training.VocabularyTests.test_group_split) ... ok
+test_jazz_aliases (test_training.VocabularyTests.test_jazz_aliases) ... ok
+test_semantics_and_loss (test_training.VocabularyTests.test_semantics_and_loss) ... ok
+test_silence_only_trim (test_training.VocabularyTests.test_silence_only_trim) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.655s
+
+OK

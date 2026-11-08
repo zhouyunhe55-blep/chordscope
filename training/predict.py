@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 import torch
-from .train import ChordMLP
+from .models import make_model
 from .vocabulary import VERSION,QUALITIES
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'backend'))
@@ -36,7 +36,7 @@ def load_artifact(directory):
     if type(context)!=int or not 0<=context<=10 or type(hidden)!=int or not 1<=hidden<=1024:raise ValueError('Invalid architecture parameters')
     weights=torch.load(directory/'weights.pt',map_location='cpu',weights_only=True)
     if not all(torch.isfinite(value).all().item() for value in weights.values()):raise ValueError('Non-finite model weights')
-    model=ChordMLP(24*(2*context+1),hidden)
+    model=make_model(manifest,24*(2*context+1))
     model.load_state_dict(weights,strict=True);model.eval()
     return model,manifest
 

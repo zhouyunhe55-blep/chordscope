@@ -5,20 +5,28 @@ import unittest
 import numpy as np
 import soundfile as sf
 import torch
-from training.train import ChordMLP
+from training.models import make_model
 from training.release import publish
 from training.predict import predict,load_artifact
 from training.vocabulary import VERSION,QUALITIES
 
 class ServingTests(unittest.TestCase):
-    def fixture(self,root,complete=True):
+    def fixture(self,root,complete=True,architecture='context-mlp-v1'):
         run=root/'run';run.mkdir()
-        config=dict(architecture='context-mlp-v1',feature_version='fft-chroma-bass-v1',vocabulary_version=VERSION,qualities=QUALITIES,context=2,hidden=96,implementation_sha256='fixture')
-        state=dict(config=config,signature='fixture',best=.5,epoch=1,model=ChordMLP(120).state_dict())
+        config=dict(architecture=architecture,feature_version='fft-chroma-bass-v1',vocabulary_version=VERSION,qualities=QUALITIES,context=2,hidden=96,implementation_sha256='fixture')
+        state=dict(config=config,signature='fixture',best=.5,epoch=1,model=make_model(config,120).state_dict())
         torch.save(state,run/'best.pt')
         (run/'status.json').write_text(json.dumps(dict(state='completed' if complete else 'running')))
         (run/'summary.json').write_text(json.dumps(dict(signature='fixture',best_validation_loss=.5,epochs_completed=2,test_evaluated=False)))
         return run
+
+    def test_root_relative_release(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);publish(self.fixture(root,architecture='root-relative-mlp-v2'),root/'model')
+            audio=root/'audio.wav';sf.write(audio,np.zeros(24000),24000)
+            result=predict(root/'model/current',audio)
+            self.assertEqual(result['duration'],1)
+            self.assertEqual(result['chords'][-1]['end'],1)
 
     def test_incomplete_run_cannot_publish(self):
         with tempfile.TemporaryDirectory() as tmp:

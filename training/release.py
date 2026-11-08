@@ -24,13 +24,14 @@ def publish(run,destination):
         raise ValueError('Checkpoint provenance or vocabulary mismatch')
     if not math.isfinite(state['best']) or abs(state['best']-summary['best_validation_loss'])>1e-7 or state['epoch']>summary['epochs_completed']:
         raise ValueError('Checkpoint metrics mismatch')
-    if config['architecture']!='context-mlp-v1' or config['feature_version']!='fft-chroma-bass-v1':raise ValueError('Unsupported model architecture')
+    if config['architecture'] not in ('context-mlp-v1','root-relative-mlp-v2') or config['feature_version']!='fft-chroma-bass-v1':raise ValueError('Unsupported model architecture')
     destination.mkdir(parents=True,exist_ok=True);releases=destination/'releases';releases.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.release-',dir=destination) as tmp:
         stage=Path(tmp);torch.save(state['model'],stage/'weights.pt')
         checksum=digest(stage/'weights.pt');model_id='lightweight-'+checksum[:16]
         manifest=dict(artifact_version=ARTIFACT_VERSION,model_id=model_id,checkpoint='weights.pt',checkpoint_sha256=checksum,
-                      architecture=config['architecture'],context=config['context'],hidden=config['hidden'],qualities=QUALITIES,
+                      architecture=config['architecture'],context=config['context'],hidden=config['hidden'],dropout=config.get('dropout',.1),qualities=QUALITIES,
+                      selection_metric=summary.get('selection_metric','validation_loss'),selection_score=summary.get('best_selection_score'),
                       feature_version=config['feature_version'],vocabulary_version=VERSION,
                       feature_code_sha256=digest(Path(__file__).resolve().parents[1]/'backend/app/acoustic.py'),
                       training_signature=state['signature'],training_implementation_sha256=config['implementation_sha256'],
