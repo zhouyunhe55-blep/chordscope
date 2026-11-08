@@ -17,7 +17,7 @@ See [Local startup guide](docs/LOCAL_START.md) for prerequisites, ports, environ
 - Immutable original predictions, saved revisions, conflict detection, and review status.
 - JSON, CSV, and LAB exports for the selected version.
 
-Predictions require review. Successful parsing is not evidence of transcription accuracy. The current inference limit is 30 seconds / 50 MB. Training and full-song transcription are deferred.
+Predictions require review. Successful parsing is not evidence of transcription accuracy. The current inference limit is 30 seconds / 50 MB. A lightweight baseline has been trained; independent test evaluation and full-song transcription remain pending.
 
 See [Workspace guide](docs/USAGE.md), [Development progress](进度.md), and [MOSS deployment](infra/moss/README-MOSS.md). Earlier design documents are retained in Chinese for project history.
 
@@ -50,3 +50,5 @@ Reference preparation now includes [annotation processing](docs/ANNOTATION_PROCE
 ## Lightweight chord training
 
 [Unified training guide](docs/TRAINING.md) covers RWC-Pop and GuitarSet adapters, JazzSAMBA integration, loss-aware Harte vocabulary conversion, automatic structural checks and quarantine, grouped splits, the shared loader and a resumable root/family MLP baseline. It reuses published labels; no MOSS reannotation is required. Small GPU smoke runs validate engineering behavior, not final recognition quality. The production inference service still uses MOSS until the new baseline has a separately evaluated integration.
+
+[Model serving guide](docs/MODEL_SERVING.md) describes publishing completed best checkpoints, CPU inference on server/Mac, backend engine selection, model provenance and rollback. The lightweight model is integrated as an optional engine; MOSS remains supported.

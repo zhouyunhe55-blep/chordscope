@@ -15,7 +15,7 @@ def normalize(raw):
         if not re.fullmatch(r'[A-G](?:#|b)?',bass): return None
     aliases={'':'maj','m':'min','m7':'min7','m6':'min6','m9':'min9','m11':'min11','m13':'min13','m7b5':'hdim7','ø7':'hdim7','ø':'hdim7','o7':'dim7'}
     quality=aliases.get(tail,tail)
-    if not re.fullmatch(r'(?:maj|min|dim|aug|hdim|sus2|sus4|add9|5|6|7|9|11|13)(?:6|7|9|11|13)?(?:(?:b|#)(?:5|9|11|13))*',quality): return None
+    if not re.fullmatch(r'(?:minmaj7|maj|min|dim|aug|hdim|sus2|sus4|add9|5|6|7|9|11|13)(?:6|7|9|11|13)?(?:(?:b|#)(?:5|9|11|13))*',quality): return None
     return root+':'+quality+('/'+bass if bass else '')
 
 def validate(chords,duration):

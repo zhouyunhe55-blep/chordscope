@@ -1,6 +1,6 @@
 # Offline experiments and later GPU inference
 
-The data pipeline, clip preparation and metric tests run without a GPU. Model training is still deferred. These utilities do not establish model accuracy.
+The data pipeline, clip preparation and metric tests run without a GPU. A trained lightweight baseline and CPU serving are now available; see TRAINING.md and MODEL_SERVING.md. These utilities do not establish model accuracy.
 
 From the server application directory, use the `chord-api` Conda environment:
 
@@ -37,4 +37,4 @@ python evaluation/score_intervals.py --reference reviewed.json \
 
 The metric is **duration-weighted exact-symbol agreement**, not mir_eval triads/sevenths. Enharmonic equivalence and root/quality reductions are not inferred. Unknown reference `X` intervals are excluded and reported; gaps in reference coverage are reported as unannotated, never fabricated as `N`. Missing prediction coverage counts against agreement and is reported separately. `N` is an explicit supported label. Empty scored reference returns null rather than a misleading zero. All timing inputs must be finite, in range, ordered and non-overlapping.
 
-Before formal experiments: review six flagged jazz recordings, annotate RWC rock candidates, verify genre and license provenance, implement/test the intended vocabulary mapping and style/dataset stratification, and freeze independent evaluation splits. A training implementation and GPU validation remain future work.
+Before formal experiments: review six flagged jazz recordings, annotate RWC rock candidates, verify genre and license provenance, implement/test the intended vocabulary mapping and style/dataset stratification, and freeze independent evaluation splits. The training implementation and initial GPU validation are documented in TRAINING.md; formal held-out evaluation remains pending.

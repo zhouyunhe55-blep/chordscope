@@ -65,7 +65,7 @@ def main():
         if args.package_manager == 'corepack': command.append('pnpm')
         frontend = spawn(command+['dev','--port',str(front)],root/'frontend','frontend.log')
         ready(f'http://127.0.0.1:{front}', frontend, 120)
-        print(f'ChordScope is ready: http://127.0.0.1:{front}\nAPI docs: http://127.0.0.1:{back}/docs\nLogs: {logs}\nMOSS is optional for history and review; start it separately for inference.\nPress Ctrl+C to stop both services.', flush=True)
+        print(f'ChordScope is ready: http://127.0.0.1:{front}\nAPI docs: http://127.0.0.1:{back}/docs\nLogs: {logs}\nInference follows ANALYSIS_ENGINE. Lightweight artifacts use CPU; start MOSS separately when it is selected.\nPress Ctrl+C to stop both services.', flush=True)
         while all(p.poll() is None for p in children): time.sleep(1)
         raise RuntimeError('A service exited; inspect logs/')
     except KeyboardInterrupt:

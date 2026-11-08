@@ -10,10 +10,12 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from .chords import parse, validate, normalize
 from .acoustic import features
+from . import lightweight
 
 DATA=Path(os.getenv('CHORDSCOPE_DATA','/root/autodl-tmp/chordscope/data')).resolve()
 MOSS=os.getenv('MOSS_URL','http://127.0.0.1:30000')
 PROMPT='请转录这段音乐的和弦，包含每个和弦的起止时间和名称。'
+DEFAULT_ENGINE=os.getenv('ANALYSIS_ENGINE','moss')
 MAX_SECONDS=float(os.getenv('MAX_AUDIO_SECONDS','30'))
 
 @contextmanager
@@ -33,11 +35,14 @@ def update(id,**fields):
 
 @asynccontextmanager
 async def lifespan(app):
+    if DEFAULT_ENGINE not in ('moss','lightweight'):raise ValueError('Invalid ANALYSIS_ENGINE')
     DATA.mkdir(parents=True,exist_ok=True)
     with db() as c:
         c.executescript('''CREATE TABLE IF NOT EXISTS assets(id TEXT PRIMARY KEY,name TEXT,duration REAL,path TEXT,created REAL);
         CREATE TABLE IF NOT EXISTS analyses(id TEXT PRIMARY KEY,asset_id TEXT,style TEXT,status TEXT,error TEXT,result TEXT,created REAL);
         CREATE TABLE IF NOT EXISTS versions(id TEXT PRIMARY KEY,analysis_id TEXT,parent_id TEXT,result TEXT,created REAL);''')
+        if 'engine' not in {r[1] for r in c.execute('PRAGMA table_info(analyses)')}:
+            c.execute("ALTER TABLE analyses ADD COLUMN engine TEXT NOT NULL DEFAULT 'moss'")
         c.execute("UPDATE analyses SET status='interrupted',error='api_restarted' WHERE status IN ('pending','running','preprocessing','postprocessing')")
     app.state.busy=False; app.state.tasks=set()
     yield
@@ -53,7 +58,9 @@ async def health():
     try:
         async with httpx.AsyncClient(timeout=3) as c: ready=(await c.get(MOSS+'/health')).is_success
     except httpx.HTTPError: pass
-    return dict(api='ready',model='ready' if ready else 'unavailable',busy=app.state.busy,max_audio_seconds=MAX_SECONDS)
+    light=await lightweight.probe()
+    engines=dict(moss=dict(ready=ready),lightweight={k:v for k,v in light.items() if k!='artifact_dir'})
+    return dict(api='ready',model='ready' if engines[DEFAULT_ENGINE]['ready'] else 'unavailable',engine=DEFAULT_ENGINE,engines=engines,busy=app.state.busy,max_audio_seconds=MAX_SECONDS)
 
 @app.post('/api/assets',status_code=201)
 async def upload(file:UploadFile):
@@ -97,19 +104,28 @@ def audio(id:str): return FileResponse(row('assets',id)['path'],media_type='audi
 class AnalysisInput(BaseModel):
     asset_id:str
     style:Literal['rock','jazz','mixed','unknown']='unknown'
+    engine:Literal['moss','lightweight']|None=None
 
-async def run(id,asset):
+async def run(id,asset,engine='moss',artifact_dir=None):
     # A transport timeout leaves ownership uncertain. Keep busy until service restart.
     uncertain=False
     try:
         update(id,status='running')
-        async with httpx.AsyncClient(timeout=httpx.Timeout(600,connect=5)) as client:
-            r=await client.post(MOSS+'/generate',json=dict(text=PROMPT,audio_data=asset['path'],sampling_params=dict(max_new_tokens=2048,temperature=0)))
-            r.raise_for_status(); response=r.json()
-        (DATA/(id+'.raw.json')).write_text(json.dumps(response,ensure_ascii=False))
-        update(id,status='postprocessing')
-        chords=parse(response.get('text',''),asset['duration'])
-        result=dict(schema_version='1.0',analysis_id=id,asset_id=asset['id'],duration=asset['duration'],prompt_version='native-onset-v1',parser_version='rock-jazz-v1',quality_status='needs_review',warnings=['accuracy_not_evaluated','ends_derived'],chords=chords,raw_text=response.get('text',''))
+        if engine=='lightweight':
+            response=await lightweight.infer(asset['path'],artifact_dir)
+            (DATA/(id+'.raw.json')).write_text(json.dumps(response,ensure_ascii=False))
+            update(id,status='postprocessing')
+            if abs(response['duration']-asset['duration'])>1e-5:raise ValueError('lightweight_duration_mismatch')
+            validate(response['chords'],asset['duration'])
+            result=dict(response,analysis_id=id,asset_id=asset['id'])
+        else:
+            async with httpx.AsyncClient(timeout=httpx.Timeout(600,connect=5)) as client:
+                r=await client.post(MOSS+'/generate',json=dict(text=PROMPT,audio_data=asset['path'],sampling_params=dict(max_new_tokens=2048,temperature=0)))
+                r.raise_for_status(); response=r.json()
+            (DATA/(id+'.raw.json')).write_text(json.dumps(response,ensure_ascii=False))
+            update(id,status='postprocessing')
+            chords=parse(response.get('text',''),asset['duration'])
+            result=dict(schema_version='1.0',analysis_id=id,asset_id=asset['id'],duration=asset['duration'],prompt_version='native-onset-v1',parser_version='rock-jazz-v1',quality_status='needs_review',warnings=['accuracy_not_evaluated','ends_derived'],engine='moss',chords=chords,raw_text=response.get('text',''))
         update(id,status='succeeded',result=json.dumps(result,ensure_ascii=False))
     except asyncio.CancelledError:
         update(id,status='interrupted',error='api_stopped'); raise
@@ -126,16 +142,22 @@ async def create(body:AnalysisInput):
     if app.state.busy: raise HTTPException(409,'analysis_busy')
     app.state.busy=True
     try:
+        engine=body.engine or DEFAULT_ENGINE
+        artifact_dir=None
+        if engine=='lightweight':
+            ready=await lightweight.probe()
+            if not ready['ready']:raise HTTPException(503,'lightweight_model_unavailable')
+            artifact_dir=ready['artifact_dir']
         id=uuid.uuid4().hex
-        with db() as c: c.execute('INSERT INTO analyses VALUES(?,?,?,?,?,?,?)',(id,body.asset_id,body.style,'pending',None,None,time.time()))
-        task=asyncio.create_task(run(id,asset)); app.state.tasks.add(task); task.add_done_callback(app.state.tasks.discard)
-        return dict(id=id,status='pending')
+        with db() as c: c.execute('INSERT INTO analyses(id,asset_id,style,status,error,result,created,engine) VALUES(?,?,?,?,?,?,?,?)',(id,body.asset_id,body.style,'pending',None,None,time.time(),engine))
+        task=asyncio.create_task(run(id,asset,engine,artifact_dir)); app.state.tasks.add(task); task.add_done_callback(app.state.tasks.discard)
+        return dict(id=id,status='pending',engine=engine)
     except BaseException:
         app.state.busy=False; raise
 
 @app.get('/api/analyses')
 def history(limit:int=Query(30,ge=1,le=100),offset:int=Query(0,ge=0)):
-    with db() as c: return [dict(r) for r in c.execute('SELECT a.id,a.asset_id,a.style,a.status,a.error,a.created,s.name,s.duration FROM analyses a JOIN assets s ON a.asset_id=s.id ORDER BY a.created DESC LIMIT ? OFFSET ?',(limit,offset))]
+    with db() as c: return [dict(r) for r in c.execute('SELECT a.id,a.asset_id,a.style,a.engine,a.status,a.error,a.created,s.name,s.duration FROM analyses a JOIN assets s ON a.asset_id=s.id ORDER BY a.created DESC LIMIT ? OFFSET ?',(limit,offset))]
 
 @app.get('/api/analyses/{id}')
 def status(id:str):

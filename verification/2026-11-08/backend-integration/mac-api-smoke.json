@@ -1,0 +1,24 @@
+{
+  "health": {
+    "api": "ready",
+    "model": "ready",
+    "engine": "lightweight",
+    "engines": {
+      "moss": {
+        "ready": false
+      },
+      "lightweight": {
+        "ready": true,
+        "model_id": "lightweight-c404be00a00bd86c",
+        "checkpoint_sha256": "c404be00a00bd86cd5c1c68284d5a6aa13715808a9707bb6f58e9937e407cfa3"
+      }
+    },
+    "busy": false,
+    "max_audio_seconds": 30.0
+  },
+  "analysis_id": "2ec43ed654514eaa9c9f0fb97d34d427",
+  "model_id": "lightweight-c404be00a00bd86c",
+  "duration": 1.0,
+  "chord_intervals": 3,
+  "source": "synthetic CPU integration fixture; no recognition accuracy claim"
+}

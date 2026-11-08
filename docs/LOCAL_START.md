@@ -21,7 +21,7 @@ Install Node.js 20.9+ (or a compatible newer version), pnpm or Corepack, and Pyt
 
 Package downloads or environment creation can take a few minutes. Existing Conda/virtual environments may receive missing Python packages. For isolation, create a project `.venv` before starting, or explicitly set `PYTHON_BIN`.
 
-The launcher starts **local** frontend and backend services. It does not connect to the remote API automatically and does not start, download or train a model. Without the MOSS service, history/review features remain available but new inference is unavailable. Existing server history is not copied into the local database.
+The launcher starts **local** frontend and backend services. It does not connect to the remote API automatically and does not start, download or train a model. Without a configured inference engine, history/review features remain available. A published lightweight model enables CPU inference without MOSS; see MODEL_SERVING.md. Existing server history is not copied into the local database.
 
 ## Optional settings
 

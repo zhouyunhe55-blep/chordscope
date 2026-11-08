@@ -1,0 +1,86 @@
+"""CPU inference worker for immutable, verified lightweight artifacts."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+import soundfile as sf
+import torch
+from .train import ChordMLP
+from .vocabulary import VERSION,QUALITIES
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'backend'))
+from app.acoustic import features,FEATURE_VERSION
+from app.chords import validate
+
+PITCHES=['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B']
+ARTIFACT_VERSION='chordscope-lightweight-v1'
+
+
+def file_hash(path):
+    h=hashlib.sha256()
+    with Path(path).open('rb') as f:
+        for block in iter(lambda:f.read(4*1024**2),b''):h.update(block)
+    return h.hexdigest()
+
+
+def load_artifact(directory):
+    directory=Path(directory).resolve();manifest=json.loads((directory/'manifest.json').read_text())
+    if manifest.get('artifact_version')!=ARTIFACT_VERSION or manifest.get('feature_version')!=FEATURE_VERSION or manifest.get('vocabulary_version')!=VERSION:
+        raise ValueError('Incompatible model artifact')
+    if manifest.get('qualities')!=QUALITIES or manifest.get('checkpoint')!='weights.pt':raise ValueError('Incompatible model vocabulary or checkpoint path')
+    if file_hash(directory/'weights.pt')!=manifest['checkpoint_sha256']:raise ValueError('Model checksum mismatch')
+    feature_code=Path(__file__).resolve().parents[1]/'backend/app/acoustic.py'
+    if file_hash(feature_code)!=manifest['feature_code_sha256']:raise ValueError('Feature implementation changed')
+    context=manifest['context'];hidden=manifest['hidden']
+    if type(context)!=int or not 0<=context<=10 or type(hidden)!=int or not 1<=hidden<=1024:raise ValueError('Invalid architecture parameters')
+    weights=torch.load(directory/'weights.pt',map_location='cpu',weights_only=True)
+    if not all(torch.isfinite(value).all().item() for value in weights.values()):raise ValueError('Non-finite model weights')
+    model=ChordMLP(24*(2*context+1),hidden)
+    model.load_state_dict(weights,strict=True);model.eval()
+    return model,manifest
+
+
+def segments(labels,times,duration):
+    if not labels:raise ValueError('Empty frame predictions')
+    result=[];start=0.0;previous=labels[0]
+    for i,label in enumerate(labels[1:],1):
+        if label!=previous:
+            result.append(dict(start=start,end=float(times[i]),label=previous,raw_label=previous,parse_status='supported',source='lightweight',end_source='frame_grid_100ms',needs_review=True))
+            start=float(times[i]);previous=label
+    result.append(dict(start=start,end=duration,label=previous,raw_label=previous,parse_status='supported',source='lightweight',end_source='frame_grid_100ms',needs_review=True))
+    validate(result,duration)
+    return result
+
+
+def predict(directory,audio):
+    torch.set_num_threads(2)
+    model,manifest=load_artifact(directory)
+    info=sf.info(str(audio))
+    if info.samplerate!=24000 or info.channels!=1 or not 0<info.duration<=30:raise ValueError('Expected mono 24 kHz audio, at most 30 seconds')
+    x,t,duration=features(audio);context=manifest['context']
+    if context:
+        padded=np.pad(x,((context,context),(0,0)),mode='edge')
+        x=np.concatenate([padded[i:i+len(x)] for i in range(2*context+1)],axis=1)
+    with torch.inference_mode():
+        roots,qualities=model(torch.from_numpy(x.astype(np.float32)))
+        roots=roots.argmax(1).tolist();qualities=qualities.argmax(1).tolist()
+    labels=['N' if root==12 else PITCHES[root]+':'+QUALITIES[quality] for root,quality in zip(roots,qualities)]
+    chords=segments(labels,t,duration)
+    return dict(schema_version='1.0',engine='lightweight',duration=duration,quality_status='needs_review',
+                model_id=manifest['model_id'],checkpoint_sha256=manifest['checkpoint_sha256'],training_signature=manifest['training_signature'],
+                parser_version='lightweight-frame-v1',feature_version=FEATURE_VERSION,
+                warnings=['independent_test_not_evaluated','root_family_vocabulary_only','bass_and_extensions_not_predicted','frame_grid_100ms'],
+                chords=chords,raw_text='\n'.join(f"[{c['start']:.3f}s] {c['label']}" for c in chords))
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--artifact',type=Path,required=True);p.add_argument('--audio',type=Path);p.add_argument('--check',action='store_true');a=p.parse_args()
+    if a.check:
+        torch.set_num_threads(2);_,m=load_artifact(a.artifact)
+        print(json.dumps(dict(ready=True,model_id=m['model_id'],checkpoint_sha256=m['checkpoint_sha256'])))
+    else:
+        if not a.audio:p.error('--audio is required unless --check is given')
+        print(json.dumps(predict(a.artifact,a.audio),allow_nan=False))
+
+if __name__=='__main__':main()
