@@ -1,6 +1,5 @@
 """Versioned, loss-aware Harte representation and explicit family projection."""
 import re
-import mir_eval.chord as chord
 
 VERSION = 'harte-pitchset-family-v1'
 IGNORE = -100
@@ -13,6 +12,7 @@ TEMPLATES = {
 
 
 def harte_label(raw, notation='harte'):
+    import mir_eval.chord as chord
     text=raw.strip()
     if text in ('N.C.','N.C','NC'): return 'N'
     if text in ('N','X'): return text
@@ -59,6 +59,7 @@ def harte_label(raw, notation='harte'):
 
 
 def encode(raw, notation='harte'):
+    import mir_eval.chord as chord
     result=dict(raw_label=raw, vocabulary_version=VERSION, root_target=IGNORE,quality_target=IGNORE,
                 root_pc=None,bass_pc=None,relative_intervals=[],canonical_key='X',losses=[])
     if raw.strip()=='X':

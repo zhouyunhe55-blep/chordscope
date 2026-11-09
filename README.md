@@ -54,3 +54,5 @@ Reference preparation now includes [annotation processing](docs/ANNOTATION_PROCE
 [Model serving guide](docs/MODEL_SERVING.md) describes publishing completed best checkpoints, CPU inference on server/Mac, backend engine selection, model provenance and rollback. The lightweight model is integrated as an optional engine; MOSS remains supported.
 
 See [accuracy optimization](docs/OPTIMIZATION.md) for controlled experiments and [product status](docs/PROJECT_STATUS.md) for completed and pending frontend/backend capabilities. New GPU experiments are pending server connectivity; the existing serving artifact is retained.
+
+Mac CPU model setup and latest verification: [MAC_LOCAL_MODEL.md](docs/MAC_LOCAL_MODEL.md).

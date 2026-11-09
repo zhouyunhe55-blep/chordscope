@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-09",
+  "platform": "macOS ARM64",
+  "inference_device": "cpu",
+  "model_id": "lightweight-c404be00a00bd86c",
+  "checkpoint_sha256": "c404be00a00bd86cd5c1c68284d5a6aa13715808a9707bb6f58e9937e407cfa3",
+  "download_verified": true,
+  "server_gpu_available": false,
+  "new_optimized_training_available": false,
+  "frontend_proxy": true,
+  "health": {
+    "api": "ready",
+    "model": "ready",
+    "engine": "lightweight",
+    "engines": {
+      "moss": {
+        "ready": false
+      },
+      "lightweight": {
+        "ready": true,
+        "model_id": "lightweight-c404be00a00bd86c",
+        "checkpoint_sha256": "c404be00a00bd86cd5c1c68284d5a6aa13715808a9707bb6f58e9937e407cfa3"
+      }
+    },
+    "busy": false,
+    "max_audio_seconds": 30.0
+  },
+  "analysis_id": "f679d2a0480e4eafadd86da20c53ad3f",
+  "audio_seconds": 6,
+  "analysis_elapsed_seconds": 1.036,
+  "segments": 2,
+  "checks": {
+    "waveform": {
+      "http_status": 200,
+      "bytes": 4122
+    },
+    "chroma": {
+      "http_status": 200,
+      "bytes": 16071
+    },
+    "audio": {
+      "http_status": 200,
+      "bytes": 288078
+    },
+    "json": {
+      "http_status": 200,
+      "bytes": 1226
+    },
+    "csv": {
+      "http_status": 200,
+      "bytes": 102
+    },
+    "lab": {
+      "http_status": 200,
+      "bytes": 47
+    }
+  },
+  "accuracy_evaluated": false,
+  "fixture": "Synthetic two-chord signal; integration only, not an accuracy measurement."
+}

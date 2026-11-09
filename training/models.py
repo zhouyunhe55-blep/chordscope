@@ -1,7 +1,15 @@
-"""Optional experimental models. The deployed baseline stays unchanged."""
+"""Portable model architectures shared by training and CPU serving."""
 import torch
 from torch import nn
 from .vocabulary import QUALITIES
+
+
+class ChordMLP(nn.Module):
+    def __init__(self,input_size,hidden=96):
+        super().__init__();self.body=nn.Sequential(nn.Linear(input_size,hidden),nn.ReLU(),nn.Dropout(.1),nn.Linear(hidden,hidden),nn.ReLU())
+        self.root=nn.Linear(hidden,13);self.quality=nn.Linear(hidden,len(QUALITIES))
+    def forward(self,x):
+        z=self.body(x);return self.root(z),self.quality(z)
 
 
 def transpose_features(x,root,shifts):
@@ -38,7 +46,6 @@ def make_model(config,input_size=None):
     size=input_size or 24*(2*config['context']+1)
     kind=config['architecture']
     if kind=='context-mlp-v1':
-        from .train import ChordMLP
         model=ChordMLP(size,config.get('hidden',96))
         for layer in model.modules():
             if isinstance(layer,nn.Dropout):layer.p=config.get('dropout',.1)

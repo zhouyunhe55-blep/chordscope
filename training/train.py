@@ -16,14 +16,7 @@ from torch.utils.data import DataLoader
 from .data import UnifiedFrames
 from .vocabulary import QUALITIES,IGNORE,VERSION
 from .adapters import write,digest
-
-
-class ChordMLP(nn.Module):
-    def __init__(self,input_size,hidden=96):
-        super().__init__();self.body=nn.Sequential(nn.Linear(input_size,hidden),nn.ReLU(),nn.Dropout(.1),nn.Linear(hidden,hidden),nn.ReLU())
-        self.root=nn.Linear(hidden,13);self.quality=nn.Linear(hidden,len(QUALITIES))
-    def forward(self,x):
-        z=self.body(x);return self.root(z),self.quality(z)
+from .models import ChordMLP
 
 
 def run_epoch(model,loader,device,optimizer=None):
