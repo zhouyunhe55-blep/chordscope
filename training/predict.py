@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'backend'))
 from app.acoustic import features,FEATURE_VERSION
 from app.chords import validate
+from app.limits import MAX_AUDIO_SECONDS
 
 PITCHES=['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B']
 ARTIFACT_VERSION='chordscope-lightweight-v1'
@@ -53,18 +54,23 @@ def segments(labels,times,duration):
     return result
 
 
-def predict(directory,audio):
+def predict(directory,audio,batch_frames=300):
     torch.set_num_threads(2)
     model,manifest=load_artifact(directory)
     info=sf.info(str(audio))
-    if info.samplerate!=24000 or info.channels!=1 or not 0<info.duration<=30:raise ValueError('Expected mono 24 kHz audio, at most 30 seconds')
+    if info.samplerate!=24000 or info.channels!=1 or not 0<info.duration<=MAX_AUDIO_SECONDS:raise ValueError(f'Expected mono 24 kHz audio, at most {MAX_AUDIO_SECONDS:g} seconds')
     x,t,duration=features(audio);context=manifest['context']
-    if context:
-        padded=np.pad(x,((context,context),(0,0)),mode='edge')
-        x=np.concatenate([padded[i:i+len(x)] for i in range(2*context+1)],axis=1)
+    if type(batch_frames)!=int or batch_frames<1:raise ValueError('Invalid inference batch size')
+    padded=np.pad(x,((context,context),(0,0)),mode='edge') if context else x
+    roots=[];qualities=[]
+    # Global features/context preserve FFT windows and model context across batches.
+    # Only the outer song edges are padded; no artificial 30-second boundaries.
     with torch.inference_mode():
-        roots,qualities=model(torch.from_numpy(x.astype(np.float32)))
-        roots=roots.argmax(1).tolist();qualities=qualities.argmax(1).tolist()
+        for start in range(0,len(x),batch_frames):
+            end=min(start+batch_frames,len(x))
+            batch=np.concatenate([padded[start+i:end+i] for i in range(2*context+1)],axis=1) if context else x[start:end]
+            r,q=model(torch.from_numpy(batch.astype(np.float32)))
+            roots.extend(r.argmax(1).tolist());qualities.extend(q.argmax(1).tolist())
     labels=['N' if root==12 else PITCHES[root]+':'+QUALITIES[quality] for root,quality in zip(roots,qualities)]
     chords=segments(labels,t,duration)
     return dict(schema_version='1.0',engine='lightweight',duration=duration,quality_status='needs_review',

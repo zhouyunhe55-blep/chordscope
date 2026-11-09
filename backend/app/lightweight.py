@@ -49,4 +49,6 @@ async def probe():
 
 
 async def infer(audio,artifact_dir):
-    return await worker(['--artifact',artifact_dir,'--audio',str(audio)],90)
+    import soundfile as sf
+    duration=sf.info(str(audio)).duration
+    return await worker(['--artifact',artifact_dir,'--audio',str(audio)],max(90,min(900,60+duration/2)))

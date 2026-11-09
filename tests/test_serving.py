@@ -28,6 +28,21 @@ class ServingTests(unittest.TestCase):
             self.assertEqual(result['duration'],1)
             self.assertEqual(result['chords'][-1]['end'],1)
 
+    def test_long_audio_batches_match_unbatched_context(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);publish(self.fixture(root),root/'model')
+            audio=root/'song.wav';t=np.arange(round(65.35*24000))/24000
+            signal=.1*np.sin(2*np.pi*np.where(t<30,261.63,np.where(t<60,392,329.63))*t)
+            sf.write(audio,signal,24000)
+            batched=predict(root/'model/current',audio,batch_frames=300)
+            full=predict(root/'model/current',audio,batch_frames=100000)
+            self.assertEqual(batched['chords'],full['chords'])
+            self.assertEqual(batched['duration'],65.35)
+            self.assertEqual(batched['chords'][0]['start'],0)
+            self.assertEqual(batched['chords'][-1]['end'],65.35)
+            for a,b in zip(batched['chords'],batched['chords'][1:]):self.assertEqual(a['end'],b['start'])
+            with self.assertRaisesRegex(ValueError,'batch size'):predict(root/'model/current',audio,batch_frames=0)
+
     def test_incomplete_run_cannot_publish(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

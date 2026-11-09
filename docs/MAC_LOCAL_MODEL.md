@@ -16,7 +16,7 @@ From the project root, run `./start.sh`, or double-click `start.command`. Open h
 
 Ignored root `.env.local` selects `ANALYSIS_ENGINE=lightweight`, the absolute local artifact path in `LIGHTWEIGHT_MODEL_DIR`, and the local Python executable in `LIGHTWEIGHT_PYTHON`. These settings are already installed on this Mac. Do not use the server Python or model paths here.
 
-Upload an audio clip up to 30 seconds / 50 MB. The workflow supports playback, waveform/chroma evidence, chord timeline, review edits and JSON/CSV/LAB export. Results require review: the model predicts roots/no-chord and 15 families, without full jazz extensions or inversions.
+Upload a recording up to 20 minutes / 200 MB with the lightweight engine. Entire recordings are analyzed; see LONG_AUDIO.md. The workflow supports playback, waveform/chroma evidence, chord timeline, review edits and JSON/CSV/LAB export. Results require review: the model predicts roots/no-chord and 15 families, without full jazz extensions or inversions.
 
 For a direct integrity/readiness check:
 

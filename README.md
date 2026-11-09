@@ -17,7 +17,7 @@ See [Local startup guide](docs/LOCAL_START.md) for prerequisites, ports, environ
 - Immutable original predictions, saved revisions, conflict detection, and review status.
 - JSON, CSV, and LAB exports for the selected version.
 
-Predictions require review. Successful parsing is not evidence of transcription accuracy. The current inference limit is 30 seconds / 50 MB. A lightweight baseline has been trained; independent test evaluation and full-song transcription remain pending.
+Predictions require review. Successful parsing is not evidence of transcription accuracy. Local lightweight inference supports full recordings up to 20 minutes / 200 MB by default. MOSS retains its 30-second clip limit. A lightweight baseline has been trained; independent accuracy evaluation remains pending. See [long-audio behavior](docs/LONG_AUDIO.md).
 
 See [Workspace guide](docs/USAGE.md), [Development progress](进度.md), and [MOSS deployment](infra/moss/README-MOSS.md). Earlier design documents are retained in Chinese for project history.
 

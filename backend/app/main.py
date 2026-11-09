@@ -11,12 +11,12 @@ from pydantic import BaseModel
 from .chords import parse, validate, normalize
 from .acoustic import features
 from . import lightweight
+from .limits import MAX_AUDIO_SECONDS as MAX_SECONDS, MAX_UPLOAD_MB
 
 DATA=Path(os.getenv('CHORDSCOPE_DATA','/root/autodl-tmp/chordscope/data')).resolve()
 MOSS=os.getenv('MOSS_URL','http://127.0.0.1:30000')
 PROMPT='请转录这段音乐的和弦，包含每个和弦的起止时间和名称。'
 DEFAULT_ENGINE=os.getenv('ANALYSIS_ENGINE','moss')
-MAX_SECONDS=float(os.getenv('MAX_AUDIO_SECONDS','30'))
 
 @contextmanager
 def db():
@@ -60,7 +60,7 @@ async def health():
     except httpx.HTTPError: pass
     light=await lightweight.probe()
     engines=dict(moss=dict(ready=ready),lightweight={k:v for k,v in light.items() if k!='artifact_dir'})
-    return dict(api='ready',model='ready' if engines[DEFAULT_ENGINE]['ready'] else 'unavailable',engine=DEFAULT_ENGINE,engines=engines,busy=app.state.busy,max_audio_seconds=MAX_SECONDS)
+    return dict(api='ready',model='ready' if engines[DEFAULT_ENGINE]['ready'] else 'unavailable',engine=DEFAULT_ENGINE,engines=engines,busy=app.state.busy,max_audio_seconds=MAX_SECONDS if DEFAULT_ENGINE=='lightweight' else min(30,MAX_SECONDS),max_upload_mb=MAX_UPLOAD_MB)
 
 @app.post('/api/assets',status_code=201)
 async def upload(file:UploadFile):
@@ -69,13 +69,15 @@ async def upload(file:UploadFile):
         with original.open('wb') as out:
             while chunk:=await file.read(1024*1024):
                 size+=len(chunk)
-                if size>50*1024*1024: raise HTTPException(413,'file_too_large')
+                if size>MAX_UPLOAD_MB*1024*1024: raise HTTPException(413,'file_too_large')
                 out.write(chunk)
         # Decode only the first limit+1 seconds to bound work on compressed uploads.
         proc=await asyncio.create_subprocess_exec(os.getenv('FFMPEG_BIN','/root/miniconda3/envs/moss-music/bin/ffmpeg'),'-v','error','-nostdin','-y','-i',str(original),'-t',str(MAX_SECONDS+1),'-vn','-ac','1','-ar','24000',str(audio),stdout=asyncio.subprocess.DEVNULL,stderr=asyncio.subprocess.PIPE)
-        try: _,err=await asyncio.wait_for(proc.communicate(),30)
-        except TimeoutError:
-            proc.kill(); await proc.wait(); raise HTTPException(422,'decode_timeout')
+        try: _,err=await asyncio.wait_for(proc.communicate(),max(30,min(300,MAX_SECONDS/4)))
+        except (TimeoutError,asyncio.CancelledError) as exc:
+            proc.kill(); await proc.wait()
+            if isinstance(exc,asyncio.CancelledError):raise
+            raise HTTPException(422,'decode_timeout')
         if proc.returncode: raise HTTPException(422,'invalid_audio')
         duration=sf.info(audio).duration
         if not 0<duration<=MAX_SECONDS: raise HTTPException(422,'audio_too_long')
@@ -89,14 +91,24 @@ async def upload(file:UploadFile):
 @app.get('/api/assets/{id}/waveform')
 def waveform(id:str):
     import numpy as np
-    data,sr=sf.read(row('assets',id)['path'])
-    peaks=[float(np.max(np.abs(part))) if len(part) else 0 for part in np.array_split(data,240)]
-    return dict(peaks=peaks,duration=len(data)/sr)
+    with sf.SoundFile(row('assets',id)['path']) as audio:
+        frames=len(audio);duration=frames/audio.samplerate;peaks=[]
+        for i in range(240):
+            start=i*frames//240;end=(i+1)*frames//240
+            audio.seek(start);part=audio.read(end-start,dtype='float32')
+            peaks.append(float(np.max(np.abs(part))) if part.size else 0)
+    return dict(peaks=peaks,duration=duration)
 
 @app.get('/api/assets/{id}/chroma')
 def chroma(id:str):
     x,t,d=features(row('assets',id)['path'])
-    return dict(feature_version='fft-chroma-bass-v1',pitch_classes=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],times=t.tolist(),chroma=x[:,:12].tolist(),duration=d,notice='Spectral pitch-class energy, not a chord ground truth.')
+    import numpy as np
+    total=len(t)
+    if total>600:
+        bins=np.array_split(np.arange(total),600)
+        x=np.asarray([x[index].mean(axis=0) for index in bins])
+        t=np.asarray([t[index[0]] for index in bins])
+    return dict(total_frames=total,display_frames=len(t),feature_version='fft-chroma-bass-v1',pitch_classes=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],times=t.tolist(),chroma=x[:,:12].tolist(),duration=d,notice='Spectral pitch-class energy, not a chord ground truth.')
 
 @app.get('/api/assets/{id}/audio')
 def audio(id:str): return FileResponse(row('assets',id)['path'],media_type='audio/wav')
@@ -144,6 +156,8 @@ async def create(body:AnalysisInput):
     try:
         engine=body.engine or DEFAULT_ENGINE
         artifact_dir=None
+        if engine=='moss' and asset['duration']>30:
+            raise HTTPException(422,'moss_short_clip_only_use_lightweight')
         if engine=='lightweight':
             ready=await lightweight.probe()
             if not ready['ready']:raise HTTPException(503,'lightweight_model_unavailable')

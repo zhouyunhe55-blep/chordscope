@@ -55,3 +55,7 @@ The UI identifies the lightweight engine and its root/family limitation. This do
 Backend tests cover engine selection/unavailability, migration, revisions, exports and worker cleanup. Serving tests reject incomplete training runs and tampered weights, then exercise portable CPU inference. A real 30-second RWC-G recording passed the live server API upload/analysis/export workflow. A synthetic one-second clip passed the Mac frontend proxy/CPU workflow; it is a plumbing test, not an accuracy result.
 
 To switch back to MOSS, set `ANALYSIS_ENGINE=moss`, start MOSS separately, and restart the API. To roll back a lightweight version, repoint `current` to a prior verified release. Analyses keep their original model metadata, so changing the active model does not rewrite history. The server database/code were backed up before migration under `backups/pre-lightweight-*`.
+
+## Full recordings
+
+The lightweight engine now supports full recordings up to 20 minutes / 200 MB by default. MOSS remains limited to 30-second clips. See [LONG_AUDIO.md](LONG_AUDIO.md) for context-preserving batched inference, visualization and configuration details.
