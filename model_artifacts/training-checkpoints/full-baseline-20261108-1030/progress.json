@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-11-08T10:39:45.182131",
+  "state": "completed",
+  "phase": "completed",
+  "epochs_completed": 18,
+  "max_epochs": 40,
+  "cached_chunks": 1032,
+  "expected_candidate_chunks": 1033,
+  "latest_validation_loss": 3.193854776764229,
+  "mean_seconds_per_epoch": 23.305216842227512,
+  "max_epochs_remaining_estimate_seconds": 0
+}

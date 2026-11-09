@@ -15,13 +15,13 @@ Open `http://127.0.0.1:3000`. API documentation is at `http://127.0.0.1:18000/do
 Install Node.js 20.9+ (or a compatible newer version), pnpm or Corepack, and Python 3.10+ or Conda before starting. Internet access is needed for missing dependencies. The launcher:
 
 1. Uses `PYTHON_BIN` when set, then an existing project `.venv`, then the Conda environment `chord-api`. If Conda is available without that environment, it creates a Python 3.12 environment in the project `.venv`. Without Conda, it creates a regular Python virtual environment there.
-2. Installs missing backend packages and frontend packages from the pnpm lockfile.
+2. Installs missing backend packages and frontend packages from the pnpm lockfile. If no engine is explicitly configured, selects the Git-versioned CPU artifact in `model_artifacts/lightweight` and installs missing PyTorch inference dependencies.
 3. Locates FFmpeg. If no executable is available, installs the `imageio-ffmpeg` wheel in the selected Python environment and uses its bundled binary.
 4. Checks both ports, starts the backend, waits for readiness, starts the frontend, then waits for the web page to respond.
 
 Package downloads or environment creation can take a few minutes. Existing Conda/virtual environments may receive missing Python packages. For isolation, create a project `.venv` before starting, or explicitly set `PYTHON_BIN`.
 
-The launcher starts **local** frontend and backend services. It does not connect to the remote API automatically and does not start, download or train a model. Without a configured inference engine, history/review features remain available. A published lightweight model enables CPU inference without MOSS; see MODEL_SERVING.md. Existing server history is not copied into the local database.
+The launcher starts **local** frontend and backend services. It does not connect to the remote API automatically or start/train MOSS. A fresh checkout includes the lightweight weights and automatically enables CPU inference without a model download. Explicit environment settings take precedence. Without a ready configured engine, history/review features remain available; see MODEL_SERVING.md. Existing server history is not copied into the local database.
 
 ## Optional settings
 

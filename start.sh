@@ -42,6 +42,18 @@ fi
 if ! "$PY" -c 'import fastapi,uvicorn,httpx,multipart,soundfile,numpy' >/dev/null 2>&1; then
   "$PY" -m pip install -r "$ROOT/backend/requirements.txt"
 fi
+# A clean checkout includes the verified CPU model. Explicit settings take precedence.
+BUNDLED_MODEL="$ROOT/model_artifacts/lightweight"
+if [[ -z "${ANALYSIS_ENGINE:-}" && -f "$BUNDLED_MODEL/manifest.json" ]]; then
+  export ANALYSIS_ENGINE=lightweight
+fi
+if [[ "${ANALYSIS_ENGINE:-}" == lightweight ]]; then
+  export LIGHTWEIGHT_MODEL_DIR="${LIGHTWEIGHT_MODEL_DIR:-$BUNDLED_MODEL}"
+  export LIGHTWEIGHT_PYTHON="${LIGHTWEIGHT_PYTHON:-$PY}"
+  if ! "$LIGHTWEIGHT_PYTHON" -c 'import importlib.util,sys; sys.exit(0 if all(importlib.util.find_spec(x) for x in ("torch","numpy","soundfile")) else 1)' >/dev/null 2>&1; then
+    "$LIGHTWEIGHT_PYTHON" -m pip install -r "$ROOT/training/requirements.txt"
+  fi
+fi
 if [[ -z "${FFMPEG_BIN:-}" ]]; then
   if command -v ffmpeg >/dev/null 2>&1; then FFMPEG_BIN="$(command -v ffmpeg)"
   elif [[ -x /root/miniconda3/envs/moss-music/bin/ffmpeg ]]; then FFMPEG_BIN=/root/miniconda3/envs/moss-music/bin/ffmpeg

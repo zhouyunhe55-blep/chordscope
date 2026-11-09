@@ -12,7 +12,7 @@ python -m training.release \
   --destination /root/autodl-tmp/chordscope/models/chordscope-lightweight
 ```
 
-Publishing requires `status.json` to say completed and matching checkpoint/summary signatures and metrics. It exports the **best** model weights without optimizer state, checks that the CPU architecture can load them, writes a manifest, and atomically updates `current` to an immutable SHA-256 release directory. Original best/last training checkpoints remain unchanged. Keep exported weights outside Git.
+Publishing requires `status.json` to say completed and matching checkpoint/summary signatures and metrics. It exports the **best** model weights without optimizer state, checks that the CPU architecture can load them, writes a manifest, and atomically updates `current` to an immutable SHA-256 release directory. Original best/last training checkpoints remain unchanged. Keep ad-hoc exported releases under ignored `models/`; the verified portable baseline and original training checkpoints are explicitly versioned under `model_artifacts/`.
 
 The manifest records the checkpoint hash, architecture/context, feature/vocabulary versions, feature code hash, training signature, best epoch and limitations. Every worker invocation checks the weights and feature implementation. Changing acoustic features requires compatibility verification and generally retraining; do not simply re-export to bypass the feature hash check.
 
@@ -24,7 +24,7 @@ export LIGHTWEIGHT_MODEL_DIR=/root/autodl-tmp/chordscope/models/chordscope-light
 export LIGHTWEIGHT_PYTHON=/root/miniconda3/envs/moss-music/bin/python
 ```
 
-Start the existing single-worker API using `scripts/start-api.sh`. That server script defaults to the lightweight engine when a published artifact exists; an explicit `ANALYSIS_ENGINE=moss` overrides this. On a fresh checkout without weights, the backend default remains MOSS.
+Start the existing single-worker API using `scripts/start-api.sh`. That server script defaults to the lightweight engine when a published artifact exists; an explicit `ANALYSIS_ENGINE=moss` overrides this. The root local launcher now automatically selects the bundled `model_artifacts/lightweight` CPU model on fresh checkouts unless an engine is explicitly configured. Starting the API directly still requires the engine/model environment settings.
 
 The API environment itself does not need PyTorch: an asynchronous worker uses `LIGHTWEIGHT_PYTHON` in the project root, hides CUDA devices, and performs CPU inference. Worker timeout/cancellation kills its process group. One analysis runs at a time. This is appropriate for the current low-concurrency application, not a production throughput design. Health checks validate the artifact/runtime and cache successful checks for 60 seconds; predictions recheck artifact contents.
 

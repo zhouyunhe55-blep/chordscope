@@ -1,0 +1,142 @@
+{
+  "revision": "fce7f8304e96cc2d3398b8106456cbb2ecec3139",
+  "valid": true,
+  "checks": [
+    {
+      "file": ".gitattributes",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "README.md",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "README_zh.md",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "added_tokens.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "assets/MOSS-Music.png",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "af7e90d50967384f1a2b129d1af8d8dcd02ba19d00cdf2b53cab63711f9226ce",
+      "sha256_ok": true
+    },
+    {
+      "file": "assets/moss-music_img.png",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "8f50404c6a31d207213e2c0d9865c37e0b63fb6681295ae45f084f8666b95fba",
+      "sha256_ok": true
+    },
+    {
+      "file": "assets/music_bench.png",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "d13681917bd7d3b61360c22147ab76f2639218835cb717083a6b2a7fc6724bf3",
+      "sha256_ok": true
+    },
+    {
+      "file": "assets/music_pipeline.png",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "1e5358e1e0e16b8452e58a4aad6750bd7f6d1357957c7c2611549cb4d5f5d8a2",
+      "sha256_ok": true
+    },
+    {
+      "file": "chat_template.jinja",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "config.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "configuration_moss_music.py",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "generation_config.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "merges.txt",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "model-00001-of-00004.safetensors",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "63edf20789c6fa3bac2fb635a097a927a64237d488ffa29c2e1a946c84490f3f",
+      "sha256_ok": true
+    },
+    {
+      "file": "model-00002-of-00004.safetensors",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "b2473dec1d6a648372beaf906d26477f73e271de8f0c8eaa8d5b7147518c666c",
+      "sha256_ok": true
+    },
+    {
+      "file": "model-00003-of-00004.safetensors",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "5b00d237df0fc68b5d17504ce02dcdae1a724424042d47d6156c5cf60706f4e6",
+      "sha256_ok": true
+    },
+    {
+      "file": "model-00004-of-00004.safetensors",
+      "exists": true,
+      "size_ok": true,
+      "sha256": "e598e7a6d470f4766639abafef01670dff46cda3c636aea64d0801cc26309584",
+      "sha256_ok": true
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "modeling_moss_music.py",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "preprocessor_config.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "processing_moss_music.py",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "special_tokens_map.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "tokenizer_config.json",
+      "exists": true,
+      "size_ok": true
+    },
+    {
+      "file": "vocab.json",
+      "exists": true,
+      "size_ok": true
+    }
+  ]
+}

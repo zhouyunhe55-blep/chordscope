@@ -1,0 +1,1409 @@
+{
+  "vocabulary_version": "harte-pitchset-family-v1",
+  "feature_version": "fft-chroma-bass-v1",
+  "architecture": "context-mlp-v1",
+  "hidden": 96,
+  "context": 2,
+  "seed": 1738,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_recordings_per_dataset": 0,
+  "max_chunks_per_record": 0,
+  "train_sha256": "66b335db46aa099a93f4fbd3f23045035c8fb26a909f221fd60311405ec911a0",
+  "val_sha256": "aa3dbdaab9c15731034bcf14bcc2f15641c5c40e484ced1d6b8f4f544303631a",
+  "data_metadata_sha256": "ce97f36f8f860d2d80289a45bdca93868d2eb5fe65660a8b1950e17063b3a1f1",
+  "qualities": [
+    "maj",
+    "min",
+    "7",
+    "maj7",
+    "min7",
+    "dim",
+    "dim7",
+    "hdim7",
+    "aug",
+    "sus2",
+    "sus4",
+    "5",
+    "maj6",
+    "min6",
+    "minmaj7"
+  ],
+  "device": "cuda",
+  "implementation_sha256": "046dfe6d6dabd3be45ddb83ade2835e3764bf75b6c78b44efc8179c94d596bcb",
+  "signature": "dfed23bf8c58d5c25fcd3b27b10ac27ae23b0bb02903121d4b843e3e9f94b4c3",
+  "train_records": [
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P001",
+      "group_id": "RWC-Pop:RWC_P001",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P003",
+      "group_id": "RWC-Pop:RWC_P003",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P004",
+      "group_id": "RWC-Pop:RWC_P004",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P005",
+      "group_id": "RWC-Pop:RWC_P005",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P006",
+      "group_id": "RWC-Pop:RWC_P006",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P009",
+      "group_id": "RWC-Pop:RWC_P009",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P010",
+      "group_id": "RWC-Pop:RWC_P010",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P012",
+      "group_id": "RWC-Pop:RWC_P012",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P014",
+      "group_id": "RWC-Pop:RWC_P014",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P016",
+      "group_id": "RWC-Pop:RWC_P016",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P018",
+      "group_id": "RWC-Pop:RWC_P018",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P019",
+      "group_id": "RWC-Pop:RWC_P019",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P020",
+      "group_id": "RWC-Pop:RWC_P020",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P022",
+      "group_id": "RWC-Pop:RWC_P022",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P023",
+      "group_id": "RWC-Pop:RWC_P023",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P024",
+      "group_id": "RWC-Pop:RWC_P024",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P025",
+      "group_id": "RWC-Pop:RWC_P025",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P026",
+      "group_id": "RWC-Pop:RWC_P026",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P027",
+      "group_id": "RWC-Pop:RWC_P027",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P028",
+      "group_id": "RWC-Pop:RWC_P028",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P030",
+      "group_id": "RWC-Pop:RWC_P030",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P032",
+      "group_id": "RWC-Pop:RWC_P032",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P034",
+      "group_id": "RWC-Pop:RWC_P034",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P035",
+      "group_id": "RWC-Pop:RWC_P035",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P036",
+      "group_id": "RWC-Pop:RWC_P036",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P037",
+      "group_id": "RWC-Pop:RWC_P037",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P038",
+      "group_id": "RWC-Pop:RWC_P038",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P040",
+      "group_id": "RWC-Pop:RWC_P040",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P043",
+      "group_id": "RWC-Pop:RWC_P043",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P045",
+      "group_id": "RWC-Pop:RWC_P045",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P047",
+      "group_id": "RWC-Pop:RWC_P047",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P048",
+      "group_id": "RWC-Pop:RWC_P048",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P049",
+      "group_id": "RWC-Pop:RWC_P049",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P050",
+      "group_id": "RWC-Pop:RWC_P050",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P051",
+      "group_id": "RWC-Pop:RWC_P051",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P052",
+      "group_id": "RWC-Pop:RWC_P052",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P053",
+      "group_id": "RWC-Pop:RWC_P053",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P054",
+      "group_id": "RWC-Pop:RWC_P054",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P055",
+      "group_id": "RWC-Pop:RWC_P055",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P056",
+      "group_id": "RWC-Pop:RWC_P056",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P057",
+      "group_id": "RWC-Pop:RWC_P057",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P058",
+      "group_id": "RWC-Pop:RWC_P058",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P063",
+      "group_id": "RWC-Pop:RWC_P063",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P065",
+      "group_id": "RWC-Pop:RWC_P065",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P066",
+      "group_id": "RWC-Pop:RWC_P066",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P068",
+      "group_id": "RWC-Pop:RWC_P068",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P069",
+      "group_id": "RWC-Pop:RWC_P069",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P070",
+      "group_id": "RWC-Pop:RWC_P070",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P072",
+      "group_id": "RWC-Pop:RWC_P072",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P073",
+      "group_id": "RWC-Pop:RWC_P073",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P074",
+      "group_id": "RWC-Pop:RWC_P074",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P076",
+      "group_id": "RWC-Pop:RWC_P076",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P079",
+      "group_id": "RWC-Pop:RWC_P079",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P080",
+      "group_id": "RWC-Pop:RWC_P080",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P081",
+      "group_id": "RWC-Pop:RWC_P081",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P082",
+      "group_id": "RWC-Pop:RWC_P082",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P083",
+      "group_id": "RWC-Pop:RWC_P083",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P084",
+      "group_id": "RWC-Pop:RWC_P084",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P085",
+      "group_id": "RWC-Pop:RWC_P085",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P087",
+      "group_id": "RWC-Pop:RWC_P087",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P089",
+      "group_id": "RWC-Pop:RWC_P089",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P091",
+      "group_id": "RWC-Pop:RWC_P091",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P094",
+      "group_id": "RWC-Pop:RWC_P094",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P096",
+      "group_id": "RWC-Pop:RWC_P096",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P097",
+      "group_id": "RWC-Pop:RWC_P097",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P098",
+      "group_id": "RWC-Pop:RWC_P098",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P099",
+      "group_id": "RWC-Pop:RWC_P099",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P100",
+      "group_id": "RWC-Pop:RWC_P100",
+      "style": "popular",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz2-110-Bb_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz2-110-Bb_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz2-187-F#_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz2-187-F#_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock2-142-D_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock2-142-D_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock2-85-F_comp",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock2-85-F_solo",
+      "group_id": "GuitarSet:progression:2",
+      "style": "rock",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "50-almost_like_being_in_love/preferred",
+      "group_id": "JazzSAMBA:50-almost_like_being_in_love",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "51-amazing_grace/preferred",
+      "group_id": "JazzSAMBA:51-amazing_grace",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "54-boplicity/preferred",
+      "group_id": "JazzSAMBA:54-boplicity",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "55-bye_bye_blackbird/preferred",
+      "group_id": "JazzSAMBA:55-bye_bye_blackbird",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "56-ceora/preferred",
+      "group_id": "JazzSAMBA:56-ceora",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "58-dont_fence_me_in/preferred",
+      "group_id": "JazzSAMBA:58-dont_fence_me_in",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "59-groovin_high/preferred",
+      "group_id": "JazzSAMBA:59-groovin_high",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "61-invitation/preferred",
+      "group_id": "JazzSAMBA:61-invitation",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "62-it_dont_mean_a_thing/preferred",
+      "group_id": "JazzSAMBA:62-it_dont_mean_a_thing",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "68-on_the_sunny_side_of_the_street/preferred",
+      "group_id": "JazzSAMBA:68-on_the_sunny_side_of_the_street",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "69-one_note_samba/preferred",
+      "group_id": "JazzSAMBA:69-one_note_samba",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "71-some_day_my_prince_will_come/preferred",
+      "group_id": "JazzSAMBA:71-some_day_my_prince_will_come",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "72-sway/preferred",
+      "group_id": "JazzSAMBA:72-sway",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "73-triste/preferred",
+      "group_id": "JazzSAMBA:73-triste",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "74-waltz_for_debby/preferred",
+      "group_id": "JazzSAMBA:74-waltz_for_debby",
+      "style": "jazz",
+      "split": "train"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "75-when_the_saints_go_marching_in/preferred",
+      "group_id": "JazzSAMBA:75-when_the_saints_go_marching_in",
+      "style": "jazz",
+      "split": "train"
+    }
+  ],
+  "val_records": [
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P002",
+      "group_id": "RWC-Pop:RWC_P002",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P015",
+      "group_id": "RWC-Pop:RWC_P015",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P017",
+      "group_id": "RWC-Pop:RWC_P017",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P033",
+      "group_id": "RWC-Pop:RWC_P033",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P042",
+      "group_id": "RWC-Pop:RWC_P042",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P046",
+      "group_id": "RWC-Pop:RWC_P046",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P059",
+      "group_id": "RWC-Pop:RWC_P059",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P060",
+      "group_id": "RWC-Pop:RWC_P060",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P071",
+      "group_id": "RWC-Pop:RWC_P071",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P077",
+      "group_id": "RWC-Pop:RWC_P077",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P078",
+      "group_id": "RWC-Pop:RWC_P078",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P088",
+      "group_id": "RWC-Pop:RWC_P088",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P092",
+      "group_id": "RWC-Pop:RWC_P092",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "RWC-Pop",
+      "recording_id": "RWC_P093",
+      "group_id": "RWC-Pop:RWC_P093",
+      "style": "popular",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "00_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "01_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "02_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "03_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "04_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz3-137-Eb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz3-137-Eb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz3-150-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Jazz3-150-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "jazz",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock3-117-Bb_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock3-117-Bb_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock3-148-C_comp",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "GuitarSet",
+      "recording_id": "05_Rock3-148-C_solo",
+      "group_id": "GuitarSet:progression:3",
+      "style": "rock",
+      "split": "val"
+    },
+    {
+      "dataset": "JazzSAMBA",
+      "recording_id": "60-in_a_sentimental_mood/preferred",
+      "group_id": "JazzSAMBA:60-in_a_sentimental_mood",
+      "style": "jazz",
+      "split": "val"
+    }
+  ],
+  "train_frames": 229765,
+  "val_frames": 53315,
+  "test_evaluated": false,
+  "purpose": "source-supervised baseline",
+  "note": "No MOSS pseudo-labels. Frame metrics are not formal transcription benchmark scores."
+}

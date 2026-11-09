@@ -1,58 +1,87 @@
 # ChordScope
 
-An English-language chord review workspace for rock and jazz music, built with Next.js, FastAPI, and SQLite. MOSS-Music provides the existing inference adapter; human review works independently of the GPU service.
+An English-language music analysis portfolio for **rock and jazz**, built with Next.js and a Python/FastAPI backend. Upload a recording, inspect its predicted chords alongside playback and acoustic evidence, correct intervals, and export a reviewed version.
 
-## Local startup
+The repository includes the trained **lightweight CPU model**, all four lightweight training checkpoints and their metadata. The portfolio runs on a Mac without a GPU or a connection to the training server.
 
-Run `./start.sh` from the repository root, or double-click `start.command` on macOS. The first run prepares missing dependencies, then starts the frontend at http://127.0.0.1:3000 and the backend at http://127.0.0.1:18000. Press Ctrl+C to stop both services. A GPU is not required for local review; MOSS inference is started separately.
+## Quick start
 
-See [Local startup guide](docs/LOCAL_START.md) for prerequisites, ports, environment selection and troubleshooting.
-
-## Available
-
-- Audio upload and a single-task analysis workflow when MOSS is online.
-- Waveform playback and synchronized chord navigation.
-- CPU-based chroma evidence for existing recordings.
-- Chord label and boundary editing, interval splitting and merging.
-- Immutable original predictions, saved revisions, conflict detection, and review status.
-- JSON, CSV, and LAB exports for the selected version.
-
-Predictions require review. Successful parsing is not evidence of transcription accuracy. Local lightweight inference supports full recordings up to 20 minutes / 200 MB by default. MOSS retains its 30-second clip limit. A lightweight baseline has been trained; independent accuracy evaluation remains pending. See [long-audio behavior](docs/LONG_AUDIO.md).
-
-See [Workspace guide](docs/USAGE.md), [Development progress](进度.md), and [MOSS deployment](infra/moss/README-MOSS.md). Earlier design documents are retained in Chinese for project history.
-
-Model weights, dataset archives, uploaded audio, caches, and credentials are excluded from the repository. The development API is bound to loopback and is accessed through an SSH tunnel; it is not a public multi-user service.
-
-## Dataset and offline experiment tools
-
-The CPU data pipeline is available locally and on the server. See [Data preparation](docs/DATA_PREPARATION.md) for archive extraction, provenance and pilot manifests, and [Offline experiments](docs/OFFLINE_EXPERIMENTS.md) for clip preparation, model integration and scoring.
-
-| Tool | Purpose |
-| --- | --- |
-| `evaluation/prepare_data.py` | Verify extraction prerequisites, extract archives, record hashes and audio metadata, preserve raw references and official jazz splits |
-| `evaluation/plan_clips.py` | Plan review windows while preserving recording identity and split |
-| `evaluation/prepare_clips.py` | Decode bounded 24 kHz mono clips with validated cache reuse |
-| `evaluation/run_benchmark.py` | Record a dry-run plan, or explicitly send serial requests to a separately running MOSS service |
-| `evaluation/score_intervals.py` | Score reviewed canonical intervals using duration-weighted exact-symbol agreement and coverage |
-
-Run the data/offline regression suite from the repository root:
+Install Node.js 20.9+, pnpm (or Corepack), and a compatible Python 3.10+ installation or Conda. Python 3.12 is recommended for a new Conda environment. Initial dependency downloads require internet access.
 
 ```bash
-python -m unittest discover -s evaluation -p 'test_*.py' -v
+git clone https://github.com/zhouyunhe55-blep/aimusic.git
+cd aimusic
+python3 scripts/verify-model-artifacts.py
+./start.sh
 ```
 
-These twelve tests use the Python standard library; actual clip preparation additionally needs `soundfile` and FFmpeg. For the application, use `backend/requirements.txt` and the existing deployment instructions. Server paths in the guides are examples: replace them with your local dataset directory when running on another machine. Keep generated data under the ignored `datasets/` directory.
+On macOS, double-clicking `start.command` also starts both services. Open [the workspace](http://127.0.0.1:3000/); API documentation is at [localhost:18000/docs](http://127.0.0.1:18000/docs). Press Ctrl+C in the launcher terminal to stop services. Initial dependency installation and frontend compilation may take several minutes.
 
-The current pilot contains 26 jazz recordings and six rock candidates, with 371 review windows. Six jazz recordings require timing review; the rock candidates still need manually reviewed chord references. The raw data is ready for engineering work, but formal evaluation references are not complete. No model accuracy or training result is claimed. Full extraction completed with 1,091 archive members (approximately 19.45 GiB); archives and audio are intentionally not uploaded to GitHub.
+With no explicit configuration, the launcher selects `model_artifacts/lightweight`, installs missing backend/inference dependencies and locates FFmpeg. It uses a project virtual environment or the configured Conda environment; see [startup details](docs/LOCAL_START.md). Optional `.env.local` settings override the automatic choices; start from [.env.example](.env.example). The app binds to loopback and is intended for single-user local use.
 
-Reference preparation now includes [annotation processing](docs/ANNOTATION_PROCESSING.md): conservative label conversion, timing quarantine, clip-relative references and a balanced engineering review selection. Run `python evaluation/process_annotations.py --root /path/to/datasets` after preparing the recording and clip manifests. Raw references are retained; generated outputs do not receive automatic human-review approval.
+## Current functionality
 
-## Lightweight chord training
+- Full-recording CPU chord analysis: **20 minutes / 200 MB** by default, with contiguous timestamps through the end of the recording.
+- Playback, waveform, pitch-class/chroma evidence, a chord timeline and click-to-seek navigation.
+- Chord label/interval edits, split/merge actions, immutable original predictions and saved revisions.
+- JSON, CSV and LAB exports of the selected result version.
+- Engine provenance, artifact verification and a separate MOSS inference adapter.
+- Published-label dataset adapters, unified vocabulary with preserved raw labels, quarantine, grouped train/validation/test splits, training and optimization scripts.
 
-[Unified training guide](docs/TRAINING.md) covers RWC-Pop and GuitarSet adapters, JazzSAMBA integration, loss-aware Harte vocabulary conversion, automatic structural checks and quarantine, grouped splits, the shared loader and a resumable root/family MLP baseline. It reuses published labels; no MOSS reannotation is required. Small GPU smoke runs validate engineering behavior, not final recognition quality. The production inference service still uses MOSS until the new baseline has a separately evaluated integration.
+**VexFlow/staff notation is postponed and is not implemented in this version.** A frontend engine comparison screen and training dashboard also remain pending. MOSS has a separate 30-second clip limit and needs a separately started GPU service. The default Mac workflow uses the bundled lightweight model.
 
-[Model serving guide](docs/MODEL_SERVING.md) describes publishing completed best checkpoints, CPU inference on server/Mac, backend engine selection, model provenance and rollback. The lightweight model is integrated as an optional engine; MOSS remains supported.
+## Included models
 
-See [accuracy optimization](docs/OPTIMIZATION.md) for controlled experiments and [product status](docs/PROJECT_STATUS.md) for completed and pending frontend/backend capabilities. New GPU experiments are pending server connectivity; the existing serving artifact is retained.
+| Files | Purpose |
+| --- | --- |
+| `model_artifacts/lightweight/weights.pt` | Portable best-model inference weights, approximately 96 KiB |
+| `model_artifacts/lightweight/manifest.json` | Architecture, vocabulary, feature hash, checkpoint identity and limitations |
+| `model_artifacts/training-checkpoints/full-baseline-20261108-1030/{best,last}.pt` | Both full-data training checkpoints |
+| `model_artifacts/training-checkpoints/lightweight-smoke-v1/{best,last}.pt` | Both engineering smoke-training checkpoints |
+| `model_artifacts/checksums.json` | Sizes/SHA-256 hashes for 15 bundled artifact and metadata files |
 
-Mac CPU model setup and latest verification: [MAC_LOCAL_MODEL.md](docs/MAC_LOCAL_MODEL.md).
+The formal lightweight baseline completed 18 epochs and selected epoch 10 by validation loss (3.1484). It predicts roots/no-chord and 15 chord families. Full bass/inversions and jazz extensions are not predicted by its heads. The independent test set has **not** been evaluated. The proposed optimization experiments have not yet run; no improved accuracy is claimed.
+
+All project-trained lightweight weight/checkpoint files are ordinary Git files. The separate third-party [MOSS-Music-8B-Instruct](https://huggingface.co/OpenMOSS-Team/MOSS-Music-8B-Instruct) base weights are obtained through the included deployment downloader, not bundled in Git. See [model inventory](model_artifacts/README.md). Audio datasets, uploaded songs, local databases, credentials, installed dependencies and caches are not included.
+
+## Architecture
+
+```text
+Browser → Next.js (English UI, /api proxy)
+                   ↓
+          FastAPI (one analysis at a time)
+             ├─ SQLite: assets, analyses, revisions
+             ├─ FFmpeg: normalized 24 kHz mono audio
+             ├─ CPU worker: verified lightweight model
+             └─ Optional external MOSS GPU service
+```
+
+The backend uses filesystem storage and SQLite. Redis/RQ is not required. CPU inference preserves global acoustic features and model context while processing bounded batches; visualization is downsampled separately. See [full-recording behavior](docs/LONG_AUDIO.md).
+
+## Documentation
+
+| Guide | Contents |
+| --- | --- |
+| [Project guide](docs/PROJECT_GUIDE.md) | Setup, usage, folder structure, data/training path, validation and current limits |
+| [Local startup](docs/LOCAL_START.md) | Python/Conda selection, ports and troubleshooting |
+| [Mac model setup](docs/MAC_LOCAL_MODEL.md) | CPU integration and verification |
+| [Model serving](docs/MODEL_SERVING.md) | Publishing, artifact verification and rollback |
+| [Unified training](docs/TRAINING.md) | Dataset adapters, vocabulary, splits and training |
+| [Optimization](docs/OPTIMIZATION.md) | Prepared controlled experiments and metric interpretation |
+| [Product status](docs/PROJECT_STATUS.md) | Implemented and pending frontend/backend capabilities |
+| [Progress](进度.md) | Dated implementation and validation history |
+| [MOSS deployment](infra/moss/README-MOSS.md) | Optional upstream GPU environment and download scripts |
+
+Earlier Chinese design documents remain for project history; the application UI and current project guide are English. Historical plans and pilot counts may differ from the latest status.
+
+## Verification
+
+```bash
+python3 scripts/verify-model-artifacts.py
+.venv/bin/python -m training.predict --artifact model_artifacts/lightweight --check
+# Backend tests need FFmpeg; set FFMPEG_BIN if ffmpeg is not on PATH.
+PYTHONPATH=backend .venv/bin/python -m pytest backend/tests -q
+.venv/bin/python -m unittest discover -s tests -p 'test_serving.py' -v
+```
+
+Latest full-recording verification: 20 backend tests, four CPU serving tests and frontend TypeScript checks passed. A 180.25-second / ~66 MiB synthetic upload passed the actual frontend proxy, CPU inference, visual evidence endpoints and all exports with complete coverage. These checks establish engineering behavior, not musical recognition accuracy. Evidence is under `verification/2026-11-09/`.

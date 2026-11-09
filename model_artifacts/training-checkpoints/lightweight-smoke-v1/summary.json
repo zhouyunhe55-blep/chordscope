@@ -1,0 +1,12 @@
+{
+  "epochs_completed": 6,
+  "best_validation_loss": 4.180688445528561,
+  "train_frames": 2629,
+  "val_frames": 2027,
+  "elapsed_seconds": 0.36849716305732727,
+  "device": "cuda",
+  "test_evaluated": false,
+  "signature": "ba5ee506d5c5a8086bf3307ce7261cd40425799f1aacc1d7fefd191b6d56ca76",
+  "best_checkpoint": "/root/autodl-tmp/chordscope/reports/lightweight-smoke-v1/best.pt",
+  "last_checkpoint": "/root/autodl-tmp/chordscope/reports/lightweight-smoke-v1/last.pt"
+}

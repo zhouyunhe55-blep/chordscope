@@ -1,0 +1,29 @@
+{
+  "updated_at": 1794102313.147489,
+  "files": [
+    {
+      "file": "JazzSAMBA-catalog.zip",
+      "state": "verified",
+      "expected_bytes": 13811,
+      "logical_size_bytes": 13811,
+      "allocated_bytes": 16384,
+      "checksum": "md5:94acdb0fd6cc31b3a967d4d6867badb2"
+    },
+    {
+      "file": "JazzSAMBA-sync.zip",
+      "state": "verified",
+      "expected_bytes": 6027545598,
+      "logical_size_bytes": 6027545598,
+      "allocated_bytes": 6027546624,
+      "checksum": "md5:8221aad4e7afccf13b10a54bd0ee590f"
+    },
+    {
+      "file": "RWC-CGJPR.zip",
+      "state": "verified",
+      "expected_bytes": 13418904710,
+      "logical_size_bytes": 13418904710,
+      "allocated_bytes": 13418905600,
+      "checksum": "md5:272309ed06121e6ed2ac5c8f55664baa"
+    }
+  ]
+}

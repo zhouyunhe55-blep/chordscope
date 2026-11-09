@@ -1,0 +1,83 @@
+{
+  "format_version": 1,
+  "artifacts": [
+    {
+      "path": "model_artifacts/lightweight/manifest.json",
+      "bytes": 1245,
+      "sha256": "7fbe73044dc7aaaa0acf811f86e2833df3b0bae80a67a30fe43b579c7bd2de88"
+    },
+    {
+      "path": "model_artifacts/lightweight/weights.pt",
+      "bytes": 97741,
+      "sha256": "c404be00a00bd86cd5c1c68284d5a6aa13715808a9707bb6f58e9937e407cfa3"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/best.pt",
+      "bytes": 312511,
+      "sha256": "98793f55c061cadc9f6887c3b49323fa6f0aa3d09e314960ad8e55374b9a6b45"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/history.json",
+      "bytes": 38022,
+      "sha256": "366138ebb112bfb5ee9aeb183831d544f99c716bcd16881a649bef30a400a03b"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/last.pt",
+      "bytes": 318911,
+      "sha256": "5946d7b7cb1a7245c7bd2ed1f751f121f2aaa6b57c29f17234acbaa05ab04530"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/launch.json",
+      "bytes": 842,
+      "sha256": "b7b93b979bf4f573b9457e6b8a5facd1bb7a5d48f23f37925428485dc1d3cf91"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/progress.json",
+      "bytes": 345,
+      "sha256": "b2794fb385b40fa63813fc7dbfe7504c7d821ffdb65d3dedde296e40c87fad6b"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/run.json",
+      "bytes": 34916,
+      "sha256": "04e7eea450735926072cdf34f246c60a65ede5f2a4f0bca79249fdedfc6ea739"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/status.json",
+      "bytes": 613,
+      "sha256": "d0938716327e53e581184ab89069df9e92193d3f444a7f7f2f4c92dc8ad4bf4b"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/full-baseline-20261108-1030/summary.json",
+      "bytes": 486,
+      "sha256": "d2f8fb547c343ea7a04aafc0ffee2fcd54c1735c8b69441a6ff956f88bb8506f"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/lightweight-smoke-v1/best.pt",
+      "bytes": 307711,
+      "sha256": "48f8f3a8f895feb5f6256bf2e1f7c5e954b3d67885d7c7af57ad5e5fb426f270"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/lightweight-smoke-v1/history.json",
+      "bytes": 12296,
+      "sha256": "52ebbcd3bee8130c22313e54dfedd7b77d4545dbe538ed54900dfacade0ae9c6"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/lightweight-smoke-v1/last.pt",
+      "bytes": 309503,
+      "sha256": "f901c1d6e98b8ecf07226d0d159b2823d4fc2464113a86833875a7cd1f922285"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/lightweight-smoke-v1/run.json",
+      "bytes": 4033,
+      "sha256": "8d379b8368ce763a03a99cd4ffc0b6a3a3444266da4e833fcdc5b61d9522a3bc"
+    },
+    {
+      "path": "model_artifacts/training-checkpoints/lightweight-smoke-v1/summary.json",
+      "bytes": 469,
+      "sha256": "14e1141613dce64562c51ee469e7b45f55a2029b2f6d2dfd5935b86444357155"
+    }
+  ],
+  "moss_original_weights_included": false,
+  "moss_source": "https://huggingface.co/OpenMOSS-Team/MOSS-Music-8B-Instruct",
+  "note": "Includes all four project-trained lightweight checkpoints and the portable serving artifact. MOSS is a separate upstream model; use the deployment downloader."
+}

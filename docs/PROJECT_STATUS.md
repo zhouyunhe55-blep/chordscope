@@ -12,6 +12,8 @@ The current product is an English, single-user music review workspace. The core 
 | Interval/label editing, immutable originals and revisions | Available |
 | JSON/CSV/LAB selected-version export | Available |
 | Backend engine selection and model provenance | Available |
+| Bundled CPU weights and four training checkpoints | Included in Git under model_artifacts; hashes verified |
+| VexFlow staff notation | Postponed at user request; not implemented |
 | Frontend engine selector and model comparison | Not implemented; uses configured default |
 | Full-song lightweight analysis | Available; global features/context, bounded inference batches, continuous merged intervals. MOSS: 30-second clips only |
 | Dataset reference import/from-scratch annotation UI | Not implemented |
