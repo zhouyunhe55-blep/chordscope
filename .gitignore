@@ -23,3 +23,17 @@ node_modules/
 
 # Generated TypeScript incremental cache
 *.tsbuildinfo
+
+/vendor/
+
+# Local package caches and generated browser agent guidance
+.pnpm-store/
+.pytest_cache/
+/frontend/AGENTS.md
+# Private local integration outputs (audio and user recordings)
+/verification/real-song/
+/verification/chordformer/
+/verification/gpu/
+/verification/windows-local/
+/verification/*.png
+/verification/*.json

@@ -6,6 +6,12 @@ EVENT = re.compile(r'^\[(\d+(?:\.\d+)?)\s*s\]\s+(.+?)\s*$')
 def normalize(raw):
     raw = raw.strip()
     if raw in ('X','N'): return raw
+    if ':' in raw:
+        try:
+            import mir_eval.chord
+            mir_eval.chord.encode(raw)
+            return raw
+        except (ValueError,KeyError,mir_eval.chord.InvalidChordException):pass
     m=ROOT.fullmatch(raw)
     if not m: return None
     root,tail=m.groups(); tail=tail.lstrip(':')

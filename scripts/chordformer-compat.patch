@@ -1,0 +1,26 @@
+diff --git a/confor_head16.py b/confor_head16.py
+index 22b04d1..0d8c4ff 100644
+--- a/confor_head16.py
++++ b/confor_head16.py
+@@ -10,7 +10,7 @@ from complex_chord import Chord,ChordTypeLimit,shift_complex_chord_array_list,co
+     TriadTypes,SeventhTypes,NinthTypes,EleventhTypes,ThirteenthTypes,complex_chord_chop_list
+ from train_eval_test_split import get_train_set_ids,get_test_set_ids,get_val_set_ids
+ 
+-def set_specific_gpu(gpu_index=5):
++def set_specific_gpu(gpu_index=0):
+     if torch.cuda.is_available():
+         total_gpus = torch.cuda.device_count()
+         if gpu_index < total_gpus:
+diff --git a/mir/nn/train.py b/mir/nn/train.py
+index 4e76995..825ce06 100644
+--- a/mir/nn/train.py
++++ b/mir/nn/train.py
+@@ -65,7 +65,7 @@ class NetworkInterface:
+         self.best_val_loss=np.inf
+         self.best_epoch_dist=0
+         if(os.path.exists(save_path)):
+-            state_dict=torch.load(save_path,map_location='cuda' if self.net.use_gpu else 'cpu')
++            state_dict=torch.load(save_path,weights_only=False,map_location='cuda' if self.net.use_gpu else 'cpu')
+             # The following codes are for torch 4.0 compatibility
+             # new_state_dict={}
+             # for key in state_dict['net']:

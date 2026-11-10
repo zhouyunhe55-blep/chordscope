@@ -1,0 +1,22 @@
+{
+  "model_id": "chordformer-fivefold",
+  "source": "https://github.com/mwaseemrandhawa/ChordFormer",
+  "source_commit": "77bec5136503c406e34f223f2c9b013f24c80862",
+  "weights_commit": "3da11c078c802b3f5a2ff0f6f8ec184a41537844",
+  "weight_hashes": {
+    "chordformer_head16(1.0,1.0)_s0.best.sdict": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "chordformer_head16(1.0,1.0)_s1.best.sdict": "c6072f4237bc64472bb0efc5e6ced5a8e76b15fd5a171d6b250fe88029d6647d",
+    "chordformer_head16(1.0,1.0)_s2.best.sdict": "239a96e76da24c0d654739d2657e1f8341dd649cb052ce90437b4b22a8ff6e51",
+    "chordformer_head16(1.0,1.0)_s3.best.sdict": "0e04b933293ad7cb6895c91a63aa6940832adb46a1b895e77afd3d837a24af1b",
+    "chordformer_head16(1.0,1.0)_s4.best.sdict": "e46e18ff3f2b3f8bef8446b744f4b544d4e6d98cf937ae2b98d42bb22b3da906"
+  },
+  "decoder": "HMM full vocabulary",
+  "attention": "1200 frames core, 100 frames context each side",
+  "compatibility_patch": "scripts/chordformer-compat.patch",
+  "device": "cuda:0",
+  "limitations": [
+    "bounded attention differs from whole-song attention",
+    "no user-recording accuracy claim",
+    "generated voicings are not note transcription"
+  ]
+}

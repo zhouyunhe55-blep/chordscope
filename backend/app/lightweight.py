@@ -16,18 +16,20 @@ def settings():
     return (Path(directory).resolve() if directory else None,(os.getenv('LIGHTWEIGHT_PYTHON') or sys.executable))
 
 
-async def worker(arguments,timeout):
+async def worker(arguments,timeout,module="training.predict"):
     _,python=settings()
-    env=os.environ.copy();env['CUDA_VISIBLE_DEVICES']='';env['OMP_NUM_THREADS']='2'
-    process=await asyncio.create_subprocess_exec(python,'-m','training.predict',*arguments,cwd=ROOT,env=env,
-                                                stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE,start_new_session=True)
+    env=os.environ.copy();env['OMP_NUM_THREADS']='2'
+    process=await asyncio.create_subprocess_exec(python,'-m',module,*arguments,cwd=ROOT,env=env,
+                                                stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE,start_new_session=os.name!='nt')
     try:
         stdout,stderr=await asyncio.wait_for(process.communicate(),timeout)
         if process.returncode:raise RuntimeError('lightweight_worker_failed: '+stderr.decode(errors='replace')[-250:])
         return json.loads(stdout)
     except BaseException:
         if process.returncode is None:
-            try:os.killpg(process.pid,signal.SIGKILL)
+            try:
+                if os.name=='nt':process.kill()
+                else:os.killpg(process.pid,signal.SIGKILL)
             except ProcessLookupError:pass
             await process.wait()
         raise

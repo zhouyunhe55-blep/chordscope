@@ -70,13 +70,14 @@ def test_legacy_database_migrates(tmp_path,monkeypatch):
 def test_local_worker_timeout_is_killed(tmp_path,monkeypatch):
     from app import lightweight
     marker=tmp_path/'pid'
-    executable=tmp_path/'fake-python'
-    executable.write_text('#!/bin/sh\nprintf \'%s\' "$$" > '+shlex.quote(str(marker))+'\nexec sleep 30\n')
-    executable.chmod(0o755)
-    monkeypatch.setattr(lightweight,'settings',lambda:(None,str(executable)))
+    executable=tmp_path/'fake_worker.py'
+    executable.write_text('import os,time\nfrom pathlib import Path\nPath('+repr(str(marker))+').write_text(str(os.getpid()))\ntime.sleep(30)\n')
+    monkeypatch.setattr(lightweight,'settings',lambda:(None,sys.executable))
     real_spawn=asyncio.create_subprocess_exec
+    spawned=[]
     async def spawn_started(*args,**kwargs):
-        process=await real_spawn(*args,**kwargs)
+        process=await real_spawn(sys.executable,str(executable),**kwargs)
+        spawned.append(process)
         for _ in range(250):
             if marker.exists():return process
             await asyncio.sleep(.02)
@@ -84,5 +85,4 @@ def test_local_worker_timeout_is_killed(tmp_path,monkeypatch):
         raise AssertionError('Fixture worker did not start')
     monkeypatch.setattr(lightweight.asyncio,'create_subprocess_exec',spawn_started)
     with pytest.raises(TimeoutError):asyncio.run(lightweight.worker([],timeout=.1))
-    pid=int(marker.read_text())
-    with pytest.raises(ProcessLookupError):os.kill(pid,0)
+    assert spawned[0].returncode is not None

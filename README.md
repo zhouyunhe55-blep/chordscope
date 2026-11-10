@@ -4,6 +4,22 @@ An English-language music analysis portfolio for **rock and jazz**, built with N
 
 The repository includes the trained **lightweight CPU model**, all four lightweight training checkpoints and their metadata. The portfolio runs on a Mac without a GPU or a connection to the training server.
 
+## Windows GPU workflow
+
+The Windows launcher now uses **ChordFormer** by default. Uploads can automatically run full-recording chord analysis, Demucs vocal/instrumental separation and per-stem ChordFormer analysis on CUDA. History groups tracks by original upload. Instrumental tracks show suggested guitar fingerings; vocal tracks show generated SATB-style arrangements. These displays are suggestions derived from chord labels, not transcription of performed guitar fingerings, four sung voices or precise rhythms.
+
+```powershell
+conda create --prefix .\.venv python=3.12 pip -y
+.\.venv\python.exe -m pip install -r backend/requirements.gpu.lock.txt
+.\.venv\python.exe scripts/setup_chordformer.py
+cd frontend
+pnpm install --frozen-lockfile
+cd ..
+.\start.ps1
+```
+
+Install Git, Node.js 20.9+ and pnpm first. CUDA inference requires a compatible NVIDIA GPU/driver. The setup downloads pinned third-party source and five verified checkpoints; model weights, environments, caches and uploaded recordings are not added to Git. Demucs caches its weights on first use. Review upstream license/attribution terms before redistributing third-party assets. See [Windows instructions](docs/WINDOWS_LOCAL.md) and [model provenance](model_artifacts/chordformer/manifest.json).
+
 ## Quick start
 
 Install Node.js 20.9+, pnpm (or Corepack), and a compatible Python 3.10+ installation or Conda. Python 3.12 is recommended for a new Conda environment. Initial dependency downloads require internet access.
@@ -28,7 +44,7 @@ With no explicit configuration, the launcher selects `model_artifacts/lightweigh
 - Engine provenance, artifact verification and a separate MOSS inference adapter.
 - Published-label dataset adapters, unified vocabulary with preserved raw labels, quarantine, grouped train/validation/test splits, training and optimization scripts.
 
-**VexFlow/staff notation is postponed and is not implemented in this version.** A frontend engine comparison screen and training dashboard also remain pending. MOSS has a separate 30-second clip limit and needs a separately started GPU service. The default Mac workflow uses the bundled lightweight model.
+**The Windows workflow now includes VexFlow notation, guitar diagrams and suggested four-part arrangements.** A frontend engine comparison screen and training dashboard also remain pending. MOSS has a separate 30-second clip limit and needs a separately started GPU service. The default Mac workflow uses the bundled lightweight model.
 
 ## Included models
 

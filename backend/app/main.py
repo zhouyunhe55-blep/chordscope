@@ -10,7 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from .chords import parse, validate, normalize
 from .acoustic import features
-from . import lightweight
+from . import lightweight, chordformer
 from .limits import MAX_AUDIO_SECONDS as MAX_SECONDS, MAX_UPLOAD_MB
 
 DATA=Path(os.getenv('CHORDSCOPE_DATA','/root/autodl-tmp/chordscope/data')).resolve()
@@ -35,16 +35,18 @@ def update(id,**fields):
 
 @asynccontextmanager
 async def lifespan(app):
-    if DEFAULT_ENGINE not in ('moss','lightweight'):raise ValueError('Invalid ANALYSIS_ENGINE')
+    if DEFAULT_ENGINE not in ('moss','lightweight','chordformer'):raise ValueError('Invalid ANALYSIS_ENGINE')
     DATA.mkdir(parents=True,exist_ok=True)
     with db() as c:
         c.executescript('''CREATE TABLE IF NOT EXISTS assets(id TEXT PRIMARY KEY,name TEXT,duration REAL,path TEXT,created REAL);
         CREATE TABLE IF NOT EXISTS analyses(id TEXT PRIMARY KEY,asset_id TEXT,style TEXT,status TEXT,error TEXT,result TEXT,created REAL);
-        CREATE TABLE IF NOT EXISTS versions(id TEXT PRIMARY KEY,analysis_id TEXT,parent_id TEXT,result TEXT,created REAL);''')
+        CREATE TABLE IF NOT EXISTS versions(id TEXT PRIMARY KEY,analysis_id TEXT,parent_id TEXT,result TEXT,created REAL);
+        CREATE TABLE IF NOT EXISTS separations(id TEXT PRIMARY KEY,asset_id TEXT,status TEXT,error TEXT,result TEXT,created REAL);''')
         if 'engine' not in {r[1] for r in c.execute('PRAGMA table_info(analyses)')}:
             c.execute("ALTER TABLE analyses ADD COLUMN engine TEXT NOT NULL DEFAULT 'moss'")
         c.execute("UPDATE analyses SET status='interrupted',error='api_restarted' WHERE status IN ('pending','running','preprocessing','postprocessing')")
-    app.state.busy=False; app.state.tasks=set()
+    with db() as c:c.execute("UPDATE separations SET status='interrupted',error='api_restarted' WHERE status IN ('pending','running')")
+    app.state.busy=False; app.state.tasks=set();app.state.separation_tasks={}
     yield
     for task in app.state.tasks: task.cancel()
     await asyncio.gather(*app.state.tasks,return_exceptions=True)
@@ -58,9 +60,10 @@ async def health():
     try:
         async with httpx.AsyncClient(timeout=3) as c: ready=(await c.get(MOSS+'/health')).is_success
     except httpx.HTTPError: pass
-    light=await lightweight.probe()
-    engines=dict(moss=dict(ready=ready),lightweight={k:v for k,v in light.items() if k!='artifact_dir'})
-    return dict(api='ready',model='ready' if engines[DEFAULT_ENGINE]['ready'] else 'unavailable',engine=DEFAULT_ENGINE,engines=engines,busy=app.state.busy,max_audio_seconds=MAX_SECONDS if DEFAULT_ENGINE=='lightweight' else min(30,MAX_SECONDS),max_upload_mb=MAX_UPLOAD_MB)
+    light=await lightweight.probe() if DEFAULT_ENGINE!='chordformer' else dict(ready=False,reason='not_selected')
+    former=await chordformer.probe() if DEFAULT_ENGINE=='chordformer' else dict(ready=False,reason='not_selected')
+    engines=dict(moss=dict(ready=ready),lightweight={k:v for k,v in light.items() if k!='artifact_dir'},chordformer={k:v for k,v in former.items() if k!='artifact_dir'})
+    return dict(api='ready',model='ready' if engines[DEFAULT_ENGINE]['ready'] else 'unavailable',engine=DEFAULT_ENGINE,engines=engines,busy=app.state.busy,max_audio_seconds=MAX_SECONDS if DEFAULT_ENGINE in ('lightweight','chordformer') else min(30,MAX_SECONDS),max_upload_mb=MAX_UPLOAD_MB)
 
 @app.post('/api/assets',status_code=201)
 async def upload(file:UploadFile):
@@ -81,10 +84,18 @@ async def upload(file:UploadFile):
         if proc.returncode: raise HTTPException(422,'invalid_audio')
         duration=sf.info(audio).duration
         if not 0<duration<=MAX_SECONDS: raise HTTPException(422,'audio_too_long')
+        source=DATA/(id+'.source.wav')
+        proc=await asyncio.create_subprocess_exec(os.getenv('FFMPEG_BIN','ffmpeg'),'-v','error','-nostdin','-y','-i',str(original),'-t',str(duration),'-vn','-ac','2','-ar','44100',str(source),stdout=asyncio.subprocess.DEVNULL,stderr=asyncio.subprocess.PIPE)
+        try: _,err=await asyncio.wait_for(proc.communicate(),max(30,min(300,MAX_SECONDS/4)))
+        except BaseException:
+            if proc.returncode is None:proc.kill();await proc.wait()
+            source.unlink(missing_ok=True);raise
+        if proc.returncode:
+            source.unlink(missing_ok=True);raise HTTPException(422,'source_decode_failed')
         with db() as c: c.execute('INSERT INTO assets VALUES(?,?,?,?,?)',(id,Path(file.filename or 'audio').name,duration,str(audio),time.time()))
         return dict(id=id,name=file.filename,duration=duration,audio_url=f'/api/assets/{id}/audio')
     except BaseException:
-        audio.unlink(missing_ok=True); raise
+        audio.unlink(missing_ok=True); (DATA/(id+'.source.wav')).unlink(missing_ok=True); raise
     finally:
         original.unlink(missing_ok=True); await file.close()
 
@@ -116,15 +127,17 @@ def audio(id:str): return FileResponse(row('assets',id)['path'],media_type='audi
 class AnalysisInput(BaseModel):
     asset_id:str
     style:Literal['rock','jazz','mixed','unknown']='unknown'
-    engine:Literal['moss','lightweight']|None=None
+    engine:Literal['moss','lightweight','chordformer']|None=None
+    separate_tracks:bool=False
 
-async def run(id,asset,engine='moss',artifact_dir=None):
+async def run(id,asset,engine='moss',artifact_dir=None,separate_tracks=False):
     # A transport timeout leaves ownership uncertain. Keep busy until service restart.
-    uncertain=False
+    uncertain=False;handoff=False
     try:
         update(id,status='running')
-        if engine=='lightweight':
-            response=await lightweight.infer(asset['path'],artifact_dir)
+        if engine in ('lightweight','chordformer'):
+            adapter=chordformer if engine=='chordformer' else lightweight
+            response=await adapter.infer(asset['path'],artifact_dir)
             (DATA/(id+'.raw.json')).write_text(json.dumps(response,ensure_ascii=False))
             update(id,status='postprocessing')
             if abs(response['duration']-asset['duration'])>1e-5:raise ValueError('lightweight_duration_mismatch')
@@ -138,6 +151,14 @@ async def run(id,asset,engine='moss',artifact_dir=None):
             update(id,status='postprocessing')
             chords=parse(response.get('text',''),asset['duration'])
             result=dict(schema_version='1.0',analysis_id=id,asset_id=asset['id'],duration=asset['duration'],prompt_version='native-onset-v1',parser_version='rock-jazz-v1',quality_status='needs_review',warnings=['accuracy_not_evaluated','ends_derived'],engine='moss',chords=chords,raw_text=response.get('text',''))
+        if separate_tracks:
+            # Transfer the single GPU slot to the separation task before exposing success.
+            app.state.busy=False
+            try:
+                job=await app.state.start_separation(SeparationInput(asset_id=asset['id']))
+                result['separation_job_id']=job['id'];handoff=True
+            except Exception as exc:
+                result['separation_error']=str(getattr(exc,'detail',exc))[:500]
         update(id,status='succeeded',result=json.dumps(result,ensure_ascii=False))
     except asyncio.CancelledError:
         update(id,status='interrupted',error='api_stopped'); raise
@@ -146,7 +167,7 @@ async def run(id,asset,engine='moss',artifact_dir=None):
     except Exception as e:
         update(id,status='failed',error=type(e).__name__+': '+str(e)[:250])
     finally:
-        if not uncertain: app.state.busy=False
+        if not uncertain and not handoff: app.state.busy=False
 
 @app.post('/api/analyses',status_code=202)
 async def create(body:AnalysisInput):
@@ -158,20 +179,28 @@ async def create(body:AnalysisInput):
         artifact_dir=None
         if engine=='moss' and asset['duration']>30:
             raise HTTPException(422,'moss_short_clip_only_use_lightweight')
-        if engine=='lightweight':
-            ready=await lightweight.probe()
-            if not ready['ready']:raise HTTPException(503,'lightweight_model_unavailable')
+        if engine in ('lightweight','chordformer'):
+            adapter=chordformer if engine=='chordformer' else lightweight
+            ready=await adapter.probe()
+            if not ready['ready']:raise HTTPException(503,engine+'_model_unavailable')
             artifact_dir=ready['artifact_dir']
         id=uuid.uuid4().hex
         with db() as c: c.execute('INSERT INTO analyses(id,asset_id,style,status,error,result,created,engine) VALUES(?,?,?,?,?,?,?,?)',(id,body.asset_id,body.style,'pending',None,None,time.time(),engine))
-        task=asyncio.create_task(run(id,asset,engine,artifact_dir)); app.state.tasks.add(task); task.add_done_callback(app.state.tasks.discard)
+        task=asyncio.create_task(run(id,asset,engine,artifact_dir,body.separate_tracks)); app.state.tasks.add(task); task.add_done_callback(app.state.tasks.discard)
         return dict(id=id,status='pending',engine=engine)
     except BaseException:
         app.state.busy=False; raise
 
 @app.get('/api/analyses')
 def history(limit:int=Query(30,ge=1,le=100),offset:int=Query(0,ge=0)):
-    with db() as c: return [dict(r) for r in c.execute('SELECT a.id,a.asset_id,a.style,a.engine,a.status,a.error,a.created,s.name,s.duration FROM analyses a JOIN assets s ON a.asset_id=s.id ORDER BY a.created DESC LIMIT ? OFFSET ?',(limit,offset))]
+    with db() as c:
+        return [dict(r) for r in c.execute("""SELECT a.id,a.asset_id,a.style,a.engine,a.status,a.error,a.created,s.name,s.duration,
+            COALESCE(p.id,s.id) AS root_asset_id, COALESCE(p.name,s.name) AS recording_name,
+            COALESCE(p.created,s.created) AS recording_created,
+            COALESCE(json_extract(CASE WHEN json_valid(a.result) THEN a.result ELSE '{}' END,'$.source_track'),'original') AS track
+            FROM analyses a JOIN assets s ON a.asset_id=s.id
+            LEFT JOIN assets p ON p.id=json_extract(CASE WHEN json_valid(a.result) THEN a.result ELSE '{}' END,'$.parent_asset_id')
+            ORDER BY a.created DESC,a.id DESC LIMIT ? OFFSET ?""",(limit,offset))]
 
 @app.get('/api/analyses/{id}')
 def status(id:str):
@@ -232,3 +261,10 @@ def export(id:str,format:Literal['json','csv','lab']='json',version_id:str|None=
         for x in r['chords']: w.writerow([x[k] for k in ['start','end','label','raw_label','parse_status']])
         content=out.getvalue(); mime='text/csv'
     return Response(content,media_type=mime,headers={'Content-Disposition':f'attachment; filename="{id}.{format}"'})
+
+
+from .stems import register, SeparationInput
+register(app)
+
+from .rhythm import register as register_rhythm
+register_rhythm(app)

@@ -8,6 +8,12 @@ importers:
 
   .:
     dependencies:
+      '@vexflow-fonts/academico':
+        specifier: ^1.0.1
+        version: 1.0.1
+      '@vexflow-fonts/bravura':
+        specifier: ^1.0.2
+        version: 1.0.2
       next:
         specifier: ^16.0.0
         version: 16.4.3(@types/node@22.20.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -17,6 +23,9 @@ importers:
       react-dom:
         specifier: ^19.2.0
         version: 19.3.1(react@19.3.1)
+      vexflow:
+        specifier: 5.0.0
+        version: 5.0.0
     devDependencies:
       '@types/node':
         specifier: ^22.0.0
@@ -267,6 +276,12 @@ packages:
   '@types/react@19.3.0':
     resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
 
+  '@vexflow-fonts/academico@1.0.1':
+    resolution: {integrity: sha512-Cy7oM8MQdQpBmylNfUCEEKh1RhjRGaokIKy0pu6DsdI+dSdqHreXUX66X7MDvJxgiQkSP2dOJG6TCETTclP1UQ==}
+
+  '@vexflow-fonts/bravura@1.0.2':
+    resolution: {integrity: sha512-n3KC5hpv1CEoZCbMJ43WeUq71cIIycOUlWe2RU5OOIIKrQ9V8n0KV8v/oX/MDHokTXvUyTo4vJ2dsoMyMBeg4w==}
+
   baseline-browser-mapping@2.11.34:
     resolution: {integrity: sha512-Aqr8mA1kIvyJ3UY5YAY7ib8LSo1DmDMbMnVqGPtsKW1LxaFQFwn9Eb3yvq2fUKJsRvaXjnAV7R5osqETapzNiA==}
     engines: {node: '>=6.0.0'}
@@ -371,6 +386,9 @@ packages:
 
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+
+  vexflow@5.0.0:
+    resolution: {integrity: sha512-rjB7TV4ygKE5Fl3W5OlG+0dHv22CFufUJdMG6oNgvcn0zp34u+sOboZsadQXnF1O3tZ3myXThaUIaLkJlpNM2Q==}
 
 snapshots:
 
@@ -528,6 +546,10 @@ snapshots:
     dependencies:
       csstype: 3.2.3
 
+  '@vexflow-fonts/academico@1.0.1': {}
+
+  '@vexflow-fonts/bravura@1.0.2': {}
+
   baseline-browser-mapping@2.11.34: {}
 
   caniuse-lite@1.0.30001820: {}
@@ -632,3 +654,5 @@ snapshots:
   typescript@5.9.3: {}
 
   undici-types@6.21.0: {}
+
+  vexflow@5.0.0: {}
