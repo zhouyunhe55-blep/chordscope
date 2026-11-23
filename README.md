@@ -1,6 +1,6 @@
 # ChordScope
 
-An English-language music analysis portfolio for **rock and jazz**, built with Next.js and a Python/FastAPI backend. Upload a recording, inspect its predicted chords alongside playback and acoustic evidence, correct intervals, and export a reviewed version.
+An music analysis portfolio for **rock and jazz**, built with Next.js and a Python/FastAPI backend. Upload a recording, inspect its predicted chords alongside playback and acoustic evidence, correct intervals, and export a reviewed version.
 
 The repository includes the trained **lightweight CPU model**, all four lightweight training checkpoints and their metadata. The portfolio runs on a Mac without a GPU or a connection to the training server.
 
