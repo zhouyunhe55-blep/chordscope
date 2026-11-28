@@ -1,17 +1,39 @@
 """Build a local, playable comparison without redistributing concert audio."""
+import argparse
 import html
 import json
 from pathlib import Path
 import numpy as np
 import mir_eval.chord
 from evaluation.robustness.live_audit import OUTPUT, check_manifest, labels_at, save
+from evaluation.robustness import live_audit as audit
 
 NAMES={'chordformer':'ChordFormer · 5 folds','C0':'C0 · original fold 0',
        'C2':'C2 · tone adaptation','sheetsage2':'SheetSage2 · local configuration'}
 
 
 def main():
+    global OUTPUT,NAMES
+    parser=argparse.ArgumentParser(__doc__)
+    parser.add_argument('--directory',type=Path,default=OUTPUT)
+    args=parser.parse_args();OUTPUT=args.directory.resolve();audit.OUTPUT=OUTPUT
     m=check_manifest(); report=json.loads((OUTPUT/'report.json').read_text(encoding='utf-8'))
+    if any(p.name.startswith('C2_') for p in (OUTPUT/'predictions').iterdir()):
+        NAMES={p.name:p.name for p in sorted((OUTPUT/'predictions').iterdir()) if p.is_dir()}
+    if 'fixed_tonic_controls' not in report:
+        report['fixed_tonic_controls']=[]
+        for row in m['cases']:
+            proxy=json.loads((OUTPUT/row['proxy']).read_text())
+            times=np.arange(0,row['duration'],.1)
+            ref=labels_at(proxy['scored_reference'],times)
+            values=mir_eval.chord.majmin(ref.tolist(),[row['key']+':maj']*len(times))
+            valid=(ref!='X')&(values>=0)
+            report['fixed_tonic_controls'].append(dict(song=row['id'],fixed_chord=row['key']+':maj',
+                agreement=float(values[valid].mean()) if valid.any() else 0.))
+        report['records']=[dict(song=r['song'],method=r['method'],**{
+            metric:dict(agreement=r['scores'][metric]['accuracy'],
+                        eligible_seconds=r['scores'][metric]['evaluated_seconds'])
+            for metric in ('root','majmin')}) for r in report['records']]
     payload=[]
     for row in m['cases']:
         proxy=json.loads((OUTPUT/row['proxy']).read_text(encoding='utf-8'))
@@ -65,6 +87,17 @@ function update(){const t=audio.currentTime;for(const x of graphs.querySelectorA
 prev.onclick=()=>{offset=0;draw()};next.onclick=()=>{offset=60;draw()};audio.ontimeupdate=()=>{if(audio.currentTime>=offset+60&&offset===0){offset=60;draw()}update()};draw();
 box.append(el('p','以下为 ChordFormer 与弱参考的分歧，尚不能直接判为模型错误：'));const spots=el('div',undefined,'spots');for(const s of c.spots){const b=el('button',`${fmt(s.start)}–${fmt(s.end)} | 参考 ${s.proxy} / 模型 ${s.candidate}`);b.onclick=()=>seek(Math.max(0,s.start-1));spots.append(b)}box.append(spots);box.append(el('p',c.note,'muted'))}
 </script></main></html>'''.replace('__DATA__',data)
+    count=len(m['cases']);concerts=m['independent_concerts']
+    seconds=sum(c['duration'] for c in m['cases']);eligible=sum(c['eligible_seconds'] for c in m['cases'])
+    text=text.replace('先固定三首歌开头各 120 秒','先固定每段开头 120 秒')
+    text=text.replace('<strong>3 首 / 1 场</strong>同一录音环境',
+        f'<strong>{count} 段 / {concerts} 场</strong>现场诊断片段')
+    text=text.replace('<strong>6 分钟</strong>',f'<strong>{seconds/60:g} 分钟</strong>')
+    text=text.replace('<strong>179.5 秒</strong>49.9% 进入参考对照',
+        f'<strong>{eligible:.1f} 秒</strong>{eligible/seconds*100:.1f}% 进入参考对照')
+    if concerts>1:
+        text=text.replace('Grateful Dead · Cornell University · 1977-05-08 · Jeff Stevenson 手持 Shure 57 观众录音',
+            'Grateful Dead · Cornell / Palladium / Buffalo / Red Rocks · 四场观众录音 · 三种随机种子训练')
     (OUTPUT/'review.html').write_text(text,encoding='utf-8')
     save(OUTPUT/'inspection-spots.json',[dict(song=c['id'],spots=c['spots']) for c in payload])
     print(OUTPUT/'review.html')

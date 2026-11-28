@@ -1,0 +1,482 @@
+[
+  {
+    "method": "C1",
+    "seed": 20261129,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1548644,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.5081119697215035,
+        "validation_loss": 0.8474924564361572
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5751545479008928,
+        "validation_loss": 0.8320130705833435
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4461562240403146,
+        "validation_loss": 0.8243686556816101
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.42270555335562676,
+        "validation_loss": 0.8188246488571167
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5183695128746331,
+        "validation_loss": 0.806037425994873
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.5263987206202,
+        "validation_loss": 0.7959589958190918
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.33857769951224326,
+        "validation_loss": 0.791325569152832
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4410634275060147,
+        "validation_loss": 0.7855664491653442
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.4659394984226674,
+        "validation_loss": 0.7803146243095398
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.46310961224138736,
+        "validation_loss": 0.7737233638763428
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.5145531736593694,
+        "validation_loss": 0.7684158682823181
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.49358356254175306,
+        "validation_loss": 0.7627617716789246
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  },
+  {
+    "method": "C2",
+    "seed": 20261129,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1567140,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.5080512508517131,
+        "validation_loss": 0.8470196723937988
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5743002972425892,
+        "validation_loss": 0.8299166560173035
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.44417956322897223,
+        "validation_loss": 0.8196250796318054
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4197628907300532,
+        "validation_loss": 0.8123371005058289
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5117148165591061,
+        "validation_loss": 0.7957589626312256
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.520113248610869,
+        "validation_loss": 0.7849336862564087
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.33714003177825363,
+        "validation_loss": 0.7813517451286316
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4353439003508538,
+        "validation_loss": 0.7760056853294373
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.46168425008654596,
+        "validation_loss": 0.7714008092880249
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.45865248136222364,
+        "validation_loss": 0.764798641204834
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.5093178845243529,
+        "validation_loss": 0.7606251239776611
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.48972672143951057,
+        "validation_loss": 0.7557209730148315
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  },
+  {
+    "method": "C1",
+    "seed": 20261130,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1548644,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.5152933694282547,
+        "validation_loss": 0.8480887413024902
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.474232262019068,
+        "validation_loss": 0.834322452545166
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.44548692686017605,
+        "validation_loss": 0.8207924365997314
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.5204502540081739,
+        "validation_loss": 0.8077890276908875
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3544398534949869,
+        "validation_loss": 0.8054708242416382
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.42482571850996464,
+        "validation_loss": 0.8020660281181335
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.4751383667718619,
+        "validation_loss": 0.7920653223991394
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.41320269014686345,
+        "validation_loss": 0.7873996496200562
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.4270035676471889,
+        "validation_loss": 0.784416139125824
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.42289371564052997,
+        "validation_loss": 0.7835431098937988
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.44718878003768625,
+        "validation_loss": 0.7777708768844604
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.3322404831973836,
+        "validation_loss": 0.7723333239555359
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  },
+  {
+    "method": "C2",
+    "seed": 20261130,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1567140,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.5150872363243252,
+        "validation_loss": 0.8473200798034668
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4737773166503757,
+        "validation_loss": 0.8325211405754089
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4436882291967049,
+        "validation_loss": 0.8152828216552734
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.5153446781169623,
+        "validation_loss": 0.7976624369621277
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.35130786782130596,
+        "validation_loss": 0.7952637076377869
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.42001860777847466,
+        "validation_loss": 0.7919553518295288
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.46719289347529414,
+        "validation_loss": 0.7806755900382996
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4096237257216126,
+        "validation_loss": 0.777045726776123
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.42043807262554767,
+        "validation_loss": 0.7755135297775269
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.4199106660299003,
+        "validation_loss": 0.7749605178833008
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.44308530033566057,
+        "validation_loss": 0.7703244090080261
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.3297503170976415,
+        "validation_loss": 0.7649625539779663
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  },
+  {
+    "method": "C1",
+    "seed": 20261131,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1548644,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.5046512757521122,
+        "validation_loss": 0.8478317260742188
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5503721973206848,
+        "validation_loss": 0.8318445086479187
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4537068721698597,
+        "validation_loss": 0.8228549957275391
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4130213981214911,
+        "validation_loss": 0.8161818385124207
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5366898338217289,
+        "validation_loss": 0.8080538511276245
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.505107661485672,
+        "validation_loss": 0.8004881739616394
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.4039490052778274,
+        "validation_loss": 0.7920136451721191
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4584081059321761,
+        "validation_loss": 0.787613570690155
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.39857941066846253,
+        "validation_loss": 0.7833012938499451
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.5198441316373646,
+        "validation_loss": 0.7790037989616394
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.37447440409101546,
+        "validation_loss": 0.7753171920776367
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.41142151314765213,
+        "validation_loss": 0.7713708281517029
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  },
+  {
+    "method": "C2",
+    "seed": 20261131,
+    "epochs": 12,
+    "steps_per_epoch": 100,
+    "trainable_parameters": 1567140,
+    "best_epoch": 12,
+    "history": [
+      {
+        "epoch": 0,
+        "validation_loss": 0.863612174987793
+      },
+      {
+        "epoch": 1,
+        "train_loss": 0.504495633887127,
+        "validation_loss": 0.8471380472183228
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5496010309597478,
+        "validation_loss": 0.8292573690414429
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4511516832187772,
+        "validation_loss": 0.8168929815292358
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.40988569299690425,
+        "validation_loss": 0.8077459335327148
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5291422280622646,
+        "validation_loss": 0.796873927116394
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.4989424170553684,
+        "validation_loss": 0.7889559268951416
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.4013197114970535,
+        "validation_loss": 0.7810667753219604
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.453492602519691,
+        "validation_loss": 0.7777668833732605
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.3959380308166146,
+        "validation_loss": 0.7743781805038452
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.5140134621970356,
+        "validation_loss": 0.7705671191215515
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.371178584266454,
+        "validation_loss": 0.7674651145935059
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.4079653035942465,
+        "validation_loss": 0.7639979124069214
+      }
+    ],
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+    "context": 64,
+    "core": 192,
+    "selection": "validation component loss only",
+    "limitation": "CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction"
+  }
+]

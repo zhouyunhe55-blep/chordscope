@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "dataset": "GuitarSet 1.1.0",
+  "source": "https://zenodo.org/records/3371780",
+  "known_annotation_issues": "https://github.com/marl/GuitarSet/issues/5",
+  "excluded_recordings": [
+    "04_BN3-154-E_comp",
+    "04_Jazz1-200-B_comp"
+  ],
+  "test_groups": [
+    "BN3",
+    "Funk3",
+    "Jazz2",
+    "Rock2",
+    "SS3"
+  ],
+  "val_groups": [
+    "BN2",
+    "Funk2"
+  ],
+  "group_policy": "composition-disjoint; all players, tempi, segments, microphones and effects grouped",
+  "max_segment_seconds": 24,
+  "overlap_seconds": 0,
+  "seeds": [
+    20261129,
+    20261130,
+    20261131
+  ],
+  "methods": [
+    "C1",
+    "C2"
+  ],
+  "epochs": 12,
+  "steps_per_epoch": 100,
+  "initialization": "fresh original ChordFormer fold0 per run, NOT previous adapted weights",
+  "selection": "minimum validation six-head CE including epoch0; no test-score selection",
+  "train_conditions": [
+    "clean",
+    "overdrive",
+    "room_noise",
+    "microphone"
+  ],
+  "test_conditions": [
+    "clean",
+    "overdrive",
+    "room_noise",
+    "microphone",
+    "unseen_hardclip"
+  ],
+  "live_audit_use": "diagnostic only; previously inspected, not a new blind accuracy set",
+  "upstream_pretraining_overlap": "unknown",
+  "performers_held_out": false
+}

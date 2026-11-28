@@ -1,0 +1,657 @@
+{
+  "type": "chart_vocabulary_constrained_chroma_proxy_NOT_human_ground_truth",
+  "reference": [
+    {
+      "start": 0.0,
+      "end": 0.30000000000000004,
+      "label": "D:maj"
+    },
+    {
+      "start": 0.30000000000000004,
+      "end": 1.6,
+      "label": "E:maj"
+    },
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "label": "A:maj"
+    },
+    {
+      "start": 3.6,
+      "end": 7.9,
+      "label": "E:maj"
+    },
+    {
+      "start": 7.9,
+      "end": 8.6,
+      "label": "D:maj"
+    },
+    {
+      "start": 8.6,
+      "end": 15.600000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 15.600000000000001,
+      "end": 16.400000000000002,
+      "label": "D:maj"
+    },
+    {
+      "start": 16.400000000000002,
+      "end": 17.6,
+      "label": "A:maj"
+    },
+    {
+      "start": 17.6,
+      "end": 21.8,
+      "label": "E:maj"
+    },
+    {
+      "start": 21.8,
+      "end": 22.200000000000003,
+      "label": "A:maj"
+    },
+    {
+      "start": 22.200000000000003,
+      "end": 24.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 24.5,
+      "end": 25.0,
+      "label": "A:maj"
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "label": "E:maj"
+    },
+    {
+      "start": 29.0,
+      "end": 29.1,
+      "label": "A:maj"
+    },
+    {
+      "start": 29.1,
+      "end": 38.7,
+      "label": "E:maj"
+    },
+    {
+      "start": 38.7,
+      "end": 39.2,
+      "label": "A:maj"
+    },
+    {
+      "start": 39.2,
+      "end": 58.900000000000006,
+      "label": "E:maj"
+    },
+    {
+      "start": 58.900000000000006,
+      "end": 59.2,
+      "label": "A:maj"
+    },
+    {
+      "start": 59.2,
+      "end": 84.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 84.4,
+      "end": 84.7,
+      "label": "D:maj"
+    },
+    {
+      "start": 84.7,
+      "end": 85.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 85.4,
+      "end": 85.5,
+      "label": "A:maj"
+    },
+    {
+      "start": 85.5,
+      "end": 88.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 88.5,
+      "end": 88.80000000000001,
+      "label": "D:maj"
+    },
+    {
+      "start": 88.80000000000001,
+      "end": 112.0,
+      "label": "E:maj"
+    },
+    {
+      "start": 112.0,
+      "end": 114.30000000000001,
+      "label": "A:maj"
+    },
+    {
+      "start": 114.30000000000001,
+      "end": 120.0,
+      "label": "E:maj"
+    }
+  ],
+  "scored_reference": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "label": "X"
+    },
+    {
+      "start": 1.0,
+      "end": 1.4000000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 1.4000000000000001,
+      "end": 1.9000000000000001,
+      "label": "X"
+    },
+    {
+      "start": 1.9000000000000001,
+      "end": 3.3000000000000003,
+      "label": "A:maj"
+    },
+    {
+      "start": 3.3000000000000003,
+      "end": 3.9000000000000004,
+      "label": "X"
+    },
+    {
+      "start": 3.9000000000000004,
+      "end": 5.0,
+      "label": "E:maj"
+    },
+    {
+      "start": 5.0,
+      "end": 5.2,
+      "label": "X"
+    },
+    {
+      "start": 5.2,
+      "end": 7.6000000000000005,
+      "label": "E:maj"
+    },
+    {
+      "start": 7.6000000000000005,
+      "end": 9.0,
+      "label": "X"
+    },
+    {
+      "start": 9.0,
+      "end": 9.3,
+      "label": "E:maj"
+    },
+    {
+      "start": 9.3,
+      "end": 9.5,
+      "label": "X"
+    },
+    {
+      "start": 9.5,
+      "end": 10.3,
+      "label": "E:maj"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "label": "X"
+    },
+    {
+      "start": 11.3,
+      "end": 13.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 13.4,
+      "end": 14.100000000000001,
+      "label": "X"
+    },
+    {
+      "start": 14.100000000000001,
+      "end": 14.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 14.4,
+      "end": 14.5,
+      "label": "X"
+    },
+    {
+      "start": 14.5,
+      "end": 14.600000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 14.600000000000001,
+      "end": 15.100000000000001,
+      "label": "X"
+    },
+    {
+      "start": 15.100000000000001,
+      "end": 15.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 15.4,
+      "end": 16.0,
+      "label": "X"
+    },
+    {
+      "start": 16.0,
+      "end": 16.2,
+      "label": "D:maj"
+    },
+    {
+      "start": 16.2,
+      "end": 16.900000000000002,
+      "label": "X"
+    },
+    {
+      "start": 16.900000000000002,
+      "end": 17.1,
+      "label": "A:maj"
+    },
+    {
+      "start": 17.1,
+      "end": 17.2,
+      "label": "X"
+    },
+    {
+      "start": 17.2,
+      "end": 17.400000000000002,
+      "label": "A:maj"
+    },
+    {
+      "start": 17.400000000000002,
+      "end": 17.900000000000002,
+      "label": "X"
+    },
+    {
+      "start": 17.900000000000002,
+      "end": 20.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 20.5,
+      "end": 20.700000000000003,
+      "label": "X"
+    },
+    {
+      "start": 20.700000000000003,
+      "end": 21.6,
+      "label": "E:maj"
+    },
+    {
+      "start": 21.6,
+      "end": 22.6,
+      "label": "X"
+    },
+    {
+      "start": 22.6,
+      "end": 22.700000000000003,
+      "label": "E:maj"
+    },
+    {
+      "start": 22.700000000000003,
+      "end": 22.900000000000002,
+      "label": "X"
+    },
+    {
+      "start": 22.900000000000002,
+      "end": 23.3,
+      "label": "E:maj"
+    },
+    {
+      "start": 23.3,
+      "end": 23.900000000000002,
+      "label": "X"
+    },
+    {
+      "start": 23.900000000000002,
+      "end": 24.200000000000003,
+      "label": "E:maj"
+    },
+    {
+      "start": 24.200000000000003,
+      "end": 25.3,
+      "label": "X"
+    },
+    {
+      "start": 25.3,
+      "end": 28.700000000000003,
+      "label": "E:maj"
+    },
+    {
+      "start": 28.700000000000003,
+      "end": 29.400000000000002,
+      "label": "X"
+    },
+    {
+      "start": 29.400000000000002,
+      "end": 30.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 30.5,
+      "end": 30.700000000000003,
+      "label": "X"
+    },
+    {
+      "start": 30.700000000000003,
+      "end": 34.800000000000004,
+      "label": "E:maj"
+    },
+    {
+      "start": 34.800000000000004,
+      "end": 35.1,
+      "label": "X"
+    },
+    {
+      "start": 35.1,
+      "end": 38.400000000000006,
+      "label": "E:maj"
+    },
+    {
+      "start": 38.400000000000006,
+      "end": 39.6,
+      "label": "X"
+    },
+    {
+      "start": 39.6,
+      "end": 40.1,
+      "label": "E:maj"
+    },
+    {
+      "start": 40.1,
+      "end": 40.2,
+      "label": "X"
+    },
+    {
+      "start": 40.2,
+      "end": 41.800000000000004,
+      "label": "E:maj"
+    },
+    {
+      "start": 41.800000000000004,
+      "end": 42.1,
+      "label": "X"
+    },
+    {
+      "start": 42.1,
+      "end": 50.2,
+      "label": "E:maj"
+    },
+    {
+      "start": 50.2,
+      "end": 50.300000000000004,
+      "label": "X"
+    },
+    {
+      "start": 50.300000000000004,
+      "end": 53.800000000000004,
+      "label": "E:maj"
+    },
+    {
+      "start": 53.800000000000004,
+      "end": 53.900000000000006,
+      "label": "X"
+    },
+    {
+      "start": 53.900000000000006,
+      "end": 54.2,
+      "label": "E:maj"
+    },
+    {
+      "start": 54.2,
+      "end": 54.6,
+      "label": "X"
+    },
+    {
+      "start": 54.6,
+      "end": 54.800000000000004,
+      "label": "E:maj"
+    },
+    {
+      "start": 54.800000000000004,
+      "end": 55.2,
+      "label": "X"
+    },
+    {
+      "start": 55.2,
+      "end": 55.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 55.5,
+      "end": 55.800000000000004,
+      "label": "X"
+    },
+    {
+      "start": 55.800000000000004,
+      "end": 58.7,
+      "label": "E:maj"
+    },
+    {
+      "start": 58.7,
+      "end": 59.6,
+      "label": "X"
+    },
+    {
+      "start": 59.6,
+      "end": 62.400000000000006,
+      "label": "E:maj"
+    },
+    {
+      "start": 62.400000000000006,
+      "end": 62.5,
+      "label": "X"
+    },
+    {
+      "start": 62.5,
+      "end": 64.3,
+      "label": "E:maj"
+    },
+    {
+      "start": 64.3,
+      "end": 64.5,
+      "label": "X"
+    },
+    {
+      "start": 64.5,
+      "end": 66.7,
+      "label": "E:maj"
+    },
+    {
+      "start": 66.7,
+      "end": 66.8,
+      "label": "X"
+    },
+    {
+      "start": 66.8,
+      "end": 71.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 71.5,
+      "end": 71.7,
+      "label": "X"
+    },
+    {
+      "start": 71.7,
+      "end": 75.0,
+      "label": "E:maj"
+    },
+    {
+      "start": 75.0,
+      "end": 75.4,
+      "label": "X"
+    },
+    {
+      "start": 75.4,
+      "end": 77.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 77.4,
+      "end": 77.5,
+      "label": "X"
+    },
+    {
+      "start": 77.5,
+      "end": 78.30000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 78.30000000000001,
+      "end": 78.60000000000001,
+      "label": "X"
+    },
+    {
+      "start": 78.60000000000001,
+      "end": 79.60000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 79.60000000000001,
+      "end": 79.7,
+      "label": "X"
+    },
+    {
+      "start": 79.7,
+      "end": 84.10000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 84.10000000000001,
+      "end": 85.80000000000001,
+      "label": "X"
+    },
+    {
+      "start": 85.80000000000001,
+      "end": 88.2,
+      "label": "E:maj"
+    },
+    {
+      "start": 88.2,
+      "end": 89.2,
+      "label": "X"
+    },
+    {
+      "start": 89.2,
+      "end": 89.60000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 89.60000000000001,
+      "end": 89.7,
+      "label": "X"
+    },
+    {
+      "start": 89.7,
+      "end": 90.2,
+      "label": "E:maj"
+    },
+    {
+      "start": 90.2,
+      "end": 90.30000000000001,
+      "label": "X"
+    },
+    {
+      "start": 90.30000000000001,
+      "end": 92.4,
+      "label": "E:maj"
+    },
+    {
+      "start": 92.4,
+      "end": 92.60000000000001,
+      "label": "X"
+    },
+    {
+      "start": 92.60000000000001,
+      "end": 97.5,
+      "label": "E:maj"
+    },
+    {
+      "start": 97.5,
+      "end": 97.9,
+      "label": "X"
+    },
+    {
+      "start": 97.9,
+      "end": 108.60000000000001,
+      "label": "E:maj"
+    },
+    {
+      "start": 108.60000000000001,
+      "end": 108.9,
+      "label": "X"
+    },
+    {
+      "start": 108.9,
+      "end": 111.7,
+      "label": "E:maj"
+    },
+    {
+      "start": 111.7,
+      "end": 112.30000000000001,
+      "label": "X"
+    },
+    {
+      "start": 112.30000000000001,
+      "end": 113.30000000000001,
+      "label": "A:maj"
+    },
+    {
+      "start": 113.30000000000001,
+      "end": 113.4,
+      "label": "X"
+    },
+    {
+      "start": 113.4,
+      "end": 114.10000000000001,
+      "label": "A:maj"
+    },
+    {
+      "start": 114.10000000000001,
+      "end": 114.7,
+      "label": "X"
+    },
+    {
+      "start": 114.7,
+      "end": 119.7,
+      "label": "E:maj"
+    },
+    {
+      "start": 119.7,
+      "end": 120.0,
+      "label": "X"
+    }
+  ],
+  "eligible_seconds": 96.9,
+  "excluded_seconds": 23.099999999999994,
+  "transposition_acoustic_similarity": [
+    0.677694500009831,
+    0.29621589642156554,
+    0.6858296272542149,
+    0.54056871573565,
+    0.3061992912289938,
+    0.5156013230971253,
+    0.3339366439308023,
+    0.6852147766169088,
+    0.4826501714370093,
+    0.42646697340186,
+    0.5363232195925772,
+    0.33723690661933786
+  ],
+  "strongest_acoustic_shift": 2,
+  "human_listening_verified": false,
+  "performance_error_free_verified": false,
+  "warning": "Constrained vocab forces one chart chord even if performance differs; this is NOT independent ground truth."
+}

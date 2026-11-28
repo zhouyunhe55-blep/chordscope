@@ -1,0 +1,1426 @@
+[
+  {
+    "performance_id": "00_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "af65c163510d746071bd346a99aac5afdff70ac5c65179518a7eaac0718084e8",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "00_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "27744afd3469e17a450b275b3224540613651002547c6f8db51c34abac80953a",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "00_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "7deaf5951327da376d2ae39a29c9d71a47e0924df94c62d894d6c017af0809af",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "00_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "2a415817d38b896c36ecdda16ffe5e10a14113a581a9b6bf2ac50a226c5309d2",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "00_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "b87826e166522a663f620342bbbbf366ba4a1b2e4f0caf6bfb21bc7f2c9a1200",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "00_BN3-154-E_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "d47a78246cecdb83e3d0fd76b82b43f944ff3ad1af8c6ca0f2982ef82d8d3180",
+    "segments": 2,
+    "seconds": 24.93199546485261
+  },
+  {
+    "performance_id": "00_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "3a273418900518f73624a1743ac3c525c2257a6b209aa90ff70dd25aaec4bbad",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "00_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "2e9a420adc7caf06f813b2a797a95f35d21dbd8b0f69ffb2365b66e732972940",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "00_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "d38433f64640b188f0d925151d1aeb85cfd381c08f385f9e3a8cf38b0c642da8",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "00_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "dc231a36f901c434b74d7e3a261dc834e7039137f93467e999ec35e08f946325",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "00_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "4d96cd537198eabbe264c6f3ae6b9f560eaf4f811a281137a19a651a807e090a",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "00_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "27528da1fd6335f6bbb7e1c17d8ec1b6680586946e89f761a5a3378d2db2564a",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "00_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "c8fdf9b69b4446407c64c7be647eabba45cc0b3aaaa9f352b19098a9de3de909",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "00_Jazz1-200-B_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "9ca8a6fae0b4575063d522976e21ddc51dc4f4225dade8b850db6165c40aa6cc",
+    "segments": 1,
+    "seconds": 14.4
+  },
+  {
+    "performance_id": "00_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "e9c373c14ac03e0eedac3441189b0ca3fbb0854fa2941b20da2a4825b27591a9",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "00_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "fbb16aea09ff2cfc391df681822b47b674fb6829fd00587e33babcac1e001168",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "00_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "618db59d83bc294317767409475404a89edb1a288d7f154b9a03d40bb025a543",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "00_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "47aad368f295982e342485b5023d1a0f6b7a9a22ba712d6a7e82d9bddc35c602",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "00_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "0007b020dae60cc274587f064b8ecdc0287c154321a6dde30236a4d7d283f66c",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "00_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "e0d435e9a262b9a853b13dbd7fe589a55c627d6e0b04bb0298daa65fc83c265f",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "00_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "db79cdf6f274ff9461cb6e7ab85ca095630d822ca63693c8cee9bb7878680f79",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "00_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "f0355ab1a62510c16397f23d66745438b8ed85f050d7fa2aa250e88cdc151eb0",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "00_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "8e285d54548b0a7d86fbe012a6ff8978c33c63f0d96af27577fa074a52a5e3d8",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "00_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "11c1bdd5058fd15dd07ff2a9050f88b0d8f5a5a323a9cbc33d95f99943f7c8ea",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "00_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "c38acb42b2fb14dd3575ec6996f124fb7672576b8537eab3fec84cbf0f687572",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "00_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "a1db13760433afb5cdfd86948b58bec96ad2537bf7ecc3aaf3ec7fed4b80bd12",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "00_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "f906ab0f647e93bba656d17c4b4fe36317cde0e9eacf2ec8ec7724139cd1b696",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "00_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "fec5de1753c3460336b15d60ff970f91a6517ef3363d965a988f85147def8648",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "00_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "8de32330a5084342d6b88d801f773af3a10db0b61e191b7266cec9492cdd419e",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "00_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "570d2ec475bda41fdc47226e5f27d6f9f09ea4af2847104dffcfef0194ab179b",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "01_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "6178feba92ac63cfebb4220b3642ff6f894596e22926cf2e57ca77d3ad2bf513",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "01_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "9131361e4989419920178975316f884474cff09a9d5546fa7db0d64cc710a2c4",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "01_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "5ca89967e713c422f27ac2f6749df7607a692555312b9da05fa70f4d178f0375",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "01_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "c21177055d413a41def7a104c8cad840523e3807b3efc28cb157073bba0df86a",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "01_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "33aba7466cab046438f5119ead47f07a576a81d902fc7e21412652cab55fc02f",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "01_BN3-154-E_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "5700ea0072db340fbba4a7e4ea6167a26931765690710b43dd0bdb3087042aa8",
+    "segments": 2,
+    "seconds": 24.93199546485261
+  },
+  {
+    "performance_id": "01_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "cba0d47b7e796afce88094e111249b2b7d46276e8810e5862aec16dd0d09e7d8",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "01_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "a050eb5458bf3f8d0bec8e3842bd811981d1a1900d1d372deb7519a744ad9696",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "01_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "550b382fc781dc38ef3ce208511b76f4e579ebf4928d5f016c135f403918179f",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "01_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "605f2dc6873af93d7dba0d94eb76041a330eaaff1cc347c699436a1e5188c846",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "01_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "6b63ed9af606a762767890acdcdbfd56d77827632d7612825022a7ad0399c715",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "01_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "b1c960e5847e999f8b4e7cc045cef64496975bf78f75757df1e852430cb04798",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "01_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "159abdb3ab0925091db3c953988f1675da416455c4c25474ad222712abc55500",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "01_Jazz1-200-B_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "b5f3e84c7a76b5d35a1b8737d745c9be66af16d90e53c0f308792ec350ab65ff",
+    "segments": 1,
+    "seconds": 14.4
+  },
+  {
+    "performance_id": "01_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "763b8538decca14a2befdadde51f13b01aa472c7d107ec24be108175b0e7f5ff",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "01_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "ff9a4dffb8f3b1e3d66586b33811e58cc739e94b091e33d3fab7937f555e3fe2",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "01_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "3d9070533a2f4ca01285a01e58eeb8ea237f387bcdc930c0d716841265231501",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "01_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "3eb730313653dd7054cfff130bac161a079348bb20324f4c70c4fd0027f1fe61",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "01_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "2a3a17b871f35bf7cdbe567e1fb86893c0c187c742a57e0492f2302740589c72",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "01_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "9ef1e0ab41b6d6b71e067ac7bf33cd20c6b7b9f51f070391075569dfb50a4925",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "01_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "3b9d5bb3a031dda9b005a012a00a8fda6ce88d99cdfed621aa388e9d25130e90",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "01_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "c9dcee19e92fca36bfe3aea9f6189342c5f0833eb0f2e18a52b6768468f4d918",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "01_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "1debc4a6761584dc9b89ae86e50c598c1082ed22a003a684c32face946be733d",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "01_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "9193597977549a865e8bd744ee73485050f8c6374165be3816a61e98602670ad",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "01_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "2ea5aa354a69085207eb43444b7e73a2bb9bd30bd6b3d633da234688c0408020",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "01_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "04d971f39674422869cb4868b90bcbc222f37e140359912d45a4694f2f63a757",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "01_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "ffe6e7ef7b74c7fc58645b04bba602f9954513ac50a51c1c284ae5e4301d366c",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "01_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "36304aaf04736fa8f5684d82e352116e80f2786cb7c96377e0aa26739306bfec",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "01_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "639060063364dd5875e733bdc4f123f9743160dcf676740ddabf3eb2e7a34a90",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "01_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "21a7c3c0a3ae20823b2dd5e958afe7f225b90ad14d9fb94e6bf7a88ed8546247",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "02_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "d2ff7979a97b93c760524efd6fc143369dd9af8a1073ed9babca1ce62737de25",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "02_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "e1d6cada1d15a3452f14173f06e1a46e98fa071c9c9684b98983822ba107f244",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "02_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "f653048b2a431720bfc09f6e3f5be46d6600dcbb74da959df7e71c9ced1771aa",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "02_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "1024da9f71918990dacfa3cc4e29cff9297603f3b96628a50e026a959cbdf207",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "02_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "c312201f67b82f043f3230c64b4eb23c4765f86ceffbcedb308a92cc9d086095",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "02_BN3-154-E_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "3434fcb6dc9cb2e3a0c03e1569c03ca1f99cc353d3ea6b447bcb4cafdfc55519",
+    "segments": 2,
+    "seconds": 24.93199546485261
+  },
+  {
+    "performance_id": "02_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "876e40c97a378512f5c333157fcc1522f06a40ef88ead12863f15ba12fc13a5b",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "02_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "6c67cf91b3b6fa014dddb3f84937be5c844732538b066391269c8bcc4e93a447",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "02_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "3a3962ed7d2493aed622bd9068e7196e2853044eb0f00d53378867ae998562d0",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "02_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "210207ac8b86ec6d90db51864cd52abf54e4268766f07c1e08d1a98f915d4fba",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "02_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "d82cfab446ff82598f7cd7bce8de53f002c941ab32e1a98e5d450fc76619e0c5",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "02_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "a9d11a8282d331c3f2739d3359b31ad256241de7ff675d4766575a4ac465b7ad",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "02_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "076b43cc7d59a8b6f1d24add123940f813254f859851585de18941e50288a116",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "02_Jazz1-200-B_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "518b88fb4f6a89c0b76432761d1b8c2bd5cecf3e25a8288bc1a0046973b43e24",
+    "segments": 1,
+    "seconds": 14.4
+  },
+  {
+    "performance_id": "02_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "314dcaaf2eddb7d3ccf3d4432f4f0efa83be7b2ba7f902f981ae573c69da0454",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "02_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "ae41e201f43e1b138fda0bc7f9d65c89b8d279fb1f2a259c6d96376404ae7c68",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "02_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "82a6c550fab34a6930b506a31feb3d81b6d30cfb538c774f4de9b027a8eab280",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "02_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "755d8cd9a28036979c9816bc2c53d5186af858630e2ae494390d9fcf28701b36",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "02_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "cc70665ef6a2988fd672aa0653427310f53f28913c4fca21bea73ac27b1ff465",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "02_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "77dbb36a45d3daae987267fd8433ace38b1e2855b61b2a8fded483d46267b6b3",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "02_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "c2a1d02a5a03dce722475ae1be0a3084fb84ddf8d6e109ac38700af1ba3ca590",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "02_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "2653cc1e77a81d6525321fc373cb7a54d7155549dc55eeeefa0ca487da7229dc",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "02_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "7b07a5b300fbda9b91bdf80160cb35fe631abdc812b34bd7e5124c00db06eadc",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "02_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "fb3c974f366263e2260aa6ceb05f33c57428e85d9cde98d5963439647c9ca07f",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "02_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "f946dbd6fb753113503030e9888e2f2c29f3cf0cd0019229012c3a6f79ba3efc",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "02_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "10fbd096d2d140cb0bbfe40d37cc1ad7afd41e9448641f279cfe9be9c55e6ce2",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "02_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "227dab6d02cb7d46632380bf9c148d95b2a495c33b7a9662e35563e1e4ec9cd6",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "02_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "24b0dfb9b8fa38de62e2f8f890c7664d6c2e7fb51ce13f48f50fc64987c91f52",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "02_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "20d274bae66b8bda8d64e55f8bab0eef89566db0a730718174ffd46f0847b398",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "02_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "54efe1a099ee321897f7e82d3d8cd7d3ebbe946633cd652ea30ab8d397e44aba",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "03_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "4557237f0a13546fa1d699d7ef38c8ca83e52327bac531e53ba072f1d26d52e3",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "03_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "df753ad8d6c22937393c9febe660cbb5be8c99d491201081eff516859ac316c9",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "03_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "904a17809f17092ca8fa3544fb90fab12bc525b4d685c52bafc7bb1c67f930b8",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "03_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "e01f605d85822f54b5995a5d1c10fb2bbd5b9c0bdd08ca97393aa3a8dbc03b62",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "03_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "b42c043d594ee279acc7418d6792e96ab9c5bea44e464ea9b5b4b73100653101",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "03_BN3-154-E_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "beddf9a17bd9e589fff141f3054742447cde484b40837e69b0f99a6d078b3eb0",
+    "segments": 2,
+    "seconds": 24.93199546485261
+  },
+  {
+    "performance_id": "03_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "9adb741bc1117f5533134e533214b4954bf2016b8d795b784f5e2ecdd2f0c50f",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "03_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "6e083915744942e9cad3894615dced5c38e4ac2767fb5c38821733cc1a0bd4cd",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "03_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "884b3d57014a29101483b1be3d76a4866207ce113a54304a0929ba2bee75e8dd",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "03_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "cc0749a604ea3998c94ed160d99d924ba266e5bd957b5aafd032e82a45afb3f0",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "03_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "ff31c999caa0fafba2597f93819991e4848eb4bae14e1bd89aa9f20c888601c4",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "03_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "3132bdc568bff6c8b3257862925ae7dc1ba6fac5d1b95109bd9878f382c2a75a",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "03_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "87a779ed18973036e2e1bebc15ff956387d400c316d750cd0c38d377b2ea45a9",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "03_Jazz1-200-B_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "e51bfb8b14be9067319cd626c6ebe89ac4f1a6d81f07bd077904e91052b57b4d",
+    "segments": 1,
+    "seconds": 14.4
+  },
+  {
+    "performance_id": "03_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "2af5d2e6fc33dec9ef6d73d45b7dfc560a951372af7857acfc42d5129107b7cd",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "03_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "c665332bfbb455778c83009a37f67ad63807e0a086e9336e0d330d466f799ed0",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "03_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "2be851735acabf13e0c1f4fa72fcc6bdcae49cdda0a4d1686a68c5bab5df8f62",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "03_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "9a541ad4a20fb95563b1e4f60e5c76dad1881136ffce786fe4fc8724ce972670",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "03_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "9231197835252e6fc48d4189e8bc3c858e43ba13d16760593b45c48beaaa4804",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "03_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "a43ae5db01a80ce78b503d53623786aafaf56718654877ff4ed6f066314922a8",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "03_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "527170b4e792df52f2add645c49cae8583d5c39e0724f131edfab6fb125a0dce",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "03_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "b43993fe20c5b9b78c2ead0b5a384f1a695b413a2a180f90b41fe1c8c174e0d1",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "03_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "ba37c22411a39011d058dfbdacc28a250601d047a93fc78f4985cb2d68046765",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "03_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "ae875e6d86753e8467aebb567b56a550c626edab66749e975826486ec18b5b49",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "03_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "790fd3e91023363b96f8128687f7dfb674037cc5c2c37a9214044c614f7a10da",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "03_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "9ce8dcf948a93b8e7e3b1f6656318f5d24b1f9de1861f1cc0f2276534b938897",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "03_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "524dbb836ea4b42f6478d94a2e105c9c7d8131019cf3403d555a6ddcae502c4f",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "03_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "f3579a1a9c07c9b8c0a64270644a834fb1200e0923af77c9c34e972cb45e8362",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "03_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "20278c8dda530d677237b4de828109a9ffa832da7857c854e26b1a53261a4a02",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "03_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "dcf55d14a82d2b89391b08406320e76d10e2c59d3f5e56b1d6a18b7a606b45eb",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "04_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "92c4ecd02a43db9c8fa51ce83bd9b2a6c7d196a3e7d80f835513370ffcd7e6f8",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "04_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "77078ff37b6a202e0e16b89cf542f2db5235aba65f57ed78901a3395241b0eae",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "04_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "409df4c432848fb2d55d96e6adfcd0c7e5a913e6e34ec2b02ff9b65c0947daf9",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "04_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "874cec66b153d11fb9bcf34b5b6da5f2d0f2a27719de156a771516f5d5bfea1d",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "04_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "87e63d2754834af00b229a06e81a843fd1177c90c3af738353173e4b6841e83d",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "04_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "6d071de8ec1c7b2604fe6fd5f49504c4e8313e8eec40255df19330bc86891cca",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "04_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "c6bc8ffb7e651c5a1af04def85e8dc1aee6af7cd451d9d68e032c6ebcc3850e1",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "04_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "a961fa796402601a603edd6ecff2a66c0eb4df6eebcf9e602c1ce63b19e15077",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "04_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "60a8266d95da7a057ea426c1e16a0d9eafc209d456f30b16715c29309ad06b14",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "04_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "445fb1870b0dd4bc6f3d6b8e5e61e2a30a9989a4e47297fef6010d567ba637cf",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "04_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "e4a0612e61cae419f28e76d3c4029646c0aed280f921992d945b991e7512667d",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "04_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "bca3b39eb0e1a406c984a75a7d5c1a44a442786db194a631ba3d46700fcea20a",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "04_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "ae03a7cad925a5960787381989e3688fa33189d1995d8870ec088cbba9b0bbb5",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "04_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "7ac13052d0d943165da8b236b44e644a2f4ea4ffe10f128f816bed0174621e5e",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "04_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "418e91f7171d1be820ed9784c0b2bb5691c86df943988eb439891b0f77542d28",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "04_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "ae91390f6a495580788217598b7eaa46af321b1bc279d17f4ac2ea112480b023",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "04_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "d2e1e48d3bda532e2dcd32fbdbaa481f6d8246391d654aa66bccff5ff38778e2",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "04_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "3a450a92a6d36d214c705897be331edcb97549419beb91b2f9aecc1d2dbd4919",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "04_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "974d9de547156e093f72f197f17a4dd50d8bbc1f3c69601978ee30697e9dd325",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "04_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "844fba8f573470183f6a0a6a6aaddb46038f2b0e8dcdb47eeae8a8dc772b71bc",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "04_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "beb09ac268a8c7289df66da7269538c406e336fe101db90e6eafa38315419c43",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "04_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "0678500975dbcec8c039b2f6fabb6398089e52a043ef19568509f6b00a062480",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "04_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "e65b6899ccaab7483c3de9cd20eba63acda70c1336ec4f8f056c8c569f5d9a84",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "04_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "0550fcdc5ec3285dd3e29d9832a87f7a7f34ae8f8eb8689d3c73d23f81ed9a2e",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "04_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "dda802d2b6f42e03a39933c5a6b04d145ec410d2842a638e90817287a185d842",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "04_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "6153ad3d48895f46fd9a767ce6b06120309137d87c56af53025ea8cd0e55eed0",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "04_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "5d0832765d4a0281f62d901e29b583bc240f8c63b918413bd8a4ac912248ad07",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "04_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "3cd166655d29576252040ac8a47da352644acf11f3714729a481894d3b48090b",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "05_BN1-129-Eb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "284c311b40dc5496c86716d015362743de6aa36e4216005c8915f02130bd7a07",
+    "segments": 1,
+    "seconds": 22.32439909297052
+  },
+  {
+    "performance_id": "05_BN1-147-Gb_comp",
+    "group_id": "BN1",
+    "split": "train",
+    "clean_sha256": "ca43b06644f58d577526e8bfd6647f337f8f3a9fb18e2c782388d5c57d3fee72",
+    "segments": 1,
+    "seconds": 19.585600907029477
+  },
+  {
+    "performance_id": "05_BN2-131-B_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "a65b8ba00c95c3185f4764c04a4089cc607bd6b4d942630590dbfaa03f2b504c",
+    "segments": 2,
+    "seconds": 29.30639455782313
+  },
+  {
+    "performance_id": "05_BN2-166-Ab_comp",
+    "group_id": "BN2",
+    "split": "val",
+    "clean_sha256": "cc416e63587c851ce27039f6078fb4562a6c752254bfc05855c5a0ecc828f033",
+    "segments": 1,
+    "seconds": 23.13
+  },
+  {
+    "performance_id": "05_BN3-119-G_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "22df78cb2a5fd7f2dc03fabaa11d30a456fa7901dfbedb5334410ffa5c9dc2fc",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "05_BN3-154-E_comp",
+    "group_id": "BN3",
+    "split": "test",
+    "clean_sha256": "f307d1b4564c580339a76e30117c69a02beca494d103b9420eb863f58cd7879d",
+    "segments": 2,
+    "seconds": 24.93199546485261
+  },
+  {
+    "performance_id": "05_Funk1-114-Ab_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "fb8478e7674504f95984a331bfb6f3161727191a5c82fd9e93303bbb81d00ab5",
+    "segments": 2,
+    "seconds": 25.258390022675737
+  },
+  {
+    "performance_id": "05_Funk1-97-C_comp",
+    "group_id": "Funk1",
+    "split": "train",
+    "clean_sha256": "e392d28989130f9f9cd2ee24506355710f188ffe6128d6e6bc3063f01b6c699b",
+    "segments": 2,
+    "seconds": 29.688390022675737
+  },
+  {
+    "performance_id": "05_Funk2-108-Eb_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "9a02e85323275b3cdce6057d37da7f22e51f318c222d7a44ebe92cd5ff74b276",
+    "segments": 2,
+    "seconds": 35.54839002267574
+  },
+  {
+    "performance_id": "05_Funk2-119-G_comp",
+    "group_id": "Funk2",
+    "split": "val",
+    "clean_sha256": "89794d12d41e9355e3924922a09e29d292ca518a6c00a0f3072d02066f066c95",
+    "segments": 2,
+    "seconds": 32.26319727891156
+  },
+  {
+    "performance_id": "05_Funk3-112-C#_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "e1551254c0c1d5a5e546726cfa7f16763e3d8b509733170b4927175aeecb80e7",
+    "segments": 2,
+    "seconds": 34.284399092970524
+  },
+  {
+    "performance_id": "05_Funk3-98-A_comp",
+    "group_id": "Funk3",
+    "split": "test",
+    "clean_sha256": "78cc477ecc37f4432527a00693d077325a27fe41dda9713263536f6b19a15f91",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  },
+  {
+    "performance_id": "05_Jazz1-130-D_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "d25672c98ef2112cd84c856ceef3b7f1802fa175ba5168318c629a6ad365f2da",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "05_Jazz1-200-B_comp",
+    "group_id": "Jazz1",
+    "split": "train",
+    "clean_sha256": "44746545af79ab4dfa37e207121792f97ba541b810f65b0990f74bcfba51f7b1",
+    "segments": 1,
+    "seconds": 14.4
+  },
+  {
+    "performance_id": "05_Jazz2-110-Bb_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "46dfbc44a8421bfbc71d51faa99976d6b2dbce8f87dd5bf8bb72cf21dd6a2e64",
+    "segments": 2,
+    "seconds": 34.90319727891156
+  },
+  {
+    "performance_id": "05_Jazz2-187-F#_comp",
+    "group_id": "Jazz2",
+    "split": "test",
+    "clean_sha256": "775e6dcc59ecd4a5045f75b98edb26af96f1977b3771205f715c33a3ce1aee4b",
+    "segments": 1,
+    "seconds": 20.531995464852606
+  },
+  {
+    "performance_id": "05_Jazz3-137-Eb_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "4475a05a436feb23e932c972c483d71ecb759ef8824db313170ae9e1b238db37",
+    "segments": 2,
+    "seconds": 28.023197278911564
+  },
+  {
+    "performance_id": "05_Jazz3-150-C_comp",
+    "group_id": "Jazz3",
+    "split": "train",
+    "clean_sha256": "3569ad3bc8e216d0596b36814253e021acf0422a7f6b323a78844fe8ae830f46",
+    "segments": 2,
+    "seconds": 25.6
+  },
+  {
+    "performance_id": "05_Rock1-130-A_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "e8d695d80153558052d70211bb5e31724e57af9aa82f9c6dd933fbed7a4c89b1",
+    "segments": 1,
+    "seconds": 22.14721088435374
+  },
+  {
+    "performance_id": "05_Rock1-90-C#_comp",
+    "group_id": "Rock1",
+    "split": "train",
+    "clean_sha256": "65bac69a8c0da6799ce8848e31ef8d0f557213e582dcc4203b0aecf7cc179c95",
+    "segments": 2,
+    "seconds": 32.0
+  },
+  {
+    "performance_id": "05_Rock2-142-D_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "7e47853c7694da925e2ec639df096edd75c48514810609911685ce61faddfd9a",
+    "segments": 2,
+    "seconds": 27.041609977324264
+  },
+  {
+    "performance_id": "05_Rock2-85-F_comp",
+    "group_id": "Rock2",
+    "split": "test",
+    "clean_sha256": "67bf7301db89e19d71f413c0db3ac569607740aa2db9e409067a6b354455b32c",
+    "segments": 2,
+    "seconds": 45.173197278911566
+  },
+  {
+    "performance_id": "05_Rock3-117-Bb_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "2d6de61c4ca896dcdb98c8884e1e7ff540721f03a47a0fa205d2bcc430d7ca54",
+    "segments": 2,
+    "seconds": 32.81639455782313
+  },
+  {
+    "performance_id": "05_Rock3-148-C_comp",
+    "group_id": "Rock3",
+    "split": "train",
+    "clean_sha256": "ba1ce80e284713fca5bacac994ef2160233965977ce048a5a8f4ec6872651426",
+    "segments": 2,
+    "seconds": 25.94079365079365
+  },
+  {
+    "performance_id": "05_SS1-100-C#_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "f2b8e3de23760d0497f7e14811cddc5f8b3a622806aba2c45220e0e9def748ac",
+    "segments": 2,
+    "seconds": 28.8
+  },
+  {
+    "performance_id": "05_SS1-68-E_comp",
+    "group_id": "SS1",
+    "split": "train",
+    "clean_sha256": "f71bbe2bf95ce7298d30066092013e40e06476bbfa3b2bf2737ea6a722050e35",
+    "segments": 2,
+    "seconds": 42.34639455782313
+  },
+  {
+    "performance_id": "05_SS2-107-Ab_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "8e1d09b67dae34bc9e8f3caa59004eaa5000434d93afc96cdf9b0b78c4bdc32e",
+    "segments": 2,
+    "seconds": 35.88639455782313
+  },
+  {
+    "performance_id": "05_SS2-88-F_comp",
+    "group_id": "SS2",
+    "split": "train",
+    "clean_sha256": "020287ddf5664f52dbf12e87d084e87854f63c5eef1d83c981ce64b34254d598",
+    "segments": 2,
+    "seconds": 43.62920634920635
+  },
+  {
+    "performance_id": "05_SS3-84-Bb_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "b2beabf7395bd50db6b442fd6dc878469fd97eead2b54d7aad5eb6f9544af172",
+    "segments": 2,
+    "seconds": 45.70759637188209
+  },
+  {
+    "performance_id": "05_SS3-98-C_comp",
+    "group_id": "SS3",
+    "split": "test",
+    "clean_sha256": "d764a101baf87240f065cd3c3d4d589e03940eb00195bc843af1b06e6ab734a5",
+    "segments": 2,
+    "seconds": 39.17879818594105
+  }
+]

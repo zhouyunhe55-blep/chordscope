@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "seed": 20261129,
+      "method": "C1",
+      "best_epoch": 12,
+      "checkpoint": "20261129\\C1.pt",
+      "checkpoint_sha256": "b9f6519b0a6f432a4e3ca023fa81af09091379eeebd494131c1cfb93cdcf743f"
+    },
+    {
+      "seed": 20261129,
+      "method": "C2",
+      "best_epoch": 12,
+      "checkpoint": "20261129\\C2.pt",
+      "checkpoint_sha256": "fbfff9b153d70560fec550bda17e4cacf83ac0d30c190a957a3bf909cd08c21f"
+    },
+    {
+      "seed": 20261130,
+      "method": "C1",
+      "best_epoch": 12,
+      "checkpoint": "20261130\\C1.pt",
+      "checkpoint_sha256": "7d46c3b6dfe20d10569b580a14538f6fc61a1eb4e3ee98e99aa2af5f6eb903f6"
+    },
+    {
+      "seed": 20261130,
+      "method": "C2",
+      "best_epoch": 12,
+      "checkpoint": "20261130\\C2.pt",
+      "checkpoint_sha256": "00df9ebd54db57331c38e3107183521296253aad5657d16e5008db7782dc1441"
+    },
+    {
+      "seed": 20261131,
+      "method": "C1",
+      "best_epoch": 12,
+      "checkpoint": "20261131\\C1.pt",
+      "checkpoint_sha256": "f05eb0f9e8b26458d23f1cf54f82615505908392fc49735ba360463da5263d2a"
+    },
+    {
+      "seed": 20261131,
+      "method": "C2",
+      "best_epoch": 12,
+      "checkpoint": "20261131\\C2.pt",
+      "checkpoint_sha256": "4411e50cc8984f6165a6497ceb5cded19aa61d5d7ddbdf4cce4a309e3ac7fff4"
+    }
+  ],
+  "cache_manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+  "completed_unix": 1795883161.089143,
+  "test_targets_loaded": false,
+  "total_optimizer_steps": 7200
+}

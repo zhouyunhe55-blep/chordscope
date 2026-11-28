@@ -1,0 +1,23 @@
+{
+  "previous_pilot_roles": {
+    "train": [
+      "00_BN3-119-G_comp",
+      "00_Funk3-112-C#_comp",
+      "00_SS3-84-Bb_comp",
+      "01_BN3-119-G_comp",
+      "01_Funk3-112-C#_comp",
+      "01_SS3-84-Bb_comp"
+    ],
+    "val": [],
+    "test": [
+      "00_Jazz2-110-Bb_comp",
+      "00_Rock2-142-D_comp",
+      "01_Jazz2-110-Bb_comp",
+      "01_Rock2-142-D_comp"
+    ]
+  },
+  "new_performances_to_pilot": 49,
+  "entire_experiment_is_a_fresh_blind_test": false,
+  "current_training_started_from_original_weights": true,
+  "note": "Post-hoc exposure audit; the main frozen test remains all 59 performances."
+}

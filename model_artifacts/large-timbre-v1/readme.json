@@ -1,0 +1,8 @@
+{
+  "audio_included": false,
+  "weights_included": false,
+  "references": "GuitarSet CC BY 4.0, doi:10.5281/zenodo.3371780",
+  "note": "Augmented/microphone views and segments do not increase independent composition count",
+  "runtime_reports": "runs/robustness/large-evaluation-v1 and large-live-v1",
+  "production_changed": false
+}

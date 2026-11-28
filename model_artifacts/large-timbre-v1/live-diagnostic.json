@@ -1,0 +1,1785 @@
+{
+  "metric": "weak-reference agreement NOT accuracy",
+  "cases": [
+    {
+      "id": "mama-tried",
+      "title": "Mama Tried",
+      "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/MamaTried.pdf",
+      "previously_inspected": true,
+      "eligible_seconds": 52.5,
+      "C0": {
+        "agreement_mean": 0.8495238095238096,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.8501587301587302,
+        "seed_std": 0.0010997147984564645
+      },
+      "C2": {
+        "agreement_mean": 0.8501587301587302,
+        "seed_std": 0.0010997147984564645
+      }
+    },
+    {
+      "id": "el-paso",
+      "title": "El Paso",
+      "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/ElPaso.pdf",
+      "previously_inspected": true,
+      "eligible_seconds": 68.19999999999999,
+      "C0": {
+        "agreement_mean": 0.9428152492668623,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.9535679374389052,
+        "seed_std": 0.0008465546469055449
+      },
+      "C2": {
+        "agreement_mean": 0.9540566959921799,
+        "seed_std": 0.0008465546469055448
+      }
+    },
+    {
+      "id": "not-fade-away",
+      "title": "Not Fade Away",
+      "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/NotFadeAway.pdf",
+      "previously_inspected": true,
+      "eligible_seconds": 58.8,
+      "C0": {
+        "agreement_mean": 0.9353741496598639,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.933673469387755,
+        "seed_std": 0.0
+      },
+      "C2": {
+        "agreement_mean": 0.933673469387755,
+        "seed_std": 0.0
+      }
+    },
+    {
+      "id": "mama-tried--palladium-1977",
+      "title": "Mama Tried",
+      "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/MamaTried.pdf",
+      "previously_inspected": false,
+      "eligible_seconds": 36.0,
+      "C0": {
+        "agreement_mean": 0.8999999999999998,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.8861111111111111,
+        "seed_std": 0.01546601211897224
+      },
+      "C2": {
+        "agreement_mean": 0.8749999999999999,
+        "seed_std": 0.00962250448649373
+      }
+    },
+    {
+      "id": "not-fade-away--buffalo-1977",
+      "title": "Not Fade Away",
+      "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/NotFadeAway.pdf",
+      "previously_inspected": false,
+      "eligible_seconds": 96.9,
+      "C0": {
+        "agreement_mean": 0.8266253869969039,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.8214654282765737,
+        "seed_std": 0.008937310668570033
+      },
+      "C2": {
+        "agreement_mean": 0.8214654282765737,
+        "seed_std": 0.008937310668570033
+      }
+    },
+    {
+      "id": "el-paso--red-rocks-1978",
+      "title": "El Paso",
+      "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+      "chart_url": "https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/ElPaso.pdf",
+      "previously_inspected": false,
+      "eligible_seconds": 56.8,
+      "C0": {
+        "agreement_mean": 0.7394366197183099,
+        "seed_std": 0.0
+      },
+      "C1": {
+        "agreement_mean": 0.738262910798122,
+        "seed_std": 0.00203292348306206
+      },
+      "C2": {
+        "agreement_mean": 0.7376760563380281,
+        "seed_std": 0.006098770449186115
+      }
+    }
+  ],
+  "clips": 6,
+  "concerts": 4,
+  "songs": 3,
+  "input_seconds": 720,
+  "eligible_seconds": 369.2,
+  "human_ground_truth": false,
+  "error_free_performance_verified": false,
+  "used_for_model_selection": false,
+  "raw": {
+    "records": [
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C0",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "majmin": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "tetrads": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths_inv": {
+            "correct_seconds": 44.3,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8438095238095238
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "majmin": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "tetrads": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.900000000000006,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8361904761904763
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "majmin": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "tetrads": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.900000000000006,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8361904761904763
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "majmin": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "tetrads": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.900000000000006,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8361904761904763
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "majmin": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "tetrads": {
+            "correct_seconds": 44.6,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8495238095238096
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.900000000000006,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8361904761904763
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "majmin": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "sevenths": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "tetrads": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "sevenths_inv": {
+            "correct_seconds": 44.0,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8380952380952381
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "majmin": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "sevenths": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "tetrads": {
+            "correct_seconds": 44.7,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8514285714285715
+          },
+          "sevenths_inv": {
+            "correct_seconds": 44.0,
+            "evaluated_seconds": 52.5,
+            "accuracy": 0.8380952380952381
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 52.5,
+            "unknown_reference_seconds": 67.49999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C0",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 64.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9428152492668623
+          },
+          "majmin": {
+            "correct_seconds": 64.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9428152492668623
+          },
+          "sevenths": {
+            "correct_seconds": 50.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7419354838709677
+          },
+          "tetrads": {
+            "correct_seconds": 50.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7419354838709677
+          },
+          "sevenths_inv": {
+            "correct_seconds": 50.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7419354838709677
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "majmin": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "sevenths": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "tetrads": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "majmin": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "sevenths": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "tetrads": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.3,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7521994134897362
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "majmin": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "sevenths": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "tetrads": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "majmin": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "sevenths": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "tetrads": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.39999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7536656891495601
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "majmin": {
+            "correct_seconds": 65.0,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9530791788856307
+          },
+          "sevenths": {
+            "correct_seconds": 51.89999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7609970674486803
+          },
+          "tetrads": {
+            "correct_seconds": 51.89999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7609970674486803
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.89999999999999,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7609970674486803
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "el-paso",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "majmin": {
+            "correct_seconds": 65.1,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.9545454545454546
+          },
+          "sevenths": {
+            "correct_seconds": 51.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7565982404692082
+          },
+          "tetrads": {
+            "correct_seconds": 51.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7565982404692082
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.599999999999994,
+            "evaluated_seconds": 68.19999999999999,
+            "accuracy": 0.7565982404692082
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 68.19999999999999,
+            "unknown_reference_seconds": 51.8
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C0",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.99999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.9353741496598639
+          },
+          "majmin": {
+            "correct_seconds": 54.99999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.9353741496598639
+          },
+          "sevenths": {
+            "correct_seconds": 46.49999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7908163265306122
+          },
+          "tetrads": {
+            "correct_seconds": 46.49999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7908163265306122
+          },
+          "sevenths_inv": {
+            "correct_seconds": 46.49999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7908163265306122
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261129",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261130",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C1_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "not-fade-away",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd1977-05-08.shure57.stevenson.29303.flac16",
+        "method": "C2_20261131",
+        "previously_inspected": true,
+        "scores": {
+          "root": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "majmin": {
+            "correct_seconds": 54.89999999999999,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.933673469387755
+          },
+          "sevenths": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "tetrads": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "sevenths_inv": {
+            "correct_seconds": 43.8,
+            "evaluated_seconds": 58.8,
+            "accuracy": 0.7448979591836734
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 58.8,
+            "unknown_reference_seconds": 61.19999999999999
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C0",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 32.39999999999999,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8999999999999998
+          },
+          "majmin": {
+            "correct_seconds": 32.39999999999999,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8999999999999998
+          },
+          "sevenths": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "tetrads": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "sevenths_inv": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C1_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 31.999999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8888888888888888
+          },
+          "majmin": {
+            "correct_seconds": 31.999999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8888888888888888
+          },
+          "sevenths": {
+            "correct_seconds": 30.099999999999994,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8361111111111109
+          },
+          "tetrads": {
+            "correct_seconds": 30.099999999999994,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8361111111111109
+          },
+          "sevenths_inv": {
+            "correct_seconds": 30.099999999999994,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8361111111111109
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C2_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "majmin": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "sevenths": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "tetrads": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "sevenths_inv": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C1_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "majmin": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "sevenths": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "tetrads": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "sevenths_inv": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C2_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "majmin": {
+            "correct_seconds": 31.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8694444444444444
+          },
+          "sevenths": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "tetrads": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "sevenths_inv": {
+            "correct_seconds": 29.399999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8166666666666665
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C1_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 32.39999999999999,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8999999999999998
+          },
+          "majmin": {
+            "correct_seconds": 32.39999999999999,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8999999999999998
+          },
+          "sevenths": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "tetrads": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "sevenths_inv": {
+            "correct_seconds": 30.499999999999996,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8472222222222221
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "mama-tried--palladium-1977",
+        "title": "Mama Tried",
+        "source_url": "https://archive.org/details/gd77-04-30.moore.minches.17952.sbeok.shnf",
+        "method": "C2_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 31.899999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.886111111111111
+          },
+          "majmin": {
+            "correct_seconds": 31.899999999999995,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.886111111111111
+          },
+          "sevenths": {
+            "correct_seconds": 30.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8416666666666666
+          },
+          "tetrads": {
+            "correct_seconds": 30.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8416666666666666
+          },
+          "sevenths_inv": {
+            "correct_seconds": 30.299999999999997,
+            "evaluated_seconds": 36.0,
+            "accuracy": 0.8416666666666666
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 36.0,
+            "unknown_reference_seconds": 84.0
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C0",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "sevenths": {
+            "correct_seconds": 54.699999999999996,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5644994840041279
+          },
+          "tetrads": {
+            "correct_seconds": 54.699999999999996,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5644994840041279
+          },
+          "sevenths_inv": {
+            "correct_seconds": 54.699999999999996,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5644994840041279
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C1_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "sevenths": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "tetrads": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "sevenths_inv": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C2_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "sevenths": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "tetrads": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "sevenths_inv": {
+            "correct_seconds": 46.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.4809081527347781
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C1_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "sevenths": {
+            "correct_seconds": 51.5,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5314757481940144
+          },
+          "tetrads": {
+            "correct_seconds": 51.5,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5314757481940144
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.5,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5314757481940144
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C2_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "sevenths": {
+            "correct_seconds": 51.4,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5304437564499483
+          },
+          "tetrads": {
+            "correct_seconds": 51.4,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5304437564499483
+          },
+          "sevenths_inv": {
+            "correct_seconds": 51.4,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5304437564499483
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C1_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 78.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8111455108359132
+          },
+          "sevenths": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "tetrads": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "sevenths_inv": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "not-fade-away--buffalo-1977",
+        "title": "Not Fade Away",
+        "source_url": "https://archive.org/details/gd77-05-09.aud.maizner.vernon.8036.sbeok.shnf",
+        "method": "C2_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 80.1,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8266253869969039
+          },
+          "majmin": {
+            "correct_seconds": 78.6,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.8111455108359132
+          },
+          "sevenths": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "tetrads": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "sevenths_inv": {
+            "correct_seconds": 50.0,
+            "evaluated_seconds": 96.9,
+            "accuracy": 0.5159958720330237
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 96.9,
+            "unknown_reference_seconds": 23.099999999999994
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C0",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.3,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7623239436619719
+          },
+          "majmin": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "tetrads": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths_inv": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C1_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.599999999999994,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7676056338028169
+          },
+          "majmin": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths": {
+            "correct_seconds": 40.2,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7077464788732395
+          },
+          "tetrads": {
+            "correct_seconds": 40.2,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7077464788732395
+          },
+          "sevenths_inv": {
+            "correct_seconds": 40.2,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7077464788732395
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C2_20261129",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.3,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7623239436619719
+          },
+          "majmin": {
+            "correct_seconds": 41.7,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7341549295774649
+          },
+          "sevenths": {
+            "correct_seconds": 38.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.6778169014084507
+          },
+          "tetrads": {
+            "correct_seconds": 38.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.6778169014084507
+          },
+          "sevenths_inv": {
+            "correct_seconds": 38.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.6778169014084507
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C1_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.599999999999994,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7676056338028169
+          },
+          "majmin": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "tetrads": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths_inv": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C2_20261130",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.9,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.772887323943662
+          },
+          "majmin": {
+            "correct_seconds": 42.3,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7447183098591549
+          },
+          "sevenths": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "tetrads": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "sevenths_inv": {
+            "correct_seconds": 42.0,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7394366197183099
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C1_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.4,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7640845070422535
+          },
+          "majmin": {
+            "correct_seconds": 41.8,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7359154929577465
+          },
+          "sevenths": {
+            "correct_seconds": 41.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7306338028169015
+          },
+          "tetrads": {
+            "correct_seconds": 41.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7306338028169015
+          },
+          "sevenths_inv": {
+            "correct_seconds": 41.5,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7306338028169015
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      },
+      {
+        "song": "el-paso--red-rocks-1978",
+        "title": "El Paso",
+        "source_url": "https://archive.org/details/gd1978-07-08.fob.knight.motb-0068.91766.flac16",
+        "method": "C2_20261131",
+        "previously_inspected": false,
+        "scores": {
+          "root": {
+            "correct_seconds": 43.3,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7623239436619719
+          },
+          "majmin": {
+            "correct_seconds": 41.7,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7341549295774649
+          },
+          "sevenths": {
+            "correct_seconds": 41.4,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7288732394366197
+          },
+          "tetrads": {
+            "correct_seconds": 41.4,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7288732394366197
+          },
+          "sevenths_inv": {
+            "correct_seconds": 41.4,
+            "evaluated_seconds": 56.8,
+            "accuracy": 0.7288732394366197
+          },
+          "coverage": {
+            "total_seconds": 119.99999999999999,
+            "known_reference_seconds": 56.8,
+            "unknown_reference_seconds": 63.19999999999999
+          }
+        }
+      }
+    ],
+    "metric_type": "weak_reference_agreement_NOT_accuracy",
+    "manifest_sha256": "1747e03c3a9c9639c8985de1fc49c6e60d71a3d58cc37c7b0cdab269fee1de44",
+    "training_complete_sha256": "5c387cb2c1050e5be0cdde084893b257beef4c6421b1ab1f249d5be2cbb63d6d",
+    "clips": 6,
+    "concerts": 4,
+    "songs": 3,
+    "input_seconds": 720,
+    "human_ground_truth": false,
+    "performance_error_free_verified": false,
+    "used_for_training_or_checkpoint_selection": false
+  }
+}

@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import random
+from types import SimpleNamespace
 import numpy as np
 import torch
 from torch.nn import functional as F
@@ -14,9 +15,11 @@ from .prepare import validate_splits
 from .tone import ToneModel, tone_statistics, TONE_SCHEMA
 
 
-def load(manifest):
+def load(manifest, splits=None):
     rows = [json.loads(s) for s in manifest.read_text(encoding='utf-8').splitlines() if s]
     validate_splits(rows)
+    if splits is not None:
+        rows = [r for r in rows if r['split'] in splits]
     data = {}
     for row in rows:
         if row['feature_schema'] != TONE_SCHEMA:
@@ -57,21 +60,17 @@ def validation(model, rows, data):
         return float(supervised(torch.cat(outputs), torch.cat(targets)))
 
 
-def main():
-    p = argparse.ArgumentParser(__doc__)
-    p.add_argument('--manifest', type=Path, required=True)
-    p.add_argument('--output', type=Path, required=True)
-    p.add_argument('--method', choices=('C1', 'C2', 'C3'), required=True)
-    p.add_argument('--epochs', type=int, default=6)
-    p.add_argument('--steps', type=int, default=30)
-    p.add_argument('--seed', type=int, default=20261128)
-    a = p.parse_args()
-    if a.epochs < 1 or a.steps < 1:
-        p.error('Positive epochs and steps required')
+def train(manifest, output, method, epochs=6, steps=30, seed=20261128, *, loaded=None, native=None):
+    a=SimpleNamespace(manifest=Path(manifest),output=Path(output),method=method,
+                      epochs=epochs,steps=steps,seed=seed)
+    if a.epochs < 1 or a.steps < 1 or method not in ('C1','C2','C3'):
+        raise ValueError('Valid method and positive epochs and steps required')
     random.seed(a.seed); np.random.seed(a.seed); torch.manual_seed(a.seed)
     torch.cuda.manual_seed_all(a.seed); torch.set_num_threads(4)
-    rows, data = load(a.manifest)
-    native = Native(0)
+    rows, data = loaded if loaded is not None else load(a.manifest, {'train','val'})
+    if any(r['split']=='test' for r in rows):
+        raise ValueError('Training loader must not receive test rows')
+    native = native if native is not None else Native(0)
     if any(r['encoder_sha256'] != native.sha256 for r in rows):
         raise ValueError('Prefix cache encoder mismatch')
     model = ToneModel(native.net.chordfor.conformer_layers[-1], native.head, a.method).cuda()
@@ -129,6 +128,19 @@ def main():
         manifest_sha256=fingerprint, context=64, core=192, selection='validation component loss only',
         limitation='CQT summary is a tone proxy, not a disentangled tone embedding or Ti-hFT reproduction')
     (a.output/(a.method+'-training.json')).write_text(json.dumps(report, indent=2), encoding='utf-8')
+    return report
+
+
+def main():
+    p = argparse.ArgumentParser(__doc__)
+    p.add_argument('--manifest', type=Path, required=True)
+    p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--method', choices=('C1', 'C2', 'C3'), required=True)
+    p.add_argument('--epochs', type=int, default=6)
+    p.add_argument('--steps', type=int, default=30)
+    p.add_argument('--seed', type=int, default=20261128)
+    a = p.parse_args()
+    train(a.manifest,a.output,a.method,a.epochs,a.steps,a.seed)
 
 
 if __name__ == '__main__':

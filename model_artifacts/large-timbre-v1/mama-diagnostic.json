@@ -1,0 +1,62 @@
+{
+  "mama-tried": {
+    "changes_per_minute": 35.0,
+    "distinct_model_labels": [
+      "A:maj",
+      "B:min",
+      "C:maj",
+      "D:maj",
+      "G:maj",
+      "N"
+    ],
+    "proxy_disagreement_seconds": 9.3,
+    "disagreement_where_both_models_agree_seconds": 7.2,
+    "reference_chord_seconds": {
+      "A:maj": 18.5,
+      "B:min": 3.3000000000000003,
+      "C:maj": 1.8,
+      "D:maj": 28.5,
+      "G:maj": 0.4,
+      "X": 67.5
+    },
+    "model_segments": 71
+  },
+  "el-paso": {
+    "changes_per_minute": 17.5,
+    "distinct_model_labels": [
+      "A:7",
+      "A:maj",
+      "D:7",
+      "D:maj",
+      "G:maj",
+      "N"
+    ],
+    "proxy_disagreement_seconds": 3.8000000000000003,
+    "disagreement_where_both_models_agree_seconds": 3.8000000000000003,
+    "reference_chord_seconds": {
+      "A:maj": 18.1,
+      "D:maj": 35.9,
+      "G:maj": 14.200000000000001,
+      "X": 51.800000000000004
+    },
+    "model_segments": 39
+  },
+  "not-fade-away": {
+    "changes_per_minute": 1.5,
+    "distinct_model_labels": [
+      "A:maj",
+      "E:7",
+      "E:maj",
+      "N"
+    ],
+    "proxy_disagreement_seconds": 3.9000000000000004,
+    "disagreement_where_both_models_agree_seconds": 3.2,
+    "reference_chord_seconds": {
+      "A:maj": 5.6000000000000005,
+      "D:maj": 1.1,
+      "E:maj": 52.1,
+      "X": 61.2
+    },
+    "model_segments": 8
+  }
+}

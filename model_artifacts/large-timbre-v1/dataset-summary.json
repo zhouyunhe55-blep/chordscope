@@ -1,0 +1,31 @@
+{
+  "recordings": {
+    "train": 95,
+    "val": 24,
+    "test": 59
+  },
+  "unique_performance_seconds": {
+    "train": 2689.161496598639,
+    "val": 721.4878911564626,
+    "test": 2034.236712018141
+  },
+  "unique_segments": {
+    "train": 161,
+    "val": 42,
+    "test": 112
+  },
+  "condition_views": {
+    "train": 644,
+    "val": 168,
+    "test": 560
+  },
+  "condition_seconds": {
+    "train": 10756.645986394513,
+    "val": 2885.951564625854,
+    "test": 10171.183560090722
+  },
+  "total_rows": 1372,
+  "manifest_sha256": "147a986a07060ea1f57ba3695e6448b63bdfa3b753df9ce005879e3231d50f7b",
+  "protocol_sha256": "cf7454bdb8f9c8d3f6df2bfbe91dd7f53a5e0e1fc5d3f609882b178aa10e3197",
+  "augmented_views_are_not_independent_performances": true
+}

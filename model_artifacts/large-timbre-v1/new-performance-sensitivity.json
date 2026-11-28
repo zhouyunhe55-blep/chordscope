@@ -1,0 +1,77 @@
+{
+  "post_hoc_sensitivity_not_preregistered_test": true,
+  "performances": 49,
+  "selection": "Exclude every recording present anywhere in the earlier pilot",
+  "results": {
+    "clean": {
+      "C0": {
+        "root": 0.8658160675148168,
+        "full_structure": 0.42763197760227234
+      },
+      "C1": {
+        "root": 0.8686214417474128,
+        "full_structure": 0.45138670024937705
+      },
+      "C2": {
+        "root": 0.8696728226584675,
+        "full_structure": 0.4496145036045428
+      }
+    },
+    "overdrive": {
+      "C0": {
+        "root": 0.8225554079008978,
+        "full_structure": 0.38187569616782874
+      },
+      "C1": {
+        "root": 0.8294751681046643,
+        "full_structure": 0.3945309514042692
+      },
+      "C2": {
+        "root": 0.8283870577294681,
+        "full_structure": 0.3916063678219908
+      }
+    },
+    "room_noise": {
+      "C0": {
+        "root": 0.8608246221127953,
+        "full_structure": 0.41056973814882614
+      },
+      "C1": {
+        "root": 0.8669905809055739,
+        "full_structure": 0.42589510706192685
+      },
+      "C2": {
+        "root": 0.8656912761115632,
+        "full_structure": 0.4264827784881931
+      }
+    },
+    "microphone": {
+      "C0": {
+        "root": 0.8521331360397971,
+        "full_structure": 0.41838663075841453
+      },
+      "C1": {
+        "root": 0.861453910102314,
+        "full_structure": 0.44442843508491137
+      },
+      "C2": {
+        "root": 0.859330129270452,
+        "full_structure": 0.44470514353327145
+      }
+    },
+    "unseen_hardclip": {
+      "C0": {
+        "root": 0.8004371191820491,
+        "full_structure": 0.35612838664030844
+      },
+      "C1": {
+        "root": 0.8109062853147554,
+        "full_structure": 0.36380249973505424
+      },
+      "C2": {
+        "root": 0.8115949627674113,
+        "full_structure": 0.36290845651389947
+      }
+    }
+  }
+}

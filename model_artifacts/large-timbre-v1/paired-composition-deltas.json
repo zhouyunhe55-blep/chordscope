@@ -1,0 +1,232 @@
+{
+  "clean": {
+    "C1": {
+      "root": {
+        "delta": 0.0024428535648135445,
+        "composition_bootstrap_ci95": [
+          -0.008876687928909313,
+          0.009782529458537739
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.0206603387914526,
+        "composition_bootstrap_ci95": [
+          0.006247031118572734,
+          0.033841453362141775
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    },
+    "C2": {
+      "root": {
+        "delta": 0.003104899118144656,
+        "composition_bootstrap_ci95": [
+          -0.006719516702003783,
+          0.009816240598424513
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.018286106462265167,
+        "composition_bootstrap_ci95": [
+          0.0032083389542110017,
+          0.03296787301223977
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    }
+  },
+  "overdrive": {
+    "C1": {
+      "root": {
+        "delta": 0.005510138822862761,
+        "composition_bootstrap_ci95": [
+          0.0004494239667812902,
+          0.009886076447116799
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.011012883436341915,
+        "composition_bootstrap_ci95": [
+          0.0040251226151855335,
+          0.019262453376089127
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    },
+    "C2": {
+      "root": {
+        "delta": 0.004536094790375604,
+        "composition_bootstrap_ci95": [
+          -0.0018028837274783975,
+          0.009635833326374191
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.007782557719226315,
+        "composition_bootstrap_ci95": [
+          0.002787537439307741,
+          0.012787337476630347
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    }
+  },
+  "room_noise": {
+    "C1": {
+      "root": {
+        "delta": 0.0029982292874995192,
+        "composition_bootstrap_ci95": [
+          -0.003269478911022126,
+          0.008026432089174489
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.012780523066891984,
+        "composition_bootstrap_ci95": [
+          0.00488654395164334,
+          0.02023260219137844
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    },
+    "C2": {
+      "root": {
+        "delta": 0.0015371632387687908,
+        "composition_bootstrap_ci95": [
+          -0.0050789566076415455,
+          0.007124733774295626
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.013199057612101307,
+        "composition_bootstrap_ci95": [
+          0.00477829772486643,
+          0.021187466731811388
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    }
+  },
+  "microphone": {
+    "C1": {
+      "root": {
+        "delta": 0.00559750567976534,
+        "composition_bootstrap_ci95": [
+          -0.0051341745546977235,
+          0.01542393295393874
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.022658447382417728,
+        "composition_bootstrap_ci95": [
+          -0.0004434806738261868,
+          0.0421995413948559
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    },
+    "C2": {
+      "root": {
+        "delta": 0.003335219451235451,
+        "composition_bootstrap_ci95": [
+          -0.008927390818244901,
+          0.013806829624714875
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.022122987721187037,
+        "composition_bootstrap_ci95": [
+          -0.003736298695947208,
+          0.04286832753177663
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    }
+  },
+  "unseen_hardclip": {
+    "C1": {
+      "root": {
+        "delta": 0.00675087229469519,
+        "composition_bootstrap_ci95": [
+          -0.002354355432397795,
+          0.0150516111518837
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.0028421668813086664,
+        "composition_bootstrap_ci95": [
+          -0.009665883667253067,
+          0.01496113995536369
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    },
+    "C2": {
+      "root": {
+        "delta": 0.006910676393775117,
+        "composition_bootstrap_ci95": [
+          -0.0017512693117835805,
+          0.015303182193702755
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      },
+      "full_structure": {
+        "delta": 0.00245509674065219,
+        "composition_bootstrap_ci95": [
+          -0.010484420250677848,
+          0.015295731798716752
+        ],
+        "compositions": 5,
+        "resamples": 2000,
+        "limitation": "five composition groups; seed-mean effect, not a claim about unseen performers or live music"
+      }
+    }
+  }
+}

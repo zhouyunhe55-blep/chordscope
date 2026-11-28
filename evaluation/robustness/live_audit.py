@@ -93,8 +93,10 @@ def prepare():
     if manifest_path.exists():
         raise ValueError('Frozen audit already exists. Use a NEW output directory for a new protocol.')
     rows = []
-    metadata = json.loads((SOURCE/'cornell-metadata.json').read_text(encoding='utf-8'))
     for case in CASES:
+        archive=case.get('archive',ARCHIVE)
+        metadata_name=case.get('metadata_file','cornell-metadata.json')
+        metadata=json.loads((SOURCE/metadata_name).read_text(encoding='utf-8'))
         path = SOURCE/case['track']
         expected = next(f['md5'] for f in metadata['files'] if f['name'] == path.name)
         if hashlib.md5(path.read_bytes()).hexdigest() != expected:
@@ -146,8 +148,8 @@ def prepare():
         save(reference, reference_data)
         np.savez_compressed(OUTPUT/(case['id']+'-evidence.npz'), chroma=chroma, times=times,
             margin=margins, eligible=mask, proxy=proxy.astype(str), weights=weights)
-        row = dict(**case, source_url='https://archive.org/details/'+ARCHIVE,
-            download_url='https://archive.org/download/'+ARCHIVE+'/'+path.name,
+        row = dict(**case, source_url='https://archive.org/details/'+archive,
+            download_url='https://archive.org/download/'+archive+'/'+path.name,
             chart_page='https://jdarks.com/grateful-dead',
             chart_url='https://img1.wsimg.com/blobby/go/d1ef9b66-7764-42bb-89ef-b2ce80022f37/downloads/'+case['chart']+'.pdf',
             source_md5=expected, source_sha256=digest(path), chart_sha256=digest(SOURCE/(case['chart']+'.pdf')),
@@ -157,7 +159,8 @@ def prepare():
         rows.append(row)
         print(case['id'],'frozen proxy seconds',round(row['eligible_seconds'],1),flush=True)
     save(manifest_path,dict(parameters=PARAMETERS, cases=rows, created_unix=time.time(),
-        candidate_outputs_used=False, independent_concerts=1, independent_songs=3,
+        candidate_outputs_used=False, independent_concerts=len({r['source_url'] for r in rows}),
+        independent_songs=len({r['title'] for r in rows}),
         performance_error_free_verified=False, human_timed_ground_truth=False))
 
 

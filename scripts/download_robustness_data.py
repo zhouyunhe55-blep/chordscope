@@ -14,7 +14,11 @@ def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('--output', type=Path, default=Path('datasets/robustness/guitarset'))
     parser.add_argument('--proxy')
+    parser.add_argument('--include-microphone', action='store_true',
+                        help='Also fetch the paired real microphone recording domain')
     args = parser.parse_args()
+    if args.include_microphone:
+        FILES['audio_mono-mic.zip'] = (656927981, '275966d6610ac34999b58426beb119c3')
     args.output.mkdir(parents=True, exist_ok=True)
     opener = urllib.request.build_opener(urllib.request.ProxyHandler(
         {'https': args.proxy} if args.proxy else None))
@@ -41,7 +45,7 @@ def main():
                     raise ValueError('Unsafe ZIP member')
                 if target.is_symlink():
                     raise ValueError('Symlink ZIP destination')
-                if not item.is_dir() and item.filename.endswith(('.jams', '_mix.wav')):
+                if not item.is_dir() and item.filename.endswith(('.jams', '_mix.wav', '_mic.wav')):
                     if not target.exists() or target.stat().st_size != item.file_size:
                         archive.extract(item, destination)
         print('Verified and extracted', name, flush=True)

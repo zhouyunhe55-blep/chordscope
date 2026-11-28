@@ -1,0 +1,21 @@
+{
+  "training_complete_sha256": "5c387cb2c1050e5be0cdde084893b257beef4c6421b1ab1f249d5be2cbb63d6d",
+  "cache_manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+  "production_model_changed": false,
+  "test_groups": [
+    "BN3",
+    "Funk3",
+    "Jazz2",
+    "Rock2",
+    "SS3"
+  ],
+  "independent_test_performances": 59,
+  "independent_test_segments": 112,
+  "test_condition_views": 560,
+  "limitations": [
+    "acoustic guitar with paired real microphone and synthetic effects; not a real-live accuracy benchmark",
+    "only five composition groups, shared performers, unknown upstream pretraining overlap",
+    "semi-automatic performed labels with manual verification; known timing-issue recordings excluded",
+    "all seeds reported, no test-score checkpoint selection or production promotion"
+  ]
+}
