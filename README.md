@@ -6,7 +6,9 @@ The repository includes the trained **lightweight CPU model**, all four lightwei
 
 ## Research plan
 
-See the [Chinese research proposal for robust chord recognition under distortion and live recording conditions](docs/ROBUST_CHORD_RECOGNITION_PLAN.md). It proposes paired timbre-consistency training and component-wise fusion of mix, accompaniment and bass evidence, with controlled experiments and a staged evaluation plan. This is planned research; the methods and accuracy gains have not been implemented or validated.
+See the [Chinese research proposal for robust chord recognition under distortion and live recording conditions](docs/ROBUST_CHORD_RECOGNITION_PLAN.md). It proposes paired timbre-consistency training and component-wise fusion of mix, accompaniment and bass evidence, with controlled experiments and a staged evaluation plan. The proposal describes the full research objectives; broad robustness and accuracy gains remain unvalidated.
+
+An offline experimental implementation is now available: [setup and reproduction](docs/ROBUSTNESS_IMPLEMENTATION.md), [initial results and limitations](docs/ROBUSTNESS_RESULTS.md). It includes paired-effects training, learned gates and grouped evaluation. The pilot does not establish consistent gains under distortion, and the production model remains unchanged.
 
 ## Windows GPU workflow
 
