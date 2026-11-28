@@ -18,8 +18,11 @@ def chord_scores(reference, estimated, weights):
         raise ValueError('Unaligned predictions/references')
     result = {}
     valid_reference = np.array([r != 'X' for r in reference])
+    missing_prediction = np.array([e == 'X' for e in estimated])
+    safe_estimated = ['N' if e == 'X' else e for e in estimated]
     for name in ('root', 'majmin', 'sevenths', 'tetrads', 'sevenths_inv'):
-        scores = getattr(mir_eval.chord, name)(reference, estimated)
+        scores = getattr(mir_eval.chord, name)(reference, safe_estimated)
+        scores[missing_prediction & (scores >= 0)] = 0
         use = (scores >= 0) & valid_reference & (weights > 0)
         seconds = float(weights[use].sum())
         result[name] = dict(correct_seconds=float(np.sum(scores[use]*weights[use])),

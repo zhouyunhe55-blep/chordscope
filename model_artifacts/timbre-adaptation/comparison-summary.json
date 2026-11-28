@@ -1,0 +1,1429 @@
+{
+  "fivefold": {
+    "summary": {
+      "clean": {
+        "root": {
+          "accuracy": 0.9545275888133032,
+          "correct_seconds": 91.63464852607709,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9166771238549379,
+          "correct_seconds": 63.608163265306125,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8528987325887817,
+          "correct_seconds": 59.18258503401361,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6358352229780803,
+          "correct_seconds": 61.04018140589569,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6264901493286485,
+          "correct_seconds": 43.47210884353742,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4721844293272866,
+          "correct_seconds": 45.3297052154195,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9607116871503123,
+          "precision": 0.6274509803921569,
+          "recall": 0.7272727272727273,
+          "f1": 0.6736842105263158,
+          "mean_matched_error_seconds": 0.03002224022344726
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.3533682324829117,
+          "precision": 0.7843137254901961,
+          "recall": 0.9090909090909091,
+          "f1": 0.8421052631578948,
+          "mean_matched_error_seconds": 0.05883420581207279
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "overdrive": {
+        "root": {
+          "accuracy": 0.8771277399848829,
+          "correct_seconds": 84.20426303854873,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9133308236081483,
+          "correct_seconds": 63.37596371882086,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8852219015351153,
+          "correct_seconds": 61.425487528344675,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6398488284202571,
+          "correct_seconds": 61.42548752834467,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6529259212782867,
+          "correct_seconds": 45.30648526077098,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47194255479969777,
+          "correct_seconds": 45.30648526077097,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9101085009334509,
+          "precision": 0.6153846153846154,
+          "recall": 0.7272727272727273,
+          "f1": 0.6666666666666667,
+          "mean_matched_error_seconds": 0.02844089065417034
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 42,
+          "matched_absolute_error_seconds": 3.104816953670071,
+          "precision": 0.8076923076923077,
+          "recall": 0.9545454545454546,
+          "f1": 0.875,
+          "mean_matched_error_seconds": 0.07392421318262074
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "room_noise": {
+        "root": {
+          "accuracy": 0.9257445200302344,
+          "correct_seconds": 88.87147392290248,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9046304429664952,
+          "correct_seconds": 62.77224489795918,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8201049901702432,
+          "correct_seconds": 56.90702947845806,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6264021164021165,
+          "correct_seconds": 60.134603174603164,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5930271468607521,
+          "correct_seconds": 41.15011337868481,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4622675736961453,
+          "correct_seconds": 44.377687074829936,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.804165599658569,
+          "precision": 0.6078431372549019,
+          "recall": 0.7045454545454546,
+          "f1": 0.6526315789473683,
+          "mean_matched_error_seconds": 0.02594082579543771
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 39,
+          "matched_absolute_error_seconds": 2.4007186553665534,
+          "precision": 0.7647058823529411,
+          "recall": 0.8863636363636364,
+          "f1": 0.8210526315789474,
+          "mean_matched_error_seconds": 0.06155688859914239
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "unseen_hardclip": {
+        "root": {
+          "accuracy": 0.8418140589569162,
+          "correct_seconds": 80.81414965986393,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.8524281591165767,
+          "correct_seconds": 59.14993197278911,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.7928640147237211,
+          "correct_seconds": 55.016780045351474,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.5730914588057446,
+          "correct_seconds": 55.01678004535147,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5605680344668925,
+          "correct_seconds": 38.897777777777776,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.40518518518518537,
+          "correct_seconds": 38.89777777777778,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 33,
+          "matched_absolute_error_seconds": 1.0431354650268045,
+          "precision": 0.6346153846153846,
+          "recall": 0.75,
+          "f1": 0.6875,
+          "mean_matched_error_seconds": 0.03161016560687287
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 41,
+          "matched_absolute_error_seconds": 2.9343920376515897,
+          "precision": 0.7884615384615384,
+          "recall": 0.9318181818181818,
+          "f1": 0.8541666666666667,
+          "mean_matched_error_seconds": 0.07157053750369731
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      }
+    },
+    "promotion_allowed": false,
+    "limitations": [
+      "small reused acoustic-guitar development set"
+    ]
+  },
+  "tone": {
+    "summary": {
+      "C0 / clean": {
+        "root": {
+          "accuracy": 0.9466439909297053,
+          "correct_seconds": 90.87782312925168,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9014200861672315,
+          "correct_seconds": 62.54947845804989,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8733111640941984,
+          "correct_seconds": 60.599002267573695,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.646477702191988,
+          "correct_seconds": 62.06185941043083,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6455640607353496,
+          "correct_seconds": 44.7956462585034,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4818594104308391,
+          "correct_seconds": 46.258503401360535,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9323194578727767,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435,
+          "mean_matched_error_seconds": 0.029134983058524272
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.8044375923651543,
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1": 0.8695652173913043,
+          "mean_matched_error_seconds": 0.07011093980912886
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C1 / clean": {
+        "root": {
+          "accuracy": 0.9485789871504159,
+          "correct_seconds": 91.0635827664399,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9014200861672313,
+          "correct_seconds": 62.54947845804988,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8733111640941984,
+          "correct_seconds": 60.599002267573695,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6464777021919881,
+          "correct_seconds": 62.061859410430834,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6455640607353494,
+          "correct_seconds": 44.795646258503396,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4818594104308391,
+          "correct_seconds": 46.258503401360535,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9074234149485596,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435,
+          "mean_matched_error_seconds": 0.028356981717142488
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.6402218215497824,
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1": 0.8695652173913043,
+          "mean_matched_error_seconds": 0.06600554553874456
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C2 / clean": {
+        "root": {
+          "accuracy": 0.9485789871504159,
+          "correct_seconds": 91.0635827664399,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9014200861672313,
+          "correct_seconds": 62.54947845804988,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8733111640941984,
+          "correct_seconds": 60.599002267573695,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6464777021919881,
+          "correct_seconds": 62.061859410430834,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6455640607353494,
+          "correct_seconds": 44.795646258503396,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4818594104308391,
+          "correct_seconds": 46.258503401360535,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9074234149485596,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435,
+          "mean_matched_error_seconds": 0.028356981717142488
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.6402218215497824,
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1": 0.8695652173913043,
+          "mean_matched_error_seconds": 0.06600554553874456
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C3 / clean": {
+        "root": {
+          "accuracy": 0.9466439909297053,
+          "correct_seconds": 90.87782312925168,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9014200861672315,
+          "correct_seconds": 62.54947845804989,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8733111640941984,
+          "correct_seconds": 60.599002267573695,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.646477702191988,
+          "correct_seconds": 62.06185941043083,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6455640607353496,
+          "correct_seconds": 44.7956462585034,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4818594104308391,
+          "correct_seconds": 46.258503401360535,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9323194578727767,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435,
+          "mean_matched_error_seconds": 0.029134983058524272
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 48,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.8044375923651543,
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1": 0.8695652173913043,
+          "mean_matched_error_seconds": 0.07011093980912886
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C0 / overdrive": {
+        "root": {
+          "accuracy": 0.8776114890400606,
+          "correct_seconds": 84.2507029478458,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9123269335341114,
+          "correct_seconds": 63.30630385487529,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8796691345630987,
+          "correct_seconds": 61.040181405895694,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6358352229780802,
+          "correct_seconds": 61.04018140589568,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6522566612289289,
+          "correct_seconds": 45.26004535147393,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47145880574452015,
+          "correct_seconds": 45.26004535147392,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.7636273049552784,
+          "precision": 0.5961538461538461,
+          "recall": 0.7045454545454546,
+          "f1": 0.6458333333333334,
+          "mean_matched_error_seconds": 0.02463313886952511
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.6229657308933003,
+          "precision": 0.7692307692307693,
+          "recall": 0.9090909090909091,
+          "f1": 0.8333333333333333,
+          "mean_matched_error_seconds": 0.0655741432723325
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C1 / overdrive": {
+        "root": {
+          "accuracy": 0.8776114890400606,
+          "correct_seconds": 84.2507029478458,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9123269335341113,
+          "correct_seconds": 63.30630385487528,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8796691345630987,
+          "correct_seconds": 61.040181405895694,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6358352229780802,
+          "correct_seconds": 61.04018140589568,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6519220312042499,
+          "correct_seconds": 45.2368253968254,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47121693121693137,
+          "correct_seconds": 45.236825396825395,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.7404073503067523,
+          "precision": 0.5961538461538461,
+          "recall": 0.7045454545454546,
+          "f1": 0.6458333333333334,
+          "mean_matched_error_seconds": 0.023884108074411364
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 39,
+          "matched_absolute_error_seconds": 2.3262516513220786,
+          "precision": 0.75,
+          "recall": 0.8863636363636364,
+          "f1": 0.8125000000000001,
+          "mean_matched_error_seconds": 0.059647478239027656
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C2 / overdrive": {
+        "root": {
+          "accuracy": 0.8778533635676494,
+          "correct_seconds": 84.27392290249432,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9123269335341113,
+          "correct_seconds": 63.30630385487528,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8796691345630987,
+          "correct_seconds": 61.040181405895694,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6358352229780802,
+          "correct_seconds": 61.04018140589568,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6519220312042499,
+          "correct_seconds": 45.2368253968254,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47121693121693137,
+          "correct_seconds": 45.236825396825395,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.7404073503067523,
+          "precision": 0.5961538461538461,
+          "recall": 0.7045454545454546,
+          "f1": 0.6458333333333334,
+          "mean_matched_error_seconds": 0.023884108074411364
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 39,
+          "matched_absolute_error_seconds": 2.3262516513220786,
+          "precision": 0.75,
+          "recall": 0.8863636363636364,
+          "f1": 0.8125000000000001,
+          "mean_matched_error_seconds": 0.059647478239027656
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C3 / overdrive": {
+        "root": {
+          "accuracy": 0.8776114890400606,
+          "correct_seconds": 84.2507029478458,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9123269335341114,
+          "correct_seconds": 63.30630385487529,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8796691345630987,
+          "correct_seconds": 61.040181405895694,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6358352229780802,
+          "correct_seconds": 61.04018140589568,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6522566612289289,
+          "correct_seconds": 45.26004535147393,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47145880574452015,
+          "correct_seconds": 45.26004535147392,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.7636273049552784,
+          "precision": 0.5961538461538461,
+          "recall": 0.7045454545454546,
+          "f1": 0.6458333333333334,
+          "mean_matched_error_seconds": 0.02463313886952511
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 52,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.6229657308933003,
+          "precision": 0.7692307692307693,
+          "recall": 0.9090909090909091,
+          "f1": 0.8333333333333333,
+          "mean_matched_error_seconds": 0.0655741432723325
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C0 / room_noise": {
+        "root": {
+          "accuracy": 0.9310657596371883,
+          "correct_seconds": 89.38231292517005,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.905968963065211,
+          "correct_seconds": 62.86512471655329,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8278014807378593,
+          "correct_seconds": 57.441088435374155,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6326908541194257,
+          "correct_seconds": 60.73832199546485,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6039339942276322,
+          "correct_seconds": 41.906938775510206,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47087679516250963,
+          "correct_seconds": 45.20417233560091,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.8087005147769808,
+          "precision": 0.6274509803921569,
+          "recall": 0.7272727272727273,
+          "f1": 0.6736842105263158,
+          "mean_matched_error_seconds": 0.02527189108678065
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 39,
+          "matched_absolute_error_seconds": 2.1886396009534907,
+          "precision": 0.7647058823529411,
+          "recall": 0.8863636363636364,
+          "f1": 0.8210526315789474,
+          "mean_matched_error_seconds": 0.05611896412701258
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C1 / room_noise": {
+        "root": {
+          "accuracy": 0.9322751322751324,
+          "correct_seconds": 89.49841269841268,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.905634333040532,
+          "correct_seconds": 62.84190476190476,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8274668507131803,
+          "correct_seconds": 57.41786848072562,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6326908541194257,
+          "correct_seconds": 60.73832199546485,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6042686242523111,
+          "correct_seconds": 41.93015873015873,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4713605442176872,
+          "correct_seconds": 45.25061224489796,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 33,
+          "matched_absolute_error_seconds": 0.9231241997439248,
+          "precision": 0.6470588235294118,
+          "recall": 0.75,
+          "f1": 0.6947368421052633,
+          "mean_matched_error_seconds": 0.02797346059830075
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.4905380333951816,
+          "precision": 0.7843137254901961,
+          "recall": 0.9090909090909091,
+          "f1": 0.8421052631578948,
+          "mean_matched_error_seconds": 0.06226345083487954
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C2 / room_noise": {
+        "root": {
+          "accuracy": 0.9322751322751324,
+          "correct_seconds": 89.49841269841268,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.905634333040532,
+          "correct_seconds": 62.84190476190476,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8274668507131803,
+          "correct_seconds": 57.41786848072562,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6326908541194257,
+          "correct_seconds": 60.73832199546485,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6042686242523111,
+          "correct_seconds": 41.93015873015873,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4713605442176872,
+          "correct_seconds": 45.25061224489796,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 33,
+          "matched_absolute_error_seconds": 0.9231241997439248,
+          "precision": 0.6470588235294118,
+          "recall": 0.75,
+          "f1": 0.6947368421052633,
+          "mean_matched_error_seconds": 0.02797346059830075
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 40,
+          "matched_absolute_error_seconds": 2.4905380333951816,
+          "precision": 0.7843137254901961,
+          "recall": 0.9090909090909091,
+          "f1": 0.8421052631578948,
+          "mean_matched_error_seconds": 0.06226345083487954
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C3 / room_noise": {
+        "root": {
+          "accuracy": 0.9310657596371883,
+          "correct_seconds": 89.38231292517005,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.905634333040532,
+          "correct_seconds": 62.84190476190476,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8274668507131803,
+          "correct_seconds": 57.41786848072562,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6324489795918369,
+          "correct_seconds": 60.715102040816326,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6039339942276322,
+          "correct_seconds": 41.906938775510206,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.47087679516250963,
+          "correct_seconds": 45.20417233560091,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.808700514776979,
+          "precision": 0.6274509803921569,
+          "recall": 0.7272727272727273,
+          "f1": 0.6736842105263158,
+          "mean_matched_error_seconds": 0.025271891086780594
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 51,
+          "matched_count": 39,
+          "matched_absolute_error_seconds": 2.188639600953489,
+          "precision": 0.7647058823529411,
+          "recall": 0.8863636363636364,
+          "f1": 0.8210526315789474,
+          "mean_matched_error_seconds": 0.05611896412701254
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C0 / unseen_hardclip": {
+        "root": {
+          "accuracy": 0.8459259259259261,
+          "correct_seconds": 81.20888888888888,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.8494164888944661,
+          "correct_seconds": 58.94095238095238,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8164240598987744,
+          "correct_seconds": 56.65160997732426,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.5901209372637946,
+          "correct_seconds": 56.651609977324256,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5893462165892834,
+          "correct_seconds": 40.89469387755102,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4259863945578233,
+          "correct_seconds": 40.89469387755102,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.9015078639223475,
+          "precision": 0.5740740740740741,
+          "recall": 0.7045454545454546,
+          "f1": 0.6326530612244898,
+          "mean_matched_error_seconds": 0.02908089883620476
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 41,
+          "matched_absolute_error_seconds": 2.9229446520392184,
+          "precision": 0.7592592592592593,
+          "recall": 0.9318181818181818,
+          "f1": 0.836734693877551,
+          "mean_matched_error_seconds": 0.0712913329765663
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C1 / unseen_hardclip": {
+        "root": {
+          "accuracy": 0.8384278155706728,
+          "correct_seconds": 80.48907029478457,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.8534320491906137,
+          "correct_seconds": 59.21959183673469,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8204396201949221,
+          "correct_seconds": 56.93024943310658,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.5930234315948603,
+          "correct_seconds": 56.93024943310657,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5926925168360732,
+          "correct_seconds": 41.12689342403628,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4284051398337114,
+          "correct_seconds": 41.12689342403628,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9228473292859563,
+          "precision": 0.5925925925925926,
+          "recall": 0.7272727272727273,
+          "f1": 0.6530612244897959,
+          "mean_matched_error_seconds": 0.028838979040186133
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 42,
+          "matched_absolute_error_seconds": 3.090483797445565,
+          "precision": 0.7777777777777778,
+          "recall": 0.9545454545454546,
+          "f1": 0.8571428571428572,
+          "mean_matched_error_seconds": 0.07358294755822774
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C2 / unseen_hardclip": {
+        "root": {
+          "accuracy": 0.8384278155706728,
+          "correct_seconds": 80.48907029478457,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.8534320491906137,
+          "correct_seconds": 59.21959183673469,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8204396201949221,
+          "correct_seconds": 56.93024943310658,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.5930234315948603,
+          "correct_seconds": 56.93024943310657,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5926925168360732,
+          "correct_seconds": 41.12689342403628,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4284051398337114,
+          "correct_seconds": 41.12689342403628,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 32,
+          "matched_absolute_error_seconds": 0.9228473292859563,
+          "precision": 0.5925925925925926,
+          "recall": 0.7272727272727273,
+          "f1": 0.6530612244897959,
+          "mean_matched_error_seconds": 0.028838979040186133
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 42,
+          "matched_absolute_error_seconds": 3.090483797445565,
+          "precision": 0.7777777777777778,
+          "recall": 0.9545454545454546,
+          "f1": 0.8571428571428572,
+          "mean_matched_error_seconds": 0.07358294755822774
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "C3 / unseen_hardclip": {
+        "root": {
+          "accuracy": 0.8461678004535149,
+          "correct_seconds": 81.2321088435374,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.849751118919145,
+          "correct_seconds": 58.96417233560091,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8167586899234534,
+          "correct_seconds": 56.67482993197279,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.5903628117913833,
+          "correct_seconds": 56.67482993197278,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.5893462165892834,
+          "correct_seconds": 40.89469387755102,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4259863945578233,
+          "correct_seconds": 40.89469387755102,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 31,
+          "matched_absolute_error_seconds": 0.8782879092738214,
+          "precision": 0.5740740740740741,
+          "recall": 0.7045454545454546,
+          "f1": 0.6326530612244898,
+          "mean_matched_error_seconds": 0.028331868041091012
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 54,
+          "matched_count": 41,
+          "matched_absolute_error_seconds": 2.8997246973906923,
+          "precision": 0.7592592592592593,
+          "recall": 0.9318181818181818,
+          "f1": 0.836734693877551,
+          "mean_matched_error_seconds": 0.07072499261928518
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      }
+    },
+    "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "manifest_sha256": "b3e2df4a643c8ed9a7dd43d2b4779ec219fad454400997c5fb039a948e861895",
+    "promotion_allowed": false,
+    "limitations": [
+      "development clips reused, not a new blind test",
+      "two held-out composition groups, acoustic guitar with synthetic effects",
+      "tone proxy may encode register and content",
+      "single seed, short training run"
+    ]
+  },
+  "sheetsage2": {
+    "summary": {
+      "clean": {
+        "root": {
+          "accuracy": 0.9928420256991686,
+          "correct_seconds": 95.31283446712015,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.960984230560087,
+          "correct_seconds": 66.68263038548753,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.9295290082402645,
+          "correct_seconds": 64.49995464852609,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.7122675736961452,
+          "correct_seconds": 68.37768707482992,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6994394947086628,
+          "correct_seconds": 48.534058956916105,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.5459561602418747,
+          "correct_seconds": 52.41179138321995,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5145925480734463,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.01196726855984759
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5145925480734463,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.01196726855984759
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "overdrive": {
+        "root": {
+          "accuracy": 0.9921164021164022,
+          "correct_seconds": 95.24317460317458,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9362216087338439,
+          "correct_seconds": 64.96435374149661,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8421905717990548,
+          "correct_seconds": 58.43954648526078,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6488964474678761,
+          "correct_seconds": 62.29405895691609,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.612435688292132,
+          "correct_seconds": 42.49687074829932,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.4828269085411944,
+          "correct_seconds": 46.35138321995465,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.4788688262330203,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.011136484331000472
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.4788688262330203,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.011136484331000472
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "room_noise": {
+        "root": {
+          "accuracy": 0.9855857898715042,
+          "correct_seconds": 94.61623582766438,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9352177186598067,
+          "correct_seconds": 64.89469387755102,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8726419040448405,
+          "correct_seconds": 60.55256235827665,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.670907029478458,
+          "correct_seconds": 64.40707482993196,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6740076128330615,
+          "correct_seconds": 46.76934240362812,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.527331821617536,
+          "correct_seconds": 50.62385487528344,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 44,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5491140203413944,
+          "precision": 0.9772727272727273,
+          "recall": 0.9772727272727273,
+          "f1": 0.9772727272727273,
+          "mean_matched_error_seconds": 0.012770093496311499
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 44,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5491140203413944,
+          "precision": 0.9772727272727273,
+          "recall": 0.9772727272727273,
+          "f1": 0.9772727272727273,
+          "mean_matched_error_seconds": 0.012770093496311499
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      },
+      "unseen_hardclip": {
+        "root": {
+          "accuracy": 0.9461602418745277,
+          "correct_seconds": 90.83138321995463,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "majmin": {
+          "accuracy": 0.9907663027565148,
+          "correct_seconds": 68.74920634920635,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "sevenths": {
+          "accuracy": 0.8967352658217259,
+          "correct_seconds": 62.22439909297052,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "tetrads": {
+          "accuracy": 0.6658276643990931,
+          "correct_seconds": 63.91945578231292,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "sevenths_inv": {
+          "accuracy": 0.6673150123394822,
+          "correct_seconds": 46.3049433106576,
+          "evaluated_seconds": 69.38993197278911
+        },
+        "full_structure": {
+          "accuracy": 0.5000000000000001,
+          "correct_seconds": 48.0,
+          "evaluated_seconds": 95.99999999999997
+        },
+        "boundary_0.1": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5062790015707572,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.011773930269087378
+        },
+        "boundary_0.3": {
+          "reference_count": 44,
+          "predicted_count": 43,
+          "matched_count": 43,
+          "matched_absolute_error_seconds": 0.5062790015707572,
+          "precision": 1.0,
+          "recall": 0.9772727272727273,
+          "f1": 0.9885057471264368,
+          "mean_matched_error_seconds": 0.011773930269087378
+        },
+        "records": 4,
+        "groups": [
+          "Jazz2",
+          "Rock2"
+        ]
+      }
+    },
+    "runtime": {
+      "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:42:21) [MSC v.1916 64 bit (AMD64)]",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.45.2",
+      "numpy": "1.26.4"
+    },
+    "inference": {
+      "window_seconds": 30.0,
+      "overlap": 0,
+      "prompts": [
+        "timestamp",
+        "key",
+        "chord_full"
+      ],
+      "official_paper_protocol": false
+    },
+    "snapshots": [
+      {
+        "repository": "m-a-p/SheetSage2",
+        "revision": "b83c3d79a6d98bcffaf8f9ed112c90aa887887bc",
+        "directory": "model"
+      },
+      {
+        "repository": "m-a-p/MERT-v2-FullSong",
+        "revision": "d8ba1c745e733b3908ce6ad16ebeb17ac7600a42",
+        "directory": "base"
+      }
+    ],
+    "promotion_allowed": false,
+    "limitations": [
+      "local compatibility environment and 30-second chord-focused prompt configuration",
+      "not an official-paper reproduction",
+      "small reused development test, not real distortion or live proof"
+    ]
+  }
+}

@@ -60,6 +60,10 @@ class Native:
             param.requires_grad_(False)
 
     def features(self, path):
+        x, duration = self.cqt(path)
+        return self.hidden(x), duration
+
+    def cqt(self, path):
         import librosa
         audio, sr = librosa.load(path, sr=SR, mono=True)
         if not len(audio):
@@ -68,7 +72,21 @@ class Native:
                       fmin=librosa.note_to_hz('F#0'), n_bins=288, tuning=None,
                       hop_length=HOP)).astype(np.float32)
         x = librosa.amplitude_to_db(cqt, ref=np.max).T[:, CQT_CROP_START:CQT_CROP_START+252]
-        return self.hidden(x), len(audio)/sr
+        return x.astype(np.float32), len(audio)/sr
+
+    def prefix(self, x):
+        """Frozen first-three-layer output for one explicitly bounded window."""
+        if x.ndim != 2 or x.shape[1] != 252 or not 1 <= len(x) <= 1400:
+            raise ValueError('Prefix window must have 1..1400 frames and 252 bins')
+        captured = []
+        hook = self.net.chordfor.conformer_layers[-1].register_forward_pre_hook(
+            lambda module, args: captured.append(args[0].detach().clone()))
+        try:
+            with torch.inference_mode():
+                self.net(torch.as_tensor(x, device='cuda')[None])
+            return captured.pop()[:, 0].cpu().numpy().astype(np.float32)
+        finally:
+            hook.remove()
 
     def hidden(self, x):
         captured = []

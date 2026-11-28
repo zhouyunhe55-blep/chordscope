@@ -1,0 +1,14 @@
+# Local Python 3.12 compatibility environment, not the official paper environment.
+# Create with the existing CUDA .venv Python and --system-site-packages.
+# Reuses torch 2.6.0+cu124 and torchaudio 2.6.0+cu124 from that environment.
+transformers==4.45.2
+huggingface-hub==0.36.0
+safetensors==0.5.3
+numpy==1.26.4
+scipy==1.13.1
+mir_eval==0.8.2
+pretty_midi==0.2.10
+mido==1.3.3
+setuptools==78.1.1
+pandas==2.2.3
+contourpy==1.3.2

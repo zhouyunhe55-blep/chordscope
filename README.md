@@ -12,6 +12,8 @@ An offline experimental implementation is now available: [setup and reproduction
 
 The [second-stage plan](docs/TIMBRE_ADAPTATION_PLAN.md) adds a pinned SheetSage2 comparison and tone-conditioned adaptation of the final ChordFormer encoder layer. This is experimental work, with no automatic production-model replacement.
 
+The [second-stage implementation](docs/TIMBRE_IMPLEMENTATION.md) and [local comparison results](docs/TIMBRE_RESULTS.md) are available. SheetSage2 ran on the same development audio as the unchanged fivefold engine; tone-conditioned adaptation remains an unproven research path. External weights are not included in Git.
+
 ## Windows GPU workflow
 
 The Windows launcher now uses **ChordFormer** by default. Uploads can automatically run full-recording chord analysis, Demucs vocal/instrumental separation and per-stem ChordFormer analysis on CUDA. History groups tracks by original upload. Instrumental tracks show suggested guitar fingerings; vocal tracks show generated SATB-style arrangements. These displays are suggestions derived from chord labels, not transcription of performed guitar fingerings, four sung voices or precise rhythms.
