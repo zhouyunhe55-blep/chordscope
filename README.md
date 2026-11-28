@@ -10,6 +10,8 @@ See the [Chinese research proposal for robust chord recognition under distortion
 
 An offline experimental implementation is now available: [setup and reproduction](docs/ROBUSTNESS_IMPLEMENTATION.md), [initial results and limitations](docs/ROBUSTNESS_RESULTS.md). It includes paired-effects training, learned gates and grouped evaluation. The pilot does not establish consistent gains under distortion, and the production model remains unchanged.
 
+The [second-stage plan](docs/TIMBRE_ADAPTATION_PLAN.md) adds a pinned SheetSage2 comparison and tone-conditioned adaptation of the final ChordFormer encoder layer. This is experimental work, with no automatic production-model replacement.
+
 ## Windows GPU workflow
 
 The Windows launcher now uses **ChordFormer** by default. Uploads can automatically run full-recording chord analysis, Demucs vocal/instrumental separation and per-stem ChordFormer analysis on CUDA. History groups tracks by original upload. Instrumental tracks show suggested guitar fingerings; vocal tracks show generated SATB-style arrangements. These displays are suggestions derived from chord labels, not transcription of performed guitar fingerings, four sung voices or precise rhythms.
