@@ -18,7 +18,8 @@ def main():
     parser.add_argument('--directory',type=Path,default=OUTPUT)
     args=parser.parse_args();OUTPUT=args.directory.resolve();audit.OUTPUT=OUTPUT
     m=check_manifest(); report=json.loads((OUTPUT/'report.json').read_text(encoding='utf-8'))
-    if any(p.name.startswith('C2_') for p in (OUTPUT/'predictions').iterdir()):
+    available={p.name for p in (OUTPUT/'predictions').iterdir() if p.is_dir()}
+    if not set(NAMES).issubset(available):
         NAMES={p.name:p.name for p in sorted((OUTPUT/'predictions').iterdir()) if p.is_dir()}
     if 'fixed_tonic_controls' not in report:
         report['fixed_tonic_controls']=[]
@@ -97,7 +98,10 @@ box.append(el('p','以下为 ChordFormer 与弱参考的分歧，尚不能直接
         f'<strong>{eligible:.1f} 秒</strong>{eligible/seconds*100:.1f}% 进入参考对照')
     if concerts>1:
         text=text.replace('Grateful Dead · Cornell University · 1977-05-08 · Jeff Stevenson 手持 Shure 57 观众录音',
-            'Grateful Dead · Cornell / Palladium / Buffalo / Red Rocks · 四场观众录音 · 三种随机种子训练')
+            'Grateful Dead · Cornell / Palladium / Buffalo / Red Rocks · 四场观众录音 · 多模型对照')
+    if 'sheetsage2' not in NAMES:
+        text=text.replace('SheetSage2 使用本地兼容配置，不能等同论文官方成绩。',
+                          '本页为实验模型输出，现场参考未经逐秒人工核验。')
     (OUTPUT/'review.html').write_text(text,encoding='utf-8')
     save(OUTPUT/'inspection-spots.json',[dict(song=c['id'],spots=c['spots']) for c in payload])
     print(OUTPUT/'review.html')

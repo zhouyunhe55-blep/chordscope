@@ -1,0 +1,370 @@
+{
+  "summary": {
+    "C0 / clean": {
+      "root": {
+        "accuracy": 0.8638926947564708,
+        "correct_seconds": 931.8930385487528,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8895678604237686,
+        "correct_seconds": 647.0072335600906,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8604441253108298,
+        "correct_seconds": 608.7175283446712,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.5756863773400094,
+        "correct_seconds": 621.0008843537414,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6747922334499858,
+        "correct_seconds": 477.37888888888887,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.42571417352174784,
+        "correct_seconds": 459.22378684807256,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 514,
+        "matched_count": 269,
+        "matched_absolute_error_seconds": 11.002621080869393,
+        "precision": 0.5233463035019456,
+        "recall": 0.6241299303944315,
+        "f1": 0.5693121693121693,
+        "mean_matched_error_seconds": 0.04090193710360369
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 514,
+        "matched_count": 381,
+        "matched_absolute_error_seconds": 33.33373172401698,
+        "precision": 0.7412451361867705,
+        "recall": 0.8839907192575406,
+        "f1": 0.8063492063492064,
+        "mean_matched_error_seconds": 0.08749010951185558
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    },
+    "fixed_remix / clean": {
+      "root": {
+        "accuracy": 0.8614387772858423,
+        "correct_seconds": 929.2459637188208,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8893443852133985,
+        "correct_seconds": 646.844693877551,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8624791042682153,
+        "correct_seconds": 610.1571655328798,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.5765043498302189,
+        "correct_seconds": 621.8832426303854,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6742670775900155,
+        "correct_seconds": 477.00736961451247,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.426553671603805,
+        "correct_seconds": 460.1293650793651,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 515,
+        "matched_count": 268,
+        "matched_absolute_error_seconds": 11.023351797398426,
+        "precision": 0.5203883495145631,
+        "recall": 0.6218097447795824,
+        "f1": 0.5665961945031713,
+        "mean_matched_error_seconds": 0.04113190969178517
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 515,
+        "matched_count": 381,
+        "matched_absolute_error_seconds": 33.383673640177385,
+        "precision": 0.7398058252427184,
+        "recall": 0.8839907192575406,
+        "f1": 0.8054968287526427,
+        "mean_matched_error_seconds": 0.08762119065663355
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    },
+    "learned_remix / clean": {
+      "root": {
+        "accuracy": 0.8644093089608137,
+        "correct_seconds": 932.4503174603174,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8896317104838742,
+        "correct_seconds": 647.0536734693877,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8628073266806968,
+        "correct_seconds": 610.3893650793651,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.577236219953038,
+        "correct_seconds": 622.6727210884353,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6745624777612488,
+        "correct_seconds": 477.2163492063492,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.42556349437881447,
+        "correct_seconds": 459.06124716553285,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 516,
+        "matched_count": 268,
+        "matched_absolute_error_seconds": 10.926387920938753,
+        "precision": 0.5193798449612403,
+        "recall": 0.6218097447795824,
+        "f1": 0.565997888067582,
+        "mean_matched_error_seconds": 0.040770104182607285
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 516,
+        "matched_count": 380,
+        "matched_absolute_error_seconds": 33.04427388027342,
+        "precision": 0.7364341085271318,
+        "recall": 0.8816705336426914,
+        "f1": 0.802534318901795,
+        "mean_matched_error_seconds": 0.08695861547440374
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    },
+    "C0 / microphone_with_synthetic_percussion_noise": {
+      "root": {
+        "accuracy": 0.8473741363539457,
+        "correct_seconds": 914.0742403628118,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8850983562163676,
+        "correct_seconds": 643.756439909297,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8445174853278332,
+        "correct_seconds": 597.4502947845805,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.561668066881191,
+        "correct_seconds": 605.8791383219955,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.654697168828474,
+        "correct_seconds": 463.1627210884354,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.41137297918521515,
+        "correct_seconds": 443.75374149659865,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 512,
+        "matched_count": 246,
+        "matched_absolute_error_seconds": 9.408996465850539,
+        "precision": 0.48046875,
+        "recall": 0.5707656612529002,
+        "f1": 0.5217391304347826,
+        "mean_matched_error_seconds": 0.03824795311321357
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 512,
+        "matched_count": 366,
+        "matched_absolute_error_seconds": 33.48412978849244,
+        "precision": 0.71484375,
+        "recall": 0.8491879350348028,
+        "f1": 0.7762460233297985,
+        "mean_matched_error_seconds": 0.09148669341118153
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    },
+    "fixed_remix / microphone_with_synthetic_percussion_noise": {
+      "root": {
+        "accuracy": 0.8468308463917369,
+        "correct_seconds": 913.4881859410431,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8889612848527643,
+        "correct_seconds": 646.5660544217687,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8412024389617698,
+        "correct_seconds": 595.1050793650794,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.5595800844719719,
+        "correct_seconds": 603.6268027210884,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6558131250309112,
+        "correct_seconds": 463.95219954648525,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.4110931464911961,
+        "correct_seconds": 443.4518820861678,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 518,
+        "matched_count": 253,
+        "matched_absolute_error_seconds": 9.638594483461333,
+        "precision": 0.48841698841698844,
+        "recall": 0.5870069605568445,
+        "f1": 0.5331928345626975,
+        "mean_matched_error_seconds": 0.03809721139708037
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 518,
+        "matched_count": 369,
+        "matched_absolute_error_seconds": 32.902286384464155,
+        "precision": 0.7123552123552124,
+        "recall": 0.8561484918793504,
+        "f1": 0.7776606954689147,
+        "mean_matched_error_seconds": 0.08916608776277549
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    },
+    "learned_remix / microphone_with_synthetic_percussion_noise": {
+      "root": {
+        "accuracy": 0.8479983785175265,
+        "correct_seconds": 914.747619047619,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "majmin": {
+        "accuracy": 0.8865349825687465,
+        "correct_seconds": 644.8013378684807,
+        "evaluated_seconds": 727.3275736961451
+      },
+      "sevenths": {
+        "accuracy": 0.8441564406741034,
+        "correct_seconds": 597.1948752834467,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "tetrads": {
+        "accuracy": 0.5614528109627148,
+        "correct_seconds": 605.6469387755102,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6579137484707929,
+        "correct_seconds": 465.4382766439909,
+        "evaluated_seconds": 707.4457369614512
+      },
+      "full_structure": {
+        "accuracy": 0.4123201052265104,
+        "correct_seconds": 444.7754195011338,
+        "evaluated_seconds": 1078.7138775510205
+      },
+      "boundary_0.1": {
+        "reference_count": 431,
+        "predicted_count": 514,
+        "matched_count": 246,
+        "matched_absolute_error_seconds": 9.135622631468296,
+        "precision": 0.4785992217898833,
+        "recall": 0.5707656612529002,
+        "f1": 0.5206349206349206,
+        "mean_matched_error_seconds": 0.03713667736369226
+      },
+      "boundary_0.3": {
+        "reference_count": 431,
+        "predicted_count": 514,
+        "matched_count": 365,
+        "matched_absolute_error_seconds": 32.91189604651079,
+        "precision": 0.7101167315175098,
+        "recall": 0.8468677494199536,
+        "f1": 0.7724867724867724,
+        "mean_matched_error_seconds": 0.0901695782096186
+      },
+      "records": 59,
+      "groups": [
+        "BN3",
+        "Funk3",
+        "Jazz2",
+        "Rock2",
+        "SS3"
+      ]
+    }
+  },
+  "test_views": 118,
+  "quality": "experimental_not_promoted",
+  "limitation": "reused GuitarSet development protocol; synthetic percussion is not real audience",
+  "backbone": "frozen ChordFormer fold0, all methods use the same front end and labels",
+  "source_run_report_sha256": "99f4236d5ed4755ba28747027d7519445d8166cc2996e6f90fdda26219232336",
+  "input_scope": "first segment only; microphone condition includes synthetic percussion and white noise"
+}

@@ -1,0 +1,926 @@
+{
+  "records": [
+    {
+      "song": "mama-tried",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "majmin": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "tetrads": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.3,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8438095238095238
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "mama-tried",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "majmin": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "tetrads": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.3,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8438095238095238
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "remix_gains": [
+        0.9459502100944519,
+        0.9324281215667725,
+        1.0699212551116943,
+        1.1014829874038696
+      ]
+    },
+    {
+      "song": "mama-tried",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "majmin": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths": {
+          "correct_seconds": 43.4,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666667
+        },
+        "tetrads": {
+          "correct_seconds": 43.4,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666667
+        },
+        "sevenths_inv": {
+          "correct_seconds": 41.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.7980952380952382
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "mama-tried",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "majmin": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths": {
+          "correct_seconds": 43.4,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666667
+        },
+        "tetrads": {
+          "correct_seconds": 43.4,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666667
+        },
+        "sevenths_inv": {
+          "correct_seconds": 41.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.7980952380952382
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.3,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9428152492668623
+        },
+        "majmin": {
+          "correct_seconds": 64.3,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9428152492668623
+        },
+        "sevenths": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "tetrads": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "majmin": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "sevenths": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "tetrads": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "remix_gains": [
+        0.9471017122268677,
+        0.9339495897293091,
+        1.068550705909729,
+        1.0988800525665283
+      ]
+    },
+    {
+      "song": "el-paso",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9457478005865104
+        },
+        "majmin": {
+          "correct_seconds": 64.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9457478005865104
+        },
+        "sevenths": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "tetrads": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9457478005865104
+        },
+        "majmin": {
+          "correct_seconds": 64.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9457478005865104
+        },
+        "sevenths": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "tetrads": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.6832844574780059
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "majmin": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "sevenths": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "tetrads": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "majmin": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "sevenths": {
+          "correct_seconds": 43.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7465986394557822
+        },
+        "tetrads": {
+          "correct_seconds": 43.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7465986394557822
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7465986394557822
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "remix_gains": [
+        0.9447510242462158,
+        0.9305881261825562,
+        1.0717520713806152,
+        1.103094220161438
+      ]
+    },
+    {
+      "song": "not-fade-away",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "tetrads": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "sevenths_inv": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "tetrads": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "sevenths_inv": {
+          "correct_seconds": 41.2,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7006802721088436
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "majmin": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "majmin": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "sevenths": {
+          "correct_seconds": 30.799999999999997,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8555555555555555
+        },
+        "tetrads": {
+          "correct_seconds": 30.799999999999997,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8555555555555555
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.799999999999997,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8555555555555555
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "remix_gains": [
+        0.9434143900871277,
+        0.9300879240036011,
+        1.0724754333496094,
+        1.1051974296569824
+      ]
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "majmin": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "sevenths": {
+          "correct_seconds": 28.9,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8027777777777777
+        },
+        "tetrads": {
+          "correct_seconds": 28.9,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8027777777777777
+        },
+        "sevenths_inv": {
+          "correct_seconds": 28.4,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.7888888888888889
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "majmin": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "sevenths": {
+          "correct_seconds": 28.9,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8027777777777777
+        },
+        "tetrads": {
+          "correct_seconds": 28.9,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8027777777777777
+        },
+        "sevenths_inv": {
+          "correct_seconds": 28.4,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.7888888888888889
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "sevenths": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "tetrads": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "sevenths_inv": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "sevenths": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "tetrads": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "sevenths_inv": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "remix_gains": [
+        0.9422712922096252,
+        0.9280400276184082,
+        1.0746108293533325,
+        1.106481909751892
+      ]
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 79.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8163054695562434
+        },
+        "majmin": {
+          "correct_seconds": 70.2,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7244582043343654
+        },
+        "sevenths": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "tetrads": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "sevenths_inv": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 79.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8163054695562434
+        },
+        "majmin": {
+          "correct_seconds": 70.2,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7244582043343654
+        },
+        "sevenths": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "tetrads": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "sevenths_inv": {
+          "correct_seconds": 1.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.017543859649122806
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "method": "C0",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.3,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7623239436619719
+        },
+        "majmin": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "tetrads": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths_inv": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "method": "learned_remix",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.3,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7623239436619719
+        },
+        "majmin": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "tetrads": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths_inv": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "remix_gains": [
+        0.9451051354408264,
+        0.9327026605606079,
+        1.0699758529663086,
+        1.1008564233779907
+      ]
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "method": "frequency_plain",
+      "scores": {
+        "root": {
+          "correct_seconds": 42.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7552816901408451
+        },
+        "majmin": {
+          "correct_seconds": 41.3,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.727112676056338
+        },
+        "sevenths": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "tetrads": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "sevenths_inv": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "remix_gains": null
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "method": "frequency_tone",
+      "scores": {
+        "root": {
+          "correct_seconds": 42.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7552816901408451
+        },
+        "majmin": {
+          "correct_seconds": 41.3,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.727112676056338
+        },
+        "sevenths": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "tetrads": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "sevenths_inv": {
+          "correct_seconds": 26.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.471830985915493
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "remix_gains": null
+    }
+  ],
+  "metric": "weak-reference agreement, NOT accuracy",
+  "used_for_training_or_selection": false,
+  "performance_error_free_verified": false,
+  "source_run_report_sha256": "9faf6eee8e98493c1a92b0b6cf507bd504c78ee26d3dff76970623b3598d8274"
+}

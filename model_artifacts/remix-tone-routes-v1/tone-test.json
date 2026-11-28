@@ -1,0 +1,44 @@
+{
+  "task": "different-content tone retrieval, NOT chord accuracy",
+  "results": {
+    "spectral_statistics": {
+      "NDSP_unseen": {
+        "queries": 24,
+        "top1_same_preset": 0.6666666666666666
+      },
+      "PG_seen": {
+        "queries": 24,
+        "top1_same_preset": 0.7916666666666666
+      },
+      "PG_unseen": {
+        "queries": 12,
+        "top1_same_preset": 0.75
+      }
+    },
+    "learned_encoder": {
+      "NDSP_unseen": {
+        "queries": 24,
+        "top1_same_preset": 0.7083333333333334
+      },
+      "PG_seen": {
+        "queries": 24,
+        "top1_same_preset": 0.8333333333333334
+      },
+      "PG_unseen": {
+        "queries": 12,
+        "top1_same_preset": 0.5833333333333334
+      }
+    }
+  },
+  "queries": 60,
+  "candidate_presets": 15,
+  "held_out_content_ids": [
+    229,
+    232,
+    235,
+    238
+  ],
+  "encoder_sha256": "b46a0fd38ae2f876fba54a1d7b13c3a6f2e50c917de787f70237fc209ee75295",
+  "limitation": "small fixed subset, preset identification does not prove harmonic robustness",
+  "source_run_report_sha256": "9e4828fc7203324f2bcf5a8467e8d1a33c05836b778cefdc71012f38a0f082b8"
+}

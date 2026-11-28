@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "C0": {
+      "weak_reference_agreement": 0.8624052004333694,
+      "eligible_seconds": 369.2
+    },
+    "frequency_plain": {
+      "weak_reference_agreement": 0.834507042253521,
+      "eligible_seconds": 369.2
+    },
+    "frequency_tone": {
+      "weak_reference_agreement": 0.834507042253521,
+      "eligible_seconds": 369.2
+    },
+    "learned_remix": {
+      "weak_reference_agreement": 0.8640303358613218,
+      "eligible_seconds": 369.2
+    }
+  },
+  "metric": "weak reference NOT ground truth accuracy",
+  "six_clips_four_concerts": true,
+  "used_for_training_or_selection": false
+}

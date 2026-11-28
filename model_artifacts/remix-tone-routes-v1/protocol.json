@@ -1,0 +1,18 @@
+{
+  "schema": "complex-remix-learned-tone-frequency-v1",
+  "remix_rows": 356,
+  "remix_conditions": [
+    "clean",
+    "real_microphone_with_synthetic_percussion_noise"
+  ],
+  "synthetic_interference_is_not_real_live": true,
+  "split_source": "large-data-v1",
+  "tone_source": "EGDB-PG + EGDB-NDSP public subset",
+  "seed": 20261129,
+  "epochs": 8,
+  "steps_per_epoch": 80,
+  "selection": "validation CE on fixed first 320 frames only",
+  "official_Ti_hFT_reproduction": false,
+  "production_changed": false,
+  "source_run_report_sha256": "111ab135b63bb3fff75fd61b503715a4fa4687b5b63b29b5e2af1fb5ea128609"
+}

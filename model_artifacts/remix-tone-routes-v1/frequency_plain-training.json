@@ -1,0 +1,56 @@
+{
+  "history": [
+    {
+      "epoch": 0,
+      "validation_loss": 0.9053708435856693
+    },
+    {
+      "epoch": 1,
+      "training_loss": 0.5559275699342834,
+      "validation_loss": 0.8682896152604371
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.4569462881714571,
+      "validation_loss": 0.8705017523884419
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.456945396552328,
+      "validation_loss": 0.854005050324347
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.7910295631678309,
+      "validation_loss": 0.8464151365083775
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.549847252946347,
+      "validation_loss": 0.8497441776895097
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.6144997424678877,
+      "validation_loss": 0.8478711238130927
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.504197244142415,
+      "validation_loss": 0.8534849100701866
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.408117392953136,
+      "validation_loss": 0.8456183793466716
+    }
+  ],
+  "steps": 640,
+  "best_epoch": 8,
+  "elapsed_seconds": 36.390999999995984,
+  "checkpoint_sha256": "00c7cb403b26c22f10285c67a88827a77ca28083a5fb063fc3bdad0e284d5548",
+  "test_used": false,
+  "frozen_recognizer_parameters_have_no_gradients": true,
+  "official_Ti_hFT": false,
+  "source_run_report_sha256": "b3c1b3d3c1367630b2991bc86de2cfa146121714a4ed58a597850793a2dfcc63"
+}
