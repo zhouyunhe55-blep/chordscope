@@ -1,0 +1,740 @@
+{
+  "schema_version": "1.0",
+  "engine": "chordformer",
+  "duration": 120.0,
+  "quality_status": "needs_review",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4070",
+  "model_id": "chordformer-fivefold",
+  "checkpoint_hashes": {
+    "chordformer_head16(1.0,1.0)_s0.best.sdict": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "chordformer_head16(1.0,1.0)_s1.best.sdict": "c6072f4237bc64472bb0efc5e6ced5a8e76b15fd5a171d6b250fe88029d6647d",
+    "chordformer_head16(1.0,1.0)_s2.best.sdict": "239a96e76da24c0d654739d2657e1f8341dd649cb052ce90437b4b22a8ff6e51",
+    "chordformer_head16(1.0,1.0)_s3.best.sdict": "0e04b933293ad7cb6895c91a63aa6940832adb46a1b895e77afd3d837a24af1b",
+    "chordformer_head16(1.0,1.0)_s4.best.sdict": "e46e18ff3f2b3f8bef8446b744f4b544d4e6d98cf937ae2b98d42bb22b3da906"
+  },
+  "feature_version": "chordformer-cqt288-db",
+  "parser_version": "chordformer-harte-v1",
+  "elapsed_seconds": 4.56,
+  "peak_gpu_mb": 101.68,
+  "warnings": [
+    "accuracy_not_evaluated_on_user_recording",
+    "bounded_attention_1200_context100",
+    "generated_voicings_not_performed_notes"
+  ],
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 1.1609977324263039,
+      "label": "N",
+      "raw_label": "N",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 1.1609977324263039,
+      "end": 6.664126984126984,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 6.664126984126984,
+      "end": 7.732244897959184,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 7.732244897959184,
+      "end": 9.102222222222222,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 9.102222222222222,
+      "end": 9.891700680272109,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 9.891700680272109,
+      "end": 12.004716553287983,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 12.004716553287983,
+      "end": 14.210612244897959,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 14.210612244897959,
+      "end": 15.534149659863946,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 15.534149659863946,
+      "end": 16.370068027210884,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 16.370068027210884,
+      "end": 17.623945578231293,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 17.623945578231293,
+      "end": 18.48308390022676,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 18.48308390022676,
+      "end": 19.760181405895693,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 19.760181405895693,
+      "end": 20.642539682539685,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 20.642539682539685,
+      "end": 24.102312925170068,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 24.102312925170068,
+      "end": 24.98467120181406,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 24.98467120181406,
+      "end": 26.05278911564626,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 26.05278911564626,
+      "end": 27.074467120181406,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 27.074467120181406,
+      "end": 29.18748299319728,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 29.18748299319728,
+      "end": 31.393378684807256,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 31.393378684807256,
+      "end": 32.48471655328798,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 32.48471655328798,
+      "end": 33.45995464852608,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 33.45995464852608,
+      "end": 34.76027210884354,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 34.76027210884354,
+      "end": 35.66585034013605,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 35.66585034013605,
+      "end": 36.664308390022676,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 36.664308390022676,
+      "end": 37.8485260770975,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 37.8485260770975,
+      "end": 42.14421768707483,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 42.14421768707483,
+      "end": 43.30521541950113,
+      "label": "C:maj",
+      "raw_label": "C:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 43.30521541950113,
+      "end": 44.39655328798186,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 44.39655328798186,
+      "end": 46.64888888888889,
+      "label": "B:min",
+      "raw_label": "B:min",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 46.64888888888889,
+      "end": 48.87800453514739,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 48.87800453514739,
+      "end": 51.037460317460315,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 51.037460317460315,
+      "end": 52.15201814058957,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 52.15201814058957,
+      "end": 54.427573696145124,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 54.427573696145124,
+      "end": 55.33315192743764,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 55.33315192743764,
+      "end": 62.99573696145125,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 62.99573696145125,
+      "end": 63.92453514739229,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 63.92453514739229,
+      "end": 65.03909297052154,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 65.03909297052154,
+      "end": 66.06077097505668,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 66.06077097505668,
+      "end": 68.17378684807257,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 68.17378684807257,
+      "end": 70.63510204081634,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 70.63510204081634,
+      "end": 71.37814058956916,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 71.37814058956916,
+      "end": 72.44625850340137,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 72.44625850340137,
+      "end": 73.63047619047619,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 73.63047619047619,
+      "end": 74.76825396825397,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 74.76825396825397,
+      "end": 75.60417233560091,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 75.60417233560091,
+      "end": 77.74040816326531,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 77.74040816326531,
+      "end": 81.10730158730159,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 81.10730158730159,
+      "end": 82.40761904761905,
+      "label": "C:maj",
+      "raw_label": "C:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 82.40761904761905,
+      "end": 83.35963718820862,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 83.35963718820862,
+      "end": 85.56553287981859,
+      "label": "B:min",
+      "raw_label": "B:min",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 85.56553287981859,
+      "end": 87.7946485260771,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 87.7946485260771,
+      "end": 89.9308843537415,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 89.9308843537415,
+      "end": 91.27764172335601,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 91.27764172335601,
+      "end": 93.22811791383221,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 93.22811791383221,
+      "end": 94.24979591836735,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 94.24979591836735,
+      "end": 97.45414965986394,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 97.45414965986394,
+      "end": 98.5687074829932,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 98.5687074829932,
+      "end": 99.6368253968254,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 99.6368253968254,
+      "end": 100.72816326530612,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 100.72816326530612,
+      "end": 102.81795918367347,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 102.81795918367347,
+      "end": 104.95419501133787,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 104.95419501133787,
+      "end": 105.99909297052154,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 105.99909297052154,
+      "end": 107.06721088435374,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 107.06721088435374,
+      "end": 108.11210884353741,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 108.11210884353741,
+      "end": 109.4356462585034,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 109.4356462585034,
+      "end": 114.49759637188208,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 114.49759637188208,
+      "end": 115.79791383219955,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 115.79791383219955,
+      "end": 116.58739229024944,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 116.58739229024944,
+      "end": 117.72517006802721,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 117.72517006802721,
+      "end": 119.4898866213152,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    },
+    {
+      "start": 119.4898866213152,
+      "end": 120.0,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported",
+      "source": "chordformer",
+      "end_source": "cqt_hmm",
+      "needs_review": true
+    }
+  ],
+  "raw_text": "0.000000 1.160998 N\n1.160998 6.664127 D:maj\n6.664127 7.732245 G:maj\n7.732245 9.102222 D:maj\n9.102222 9.891701 G:maj\n9.891701 12.004717 D:maj\n12.004717 14.210612 A:maj\n14.210612 15.534150 D:maj\n15.534150 16.370068 G:maj\n16.370068 17.623946 D:maj\n17.623946 18.483084 G:maj\n18.483084 19.760181 D:maj\n19.760181 20.642540 A:maj\n20.642540 24.102313 D:maj\n24.102313 24.984671 G:maj\n24.984671 26.052789 D:maj\n26.052789 27.074467 G:maj\n27.074467 29.187483 D:maj\n29.187483 31.393379 A:maj\n31.393379 32.484717 D:maj\n32.484717 33.459955 G:maj\n33.459955 34.760272 D:maj\n34.760272 35.665850 G:maj\n35.665850 36.664308 D:maj\n36.664308 37.848526 A:maj\n37.848526 42.144218 D:maj\n42.144218 43.305215 C:maj\n43.305215 44.396553 D:maj\n44.396553 46.648889 B:min\n46.648889 48.878005 A:maj\n48.878005 51.037460 D:maj\n51.037460 52.152018 G:maj\n52.152018 54.427574 D:maj\n54.427574 55.333152 A:maj\n55.333152 62.995737 D:maj\n62.995737 63.924535 G:maj\n63.924535 65.039093 D:maj\n65.039093 66.060771 G:maj\n66.060771 68.173787 D:maj\n68.173787 70.635102 A:maj\n70.635102 71.378141 D:maj\n71.378141 72.446259 G:maj\n72.446259 73.630476 D:maj\n73.630476 74.768254 G:maj\n74.768254 75.604172 D:maj\n75.604172 77.740408 A:maj\n77.740408 81.107302 D:maj\n81.107302 82.407619 C:maj\n82.407619 83.359637 D:maj\n83.359637 85.565533 B:min\n85.565533 87.794649 A:maj\n87.794649 89.930884 D:maj\n89.930884 91.277642 G:maj\n91.277642 93.228118 D:maj\n93.228118 94.249796 A:maj\n94.249796 97.454150 D:maj\n97.454150 98.568707 G:maj\n98.568707 99.636825 D:maj\n99.636825 100.728163 G:maj\n100.728163 102.817959 D:maj\n102.817959 104.954195 A:maj\n104.954195 105.999093 D:maj\n105.999093 107.067211 G:maj\n107.067211 108.112109 D:maj\n108.112109 109.435646 G:maj\n109.435646 114.497596 D:maj\n114.497596 115.797914 G:maj\n115.797914 116.587392 D:maj\n116.587392 117.725170 G:maj\n117.725170 119.489887 D:maj\n119.489887 120.000000 G:maj",
+  "audit_manifest_sha256": "5d87a57b478dce788ef0da8b9d606a0b44baefdf6c8a92f30f07af449d670f1f",
+  "audit_wall_seconds": 6.25
+}

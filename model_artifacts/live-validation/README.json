@@ -1,0 +1,12 @@
+{
+  "audio_distributed": false,
+  "external_sheet_music_distributed": false,
+  "weights_distributed": false,
+  "human_ground_truth": false,
+  "metric": "weak-reference agreement, NOT accuracy",
+  "independent_concerts": 1,
+  "songs": 3,
+  "input_seconds": 360,
+  "eligible_seconds": 179.5,
+  "production_model_changed": false
+}

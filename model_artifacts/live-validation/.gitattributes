@@ -1,0 +1,3 @@
+# Frozen audit hashes refer to exact source bytes, including Windows newlines.
+# Preserve JSON bytes on every platform so provenance verification remains valid.
+*.json -text

@@ -1,0 +1,695 @@
+{
+  "engine": "sheetsage2_ar",
+  "quality_status": "experimental_needs_review",
+  "duration": 120.0,
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 0.01,
+      "label": "X",
+      "raw_label": null,
+      "parse_status": "missing_prediction"
+    },
+    {
+      "start": 0.01,
+      "end": 1.06,
+      "label": "N",
+      "raw_label": "N",
+      "parse_status": "supported"
+    },
+    {
+      "start": 1.06,
+      "end": 1.26,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 1.26,
+      "end": 2.36,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 2.36,
+      "end": 3.44,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 3.44,
+      "end": 5.62,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 5.62,
+      "end": 6.68,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 6.68,
+      "end": 7.75,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 7.75,
+      "end": 8.83,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 8.83,
+      "end": 9.91,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 9.91,
+      "end": 10.98,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 10.98,
+      "end": 12.06,
+      "label": "E:min7",
+      "raw_label": "E:min7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 12.06,
+      "end": 14.2,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 14.2,
+      "end": 15.28,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 15.28,
+      "end": 16.35,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 16.35,
+      "end": 17.43,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 17.43,
+      "end": 18.5,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 18.5,
+      "end": 19.58,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 19.58,
+      "end": 20.64,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 20.64,
+      "end": 22.79,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 22.79,
+      "end": 23.86,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 23.86,
+      "end": 24.93,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 24.93,
+      "end": 26.0,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 26.0,
+      "end": 27.07,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 27.07,
+      "end": 28.14,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 28.14,
+      "end": 29.22,
+      "label": "E:min7",
+      "raw_label": "E:min7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 29.22,
+      "end": 30.27,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 30.27,
+      "end": 31.34,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 31.34,
+      "end": 32.4,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 32.4,
+      "end": 33.47,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 33.47,
+      "end": 34.54,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 34.54,
+      "end": 35.6,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 35.6,
+      "end": 36.67,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 36.67,
+      "end": 37.75,
+      "label": "A:7",
+      "raw_label": "A:7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 37.75,
+      "end": 39.94,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 39.94,
+      "end": 42.2,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 42.2,
+      "end": 43.31,
+      "label": "C:maj",
+      "raw_label": "C:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 43.31,
+      "end": 44.43,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 44.43,
+      "end": 46.64,
+      "label": "B:min",
+      "raw_label": "B:min",
+      "parse_status": "supported"
+    },
+    {
+      "start": 46.64,
+      "end": 48.83,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 48.83,
+      "end": 51.04,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 51.04,
+      "end": 52.129999999999995,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 52.129999999999995,
+      "end": 53.22,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 53.22,
+      "end": 54.3,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 54.3,
+      "end": 55.379999999999995,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 55.379999999999995,
+      "end": 57.510000000000005,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 57.510000000000005,
+      "end": 60.16,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 60.16,
+      "end": 61.76,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 61.76,
+      "end": 62.84,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 62.84,
+      "end": 63.91,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 63.91,
+      "end": 64.98,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 64.98,
+      "end": 66.04,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 66.04,
+      "end": 67.11,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 67.11,
+      "end": 68.18,
+      "label": "G:maj7",
+      "raw_label": "G:maj7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 68.18,
+      "end": 70.32,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 70.32,
+      "end": 71.39,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 71.39,
+      "end": 72.47,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 72.47,
+      "end": 73.53999999999999,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 73.53999999999999,
+      "end": 74.6,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 74.6,
+      "end": 75.68,
+      "label": "D:maj/2",
+      "raw_label": "D:maj/2",
+      "parse_status": "supported"
+    },
+    {
+      "start": 75.68,
+      "end": 76.75,
+      "label": "A:7",
+      "raw_label": "A:7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 76.75,
+      "end": 78.92,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 78.92,
+      "end": 81.16,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 81.16,
+      "end": 82.26,
+      "label": "C:maj",
+      "raw_label": "C:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 82.26,
+      "end": 83.36,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 83.36,
+      "end": 85.56,
+      "label": "B:min",
+      "raw_label": "B:min",
+      "parse_status": "supported"
+    },
+    {
+      "start": 85.56,
+      "end": 87.75,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 87.75,
+      "end": 90.0,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 90.0,
+      "end": 91.04,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 91.04,
+      "end": 92.11,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 92.11,
+      "end": 93.19,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 93.19,
+      "end": 94.27,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 94.27,
+      "end": 96.42,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 96.42,
+      "end": 97.49,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 97.49,
+      "end": 98.55,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 98.55,
+      "end": 99.62,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 99.62,
+      "end": 100.69,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 100.69,
+      "end": 101.75,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 101.75,
+      "end": 102.81,
+      "label": "G:maj7",
+      "raw_label": "G:maj7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 102.81,
+      "end": 104.94,
+      "label": "A:maj",
+      "raw_label": "A:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 104.94,
+      "end": 106.01,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 106.01,
+      "end": 107.06,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 107.06,
+      "end": 108.13,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 108.13,
+      "end": 109.18,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 109.18,
+      "end": 110.25,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 110.25,
+      "end": 111.31,
+      "label": "A:7",
+      "raw_label": "A:7",
+      "parse_status": "supported"
+    },
+    {
+      "start": 111.31,
+      "end": 113.43,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 113.43,
+      "end": 114.5,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 114.5,
+      "end": 115.57,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 115.57,
+      "end": 116.63,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 116.63,
+      "end": 117.7,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 117.7,
+      "end": 118.77,
+      "label": "D:maj",
+      "raw_label": "D:maj",
+      "parse_status": "supported"
+    },
+    {
+      "start": 118.77,
+      "end": 120.0,
+      "label": "G:maj",
+      "raw_label": "G:maj",
+      "parse_status": "supported"
+    }
+  ],
+  "raw_text": "0.01\t1.06\tN\n1.06\t1.26\tD:maj\n1.26\t2.36\tD:maj\n2.36\t3.44\tA:maj\n3.44\t5.62\tD:maj\n5.62\t6.68\tD:maj\n6.68\t7.75\tG:maj\n7.75\t8.83\tD:maj\n8.83\t9.91\tG:maj\n9.91\t10.98\tD:maj\n10.98\t12.06\tE:min7\n12.06\t14.2\tA:maj\n14.2\t15.28\tD:maj\n15.28\t16.35\tG:maj\n16.35\t17.43\tD:maj\n17.43\t18.5\tG:maj\n18.5\t19.58\tD:maj\n19.58\t20.64\tA:maj\n20.64\t22.79\tD:maj\n22.79\t23.86\tD:maj\n23.86\t24.93\tG:maj\n24.93\t26.0\tD:maj\n26.0\t27.07\tG:maj\n27.07\t28.14\tD:maj\n28.14\t29.22\tE:min7\n29.22\t30.27\tA:maj\n30.27\t31.34\tA:maj\n31.34\t32.4\tD:maj\n32.4\t33.47\tG:maj\n33.47\t34.54\tD:maj\n34.54\t35.6\tG:maj\n35.6\t36.67\tD:maj\n36.67\t37.75\tA:7\n37.75\t39.94\tD:maj\n39.94\t42.2\tD:maj\n42.2\t43.31\tC:maj\n43.31\t44.43\tD:maj\n44.43\t46.64\tB:min\n46.64\t48.83\tA:maj\n48.83\t51.04\tD:maj\n51.04\t52.129999999999995\tG:maj\n52.129999999999995\t53.22\tD:maj\n53.22\t54.3\tD:maj\n54.3\t55.379999999999995\tA:maj\n55.379999999999995\t57.510000000000005\tD:maj\n57.510000000000005\t60.16\tD:maj\n60.16\t61.76\tD:maj\n61.76\t62.84\tD:maj\n62.84\t63.91\tG:maj\n63.91\t64.98\tD:maj\n64.98\t66.04\tG:maj\n66.04\t67.11\tD:maj\n67.11\t68.18\tG:maj7\n68.18\t70.32\tA:maj\n70.32\t71.39\tD:maj\n71.39\t72.47\tG:maj\n72.47\t73.53999999999999\tD:maj\n73.53999999999999\t74.6\tG:maj\n74.6\t75.68\tD:maj/2\n75.68\t76.75\tA:7\n76.75\t78.92\tD:maj\n78.92\t81.16\tD:maj\n81.16\t82.26\tC:maj\n82.26\t83.36\tD:maj\n83.36\t85.56\tB:min\n85.56\t87.75\tA:maj\n87.75\t90.0\tD:maj\n90.0\t91.04\tG:maj\n91.04\t92.11\tD:maj\n92.11\t93.19\tD:maj\n93.19\t94.27\tA:maj\n94.27\t96.42\tD:maj\n96.42\t97.49\tD:maj\n97.49\t98.55\tG:maj\n98.55\t99.62\tD:maj\n99.62\t100.69\tG:maj\n100.69\t101.75\tD:maj\n101.75\t102.81\tG:maj7\n102.81\t104.94\tA:maj\n104.94\t106.01\tD:maj\n106.01\t107.06\tG:maj\n107.06\t108.13\tD:maj\n108.13\t109.18\tG:maj\n109.18\t110.25\tD:maj\n110.25\t111.31\tA:7\n111.31\t113.43\tD:maj\n113.43\t114.5\tD:maj\n114.5\t115.57\tG:maj\n115.57\t116.63\tD:maj\n116.63\t117.7\tG:maj\n117.7\t118.77\tD:maj\n118.77\t120.0\tG:maj\n",
+  "elapsed_seconds": 4.625,
+  "runtime": {
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:42:21) [MSC v.1916 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.45.2",
+    "numpy": "1.26.4"
+  },
+  "inference": {
+    "window_seconds": 30.0,
+    "overlap": 0,
+    "prompts": [
+      "timestamp",
+      "key",
+      "chord_full"
+    ],
+    "official_paper_protocol": false
+  },
+  "snapshots": [
+    {
+      "repository": "m-a-p/SheetSage2",
+      "revision": "b83c3d79a6d98bcffaf8f9ed112c90aa887887bc",
+      "directory": "model"
+    },
+    {
+      "repository": "m-a-p/MERT-v2-FullSong",
+      "revision": "d8ba1c745e733b3908ce6ad16ebeb17ac7600a42",
+      "directory": "base"
+    }
+  ],
+  "warnings": [
+    "local_compatibility_environment_not_official_paper_protocol",
+    "not_validated_as_distortion_robust",
+    "CC_BY_NC_4_0_weights"
+  ],
+  "audit_manifest_sha256": "5d87a57b478dce788ef0da8b9d606a0b44baefdf6c8a92f30f07af449d670f1f",
+  "audit_wall_seconds": 4.625
+}

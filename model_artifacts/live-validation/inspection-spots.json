@@ -1,0 +1,107 @@
+[
+  {
+    "song": "mama-tried",
+    "spots": [
+      {
+        "start": 118.10000000000001,
+        "end": 119.2,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 63.1,
+        "end": 63.900000000000006,
+        "proxy": "D:maj",
+        "candidate": "G:maj"
+      },
+      {
+        "start": 2.4000000000000004,
+        "end": 3.2,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 115.5,
+        "end": 116.10000000000001,
+        "proxy": "A:maj",
+        "candidate": "G:maj"
+      },
+      {
+        "start": 32.9,
+        "end": 33.5,
+        "proxy": "D:maj",
+        "candidate": "G:maj"
+      }
+    ]
+  },
+  {
+    "song": "el-paso",
+    "spots": [
+      {
+        "start": 8.700000000000001,
+        "end": 10.100000000000001,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 55.6,
+        "end": 56.800000000000004,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 73.60000000000001,
+        "end": 74.0,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 11.3,
+        "end": 11.600000000000001,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      },
+      {
+        "start": 22.8,
+        "end": 23.1,
+        "proxy": "A:maj",
+        "candidate": "D:maj"
+      }
+    ]
+  },
+  {
+    "song": "not-fade-away",
+    "spots": [
+      {
+        "start": 0.8,
+        "end": 1.5,
+        "proxy": "D:maj",
+        "candidate": "N"
+      },
+      {
+        "start": 115.30000000000001,
+        "end": 116.0,
+        "proxy": "A:maj",
+        "candidate": "E:maj"
+      },
+      {
+        "start": 36.6,
+        "end": 37.1,
+        "proxy": "A:maj",
+        "candidate": "E:maj"
+      },
+      {
+        "start": 8.200000000000001,
+        "end": 8.6,
+        "proxy": "A:maj",
+        "candidate": "E:maj"
+      },
+      {
+        "start": 6.0,
+        "end": 6.300000000000001,
+        "proxy": "A:maj",
+        "candidate": "E:maj"
+      }
+    ]
+  }
+]

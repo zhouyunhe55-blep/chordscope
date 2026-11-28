@@ -1,0 +1,77 @@
+{
+  "engine": "chordformer_tone_experimental",
+  "duration": 120.0,
+  "chords": [
+    {
+      "start": 0.0,
+      "end": 3.7616326530612243,
+      "label": "N",
+      "needs_review": true
+    },
+    {
+      "start": 3.7616326530612243,
+      "end": 89.83800453514739,
+      "label": "E:maj",
+      "needs_review": true
+    },
+    {
+      "start": 89.83800453514739,
+      "end": 98.1275283446712,
+      "label": "E:7",
+      "needs_review": true
+    },
+    {
+      "start": 98.1275283446712,
+      "end": 101.21578231292517,
+      "label": "E:maj",
+      "needs_review": true
+    },
+    {
+      "start": 101.21578231292517,
+      "end": 103.39845804988663,
+      "label": "E:7",
+      "needs_review": true
+    },
+    {
+      "start": 103.39845804988663,
+      "end": 105.97587301587302,
+      "label": "E:maj",
+      "needs_review": true
+    },
+    {
+      "start": 105.97587301587302,
+      "end": 111.36290249433107,
+      "label": "E:7",
+      "needs_review": true
+    },
+    {
+      "start": 111.36290249433107,
+      "end": 115.89079365079365,
+      "label": "E:maj",
+      "needs_review": true
+    },
+    {
+      "start": 115.89079365079365,
+      "end": 119.07192743764172,
+      "label": "A:maj",
+      "needs_review": true
+    },
+    {
+      "start": 119.07192743764172,
+      "end": 120.0,
+      "label": "E:maj",
+      "needs_review": true
+    }
+  ],
+  "method": "C2",
+  "checkpoint_sha256": "deedf5b3d6cc8dc050e63de460926b9f32d6d10d44fcfffcb2e7f9ee57b87d21",
+  "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+  "best_epoch": 6,
+  "feature_schema": "native-prefix3-cqt18-tone16-v1",
+  "quality_status": "experimental_needs_review",
+  "warnings": [
+    "not_validated_on_real_live_audio"
+  ],
+  "audit_manifest_sha256": "5d87a57b478dce788ef0da8b9d606a0b44baefdf6c8a92f30f07af449d670f1f",
+  "audit_wall_seconds": 1.0940000000009604
+}
