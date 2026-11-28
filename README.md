@@ -4,6 +4,10 @@ An music analysis portfolio for **rock and jazz**, built with Next.js and a Pyth
 
 The repository includes the trained **lightweight CPU model**, all four lightweight training checkpoints and their metadata. The portfolio runs on a Mac without a GPU or a connection to the training server.
 
+## Research plan
+
+See the [Chinese research proposal for robust chord recognition under distortion and live recording conditions](docs/ROBUST_CHORD_RECOGNITION_PLAN.md). It proposes paired timbre-consistency training and component-wise fusion of mix, accompaniment and bass evidence, with controlled experiments and a staged evaluation plan. This is planned research; the methods and accuracy gains have not been implemented or validated.
+
 ## Windows GPU workflow
 
 The Windows launcher now uses **ChordFormer** by default. Uploads can automatically run full-recording chord analysis, Demucs vocal/instrumental separation and per-stem ChordFormer analysis on CUDA. History groups tracks by original upload. Instrumental tracks show suggested guitar fingerings; vocal tracks show generated SATB-style arrangements. These displays are suggestions derived from chord labels, not transcription of performed guitar fingerings, four sung voices or precise rhythms.
