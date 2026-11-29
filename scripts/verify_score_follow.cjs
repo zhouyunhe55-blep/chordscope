@@ -2,7 +2,7 @@ const {chromium}=require('C:/Users/hhhhh/.cache/codex-runtimes/codex-primary-run
 (async()=>{const b=await chromium.launch({channel:'msedge',headless:true});try{
  const p=await b.newPage({viewport:{width:1440,height:900}});const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.addInitScript(()=>{window.scoreScrolls=[];const original=Element.prototype.scrollIntoView;Element.prototype.scrollIntoView=function(options){window.scoreScrolls.push(performance.now());return original.call(this,options)}});
- await p.goto('http://127.0.0.1:3000/?analysis=685b2e98dba24d29b3e5b4c841250be4');await p.locator('.leadscore svg').waitFor();
+ await p.goto('http://127.0.0.1:3000/?analysis=517ccc66321044128ccd5bf79f2b68ff');await p.locator('.leadscore svg').waitFor();
  await p.locator('.panel>audio').evaluate(async a=>{a.muted=true;a.currentTime=40;await a.play()});await p.waitForTimeout(1500);
  const initial=await p.evaluate(()=>window.scoreScrolls.length);if(!initial)throw Error('Automatic following did not start');
  await p.mouse.wheel(0,-1600);await p.waitForTimeout(300);const manual=await p.evaluate(()=>({calls:window.scoreScrolls.length,y:scrollY}));

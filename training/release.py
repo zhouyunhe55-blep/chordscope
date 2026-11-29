@@ -3,13 +3,51 @@ import argparse
 from datetime import datetime,timezone
 import json
 import math
+import os
 from pathlib import Path
 import shutil
 import tempfile
+import uuid
 import torch
 from .adapters import digest,write
 from .predict import ARTIFACT_VERSION,load_artifact
 from .vocabulary import VERSION,QUALITIES
+
+
+def _activate_directory(destination, final):
+    """Publish a complete serving copy without requiring Windows symlink privileges."""
+    destination=Path(destination).resolve();final=Path(final).resolve()
+    if final.parent!=destination/'releases':raise ValueError('Release outside destination')
+    current=destination/'current'
+    marker='.chordscope-release'
+    if current.exists() and not current.is_symlink():
+        if getattr(current,'is_junction',lambda:False)() or not (current/marker).is_file():
+            raise ValueError('Current release directory is not managed by ChordScope')
+        if {p.name for p in current.iterdir()}-{'weights.pt','manifest.json',marker}:
+            raise ValueError('Unexpected files in current release directory')
+    stage=Path(tempfile.mkdtemp(prefix='.current-',dir=destination))
+    previous=None
+    def remove_copy(path):
+        if path.parent.resolve()!=destination or path.is_symlink() or getattr(path,'is_junction',lambda:False)():
+            raise ValueError('Unsafe serving-copy cleanup path')
+        shutil.rmtree(path)
+    try:
+        for name in ('weights.pt','manifest.json'):shutil.copy2(final/name,stage/name)
+        (stage/marker).write_text(final.name,encoding='ascii')
+        load_artifact(stage)
+        if current.exists() or current.is_symlink():
+            previous=destination/('.previous-'+uuid.uuid4().hex)
+            current.replace(previous)
+        try:stage.replace(current)
+        except BaseException:
+            if previous is not None:previous.replace(current)
+            previous=None
+            raise
+    finally:
+        if stage.exists():remove_copy(stage)
+    if previous is not None:
+        if previous.is_symlink():previous.unlink()
+        else:remove_copy(previous)
 
 
 def publish(run,destination):
@@ -43,6 +81,9 @@ def publish(run,destination):
         if final.exists():load_artifact(final)
         else:shutil.move(str(stage),str(final))
     current=destination/'current'
+    if os.name=='nt' or (current/'.chordscope-release').is_file():
+        _activate_directory(destination,final)
+        return manifest
     if current.exists() and not current.is_symlink():raise ValueError('Current release path must be a symlink')
     temp=destination/'current.tmp'
     if temp.is_symlink():temp.unlink()

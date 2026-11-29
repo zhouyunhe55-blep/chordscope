@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import sys
 import time
+import uuid
 from fastapi import HTTPException
 from fastapi.responses import FileResponse
 
@@ -13,6 +14,7 @@ ROOT=Path(__file__).resolve().parents[2]
 
 def register(app):
     jobs={}
+    edit_locks={}
 
     def resolve(asset_id):
         from . import main as m
@@ -25,6 +27,7 @@ def register(app):
         return m,asset,m.DATA/'lead-sheets'/asset['id']
 
     def status(m,asset,folder):
+        if (folder/'edited/result.json').is_file():folder=folder/'edited'
         result=folder/'result.json'
         if result.is_file():return dict(status='succeeded',asset_id=asset['id'],result=json.loads(result.read_text(encoding='utf-8')))
         return jobs.get(asset['id'],dict(status='not_started',asset_id=asset['id']))
@@ -71,8 +74,36 @@ def register(app):
     async def export(asset_id:str,format:str):
         if format not in ('abc','mid','json'):raise HTTPException(404,'Unknown lead-sheet format')
         m,asset,folder=resolve(asset_id)
+        if (folder/'edited/result.json').is_file():folder=folder/'edited'
         filename={'abc':'vocal.abc','mid':'transcription.mid','json':'result.json'}[format]
         path=folder/filename
         if not (folder/'result.json').is_file() or not path.is_file():raise HTTPException(404,'Generate a lead sheet first')
         return FileResponse(path,filename='ChordScope-lead-sheet.'+format,
             media_type={'abc':'text/vnd.abc','mid':'audio/midi','json':'application/json'}[format])
+
+    @app.post('/api/assets/{asset_id}/lead-sheet/chords')
+    async def edit(asset_id:str,body:dict):
+        from .chords import normalize,validate
+        m,asset,folder=resolve(asset_id)
+        if not (folder/'result.json').is_file():raise HTTPException(409,'Generate a lead sheet first')
+        try:
+            items=[dict(start=float(c['start']),end=float(c['end']),label=normalize(c['label'])) for c in body['chords']]
+            if any(c['label'] is None for c in items):raise ValueError('Unsupported chord label')
+            validate(items,asset['duration'])
+        except (ValueError,TypeError,KeyError) as exc:raise HTTPException(422,str(exc))
+        async with edit_locks.setdefault(asset['id'],asyncio.Lock()):
+            token=uuid.uuid4().hex;pending=folder/('edit-'+token);pending.mkdir()
+            source=pending/'chords.json';source.write_text(json.dumps(items),encoding='utf-8')
+            python=os.getenv('SHEETSAGE2_PYTHON',str(ROOT/'.envs/sheetsage2'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')))
+            process=await asyncio.create_subprocess_exec(python,'-m','training.edit_lead_sheet','--folder',str(folder),
+                '--input',str(source),'--output',str(pending),cwd=ROOT,stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE)
+            try:stdout,stderr=await asyncio.wait_for(process.communicate(),60)
+            except BaseException:
+                if process.returncode is None:process.kill();await process.wait()
+                raise
+            if process.returncode:raise HTTPException(422,'Could not rebuild this chord arrangement. Check the labels and timing.')
+            # Publish complete artifacts only; failed edits leave the saved score intact.
+            edited=folder/'edited';edited.mkdir(exist_ok=True)
+            for name in ('vocal.abc','transcription.mid','result.json'):(pending/name).replace(edited/name)
+            source.unlink();pending.rmdir()
+            return status(m,asset,folder)

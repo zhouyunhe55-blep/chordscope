@@ -6,7 +6,7 @@ import numpy as np
 import soundfile as sf
 import torch
 from training.models import make_model
-from training.release import publish
+from training.release import publish,_activate_directory
 from training.predict import predict,load_artifact
 from training.vocabulary import VERSION,QUALITIES
 
@@ -48,6 +48,34 @@ class ServingTests(unittest.TestCase):
             root=Path(tmp)
             with self.assertRaisesRegex(ValueError,'not complete'):publish(self.fixture(root,False),root/'model')
             self.assertFalse((root/'model/current').exists())
+
+    def test_directory_release_can_update_without_changing_previous_weights(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);run=self.fixture(root);destination=root/'model'
+            first=publish(run,destination)
+            original=destination/'releases'/first['checkpoint_sha256']
+            original_bytes=(original/'weights.pt').read_bytes()
+            _activate_directory(destination,original)
+            state=torch.load(run/'best.pt',weights_only=True)
+            state['model']={key:value+.01 for key,value in state['model'].items()}
+            torch.save(state,run/'best.pt')
+            second=publish(run,destination)
+            self.assertNotEqual(first['model_id'],second['model_id'])
+            self.assertEqual(load_artifact(destination/'current')[1]['model_id'],second['model_id'])
+            self.assertEqual((original/'weights.pt').read_bytes(),original_bytes)
+            self.assertFalse(list(destination.glob('.current-*')))
+            self.assertFalse(list(destination.glob('.previous-*')))
+
+    def test_directory_release_preserves_unmanaged_user_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);destination=root/'model';manifest=publish(self.fixture(root),destination)
+            final=destination/'releases'/manifest['checkpoint_sha256']
+            _activate_directory(destination,final)
+            sentinel=destination/'current/user-notes.txt';sentinel.write_text('keep')
+            with self.assertRaisesRegex(ValueError,'Unexpected files'):
+                _activate_directory(destination,final)
+            self.assertEqual(sentinel.read_text(),'keep')
+            self.assertEqual(load_artifact(destination/'current')[1]['model_id'],manifest['model_id'])
 
     def test_portable_cpu_inference_and_tamper(self):
         with tempfile.TemporaryDirectory() as tmp:

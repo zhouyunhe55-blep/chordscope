@@ -1,8 +1,0 @@
-{
-  "date": "2026-11-09",
-  "serving_unit_tests_passed": 3,
-  "backend_tests_passed": 18,
-  "inference_imports_training_loader": false,
-  "inference_imports_mir_eval": false,
-  "architecture_and_weights_unchanged": true
-}

@@ -1,2 +1,0 @@
-# Preserve exact JSON provenance bytes and accept Windows line endings.
-*.json -text whitespace=cr-at-eol

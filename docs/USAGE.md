@@ -1,57 +1,31 @@
-# ChordScope workspace guide
+# User guide
 
-ChordScope is an English-language workspace for inspecting chord changes in rock and jazz recordings.
+ChordScope provides audio analysis, track listening, lead-sheet generation, correction, and export in one local workspace.
 
-## Offline review
+## Upload and analyze
 
-GPU inference is optional for reviewing existing analyses. Start the CPU API and frontend; the header reports **Model offline · Review available** when MOSS is unavailable. New inference is disabled in the interface. No training job or GPU service is started by the review workflow.
+Choose an audio file and select Rock, Jazz, Mixed, or Other. Style tags organize recordings; they do not switch model weights. Default limits are 20 minutes and 200 MB.
 
-1. Select an existing analysis from **Recent analyses**.
-2. Play the recording or click a chord to seek to its start.
-3. Expand **Pitch-class evidence · Chroma** to inspect 12 pitch-class energy bands. This FFT-based view is an acoustic reference and does not establish chord ground truth.
-4. Choose **Edit chords** to change labels and interval boundaries. **Split** divides an interval at its midpoint; **Merge next** keeps the left label.
-5. Keep intervals continuous, ordered, and within the recording duration. Accepted labels include `C:maj`, `C5`, `Dm7b5`, `G7b9`, `C/E`, `N` (no chord), and `X` (unknown). Unsupported input is rejected with a visible error.
-6. Select **I have reviewed these intervals** only after checking the recording. Save a new revision to preserve the changes.
-7. Use **Version** to switch between the original prediction and saved revisions. Exports use the selected version, with JSON retaining provenance and review state.
+Keep **Separate vocal & instrumental tracks** checked to analyze the original recording, separate it, and analyze both tracks. Click **Analyze & separate**. Clear the option when only original analysis is needed.
 
-Original predictions are immutable. Saving from a stale version returns a conflict; select the latest revision and reapply your changes. User review is recorded explicitly and is not a claim of measured accuracy.
+The current chord and waveform update during playback. Each separated track supports listening, WAV download, and **Review / edit this track**. Five-second separation compute windows are reconstructed into full-duration output.
 
-## Development
+## Generate and explore a score
 
-Backend: Python 3.12 in the `chord-api` Conda environment, FastAPI, SQLite, and NumPy. Only one API process is supported. MOSS remains isolated in its own environment.
+Choose **Lead sheet + guitar diagrams**, then **Generate lead sheet**. Transcription is cached. Select vocal melody or combined vocal/instrumental melodies. Instrumental introductions may contain rests in the vocal-only view.
 
-```bash
-cd backend
-python -m pip install -r requirements.txt
-export CHORDSCOPE_DATA=/absolute/path/to/data
-export FFMPEG_BIN=/absolute/path/to/ffmpeg
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
-```
+Chord names and suggested guitar shapes appear together. **Guitar chord diagrams** provides a separate diagram view. Missing fingerings are explicit.
 
-For local development against the remote CPU API:
+Click a selectable note to seek to its measure, use **Go to bar**, or select **First melody**. **Follow playback** keeps the active measure visible. Manual scrolling takes priority; following resumes after approximately five seconds without interaction. Disable following to browse freely.
 
-```bash
-ssh -N -L 18000:127.0.0.1:8000 -p 19222 root@connect.nmb1.seetacloud.com
-cd frontend
-pnpm install --frozen-lockfile
-pnpm dev
-```
+The timeline uses ChordFormer predictions. The score and its diagrams use SheetSage2's joint transcription, so the outputs can differ. A separated track's lead sheet resolves to the original recording's shared score.
 
-The frontend proxies `/api` to `http://127.0.0.1:18000` by default. Set `API_URL` before starting it to use a different API origin.
+## Edit and export
 
-## Verification
+Click **Edit chords** to change labels and start/end times. Keep intervals ordered and continuous across the recording. The backend checks labels and coverage. Saving rebuilds notation and downloads without rerunning audio transcription.
 
-```bash
-cd backend
-python -m pytest -q
-cd ../frontend
-pnpm build
-```
+The single **Export** area provides ABC, MIDI, and JSON. Downloads use the saved edited score when present.
 
-Tests cover label parsing, malformed intervals, uploads, playback ranges, mocked inference, revision conflicts, original prediction preservation, selected-version exports, and CPU chroma. They do not assess transcription accuracy. Browser checks cover English text, offline review, saving a revision, switching back to the original, and responsive layouts.
+## Recent recordings
 
-## Status
-
-Training is deferred until GPU access is available and the datasets are downloaded, verified, and aligned. No MOSS weights have been updated. Chroma is computed on CPU; it is not a trained model. Dataset downloads run separately and are unaffected by review development.
-
-Progress is maintained in `进度.md`. Earlier Chinese design and deployment documents remain as historical records; current product UI and this guide are in English. The internal MOSS prompt remains at the previously verified configuration pending a separate inference regression check.
+Open **Recent recordings** to browse history. Original, Vocal, and Instrumental analyses are grouped by upload. Separate uploads remain distinct even with identical filenames. Select a track to reopen it.

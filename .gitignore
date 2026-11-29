@@ -38,3 +38,20 @@ node_modules/
 /verification/windows-local/
 /verification/*.png
 /verification/*.json
+
+# Local verification outputs and superseded research snapshots
+/verification/
+/model_artifacts/robustness/
+/model_artifacts/timbre-adaptation/
+/model_artifacts/remix-tone-routes-v1/
+/model_artifacts/live-validation/
+/model_artifacts/band-diagnostic-v1/
+/model_artifacts/dual-axis-v1/
+
+# Regenerated intermediate reports are not part of the product documentation
+/docs/*_RESULTS.md
+/docs/*_PLAN.md
+/docs/*_AUDIT.md
+/docs/*_IMPLEMENTATION.md
+/docs/*_PREVIEW.md
+/docs/DEMO_SCRIPT*.md

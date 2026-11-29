@@ -1,27 +1,36 @@
-# CPU dataset preparation
+# Data preparation
 
-No GPU, model inference or training is required. Run from the application directory using the `chord-api` Conda environment (soundfile is required).
+Data preparation preserves source identity, labels, audio timing, and train/validation/test membership. Downloaded audio, source feature arrays, derived audio, and caches remain local under `datasets/` and `runs/`.
 
-```bash
-python evaluation/prepare_data.py --root /root/autodl-tmp/chordscope/datasets --full
-python evaluation/plan_clips.py --manifest /root/autodl-tmp/chordscope/datasets/manifests/recordings.jsonl --output /root/autodl-tmp/chordscope/datasets/manifests/clips.jsonl
-python -m unittest discover -s evaluation -p 'test_data_pipeline.py' -v
-```
+## Retained data sources
 
-Omit `--full` to extract only catalog files, JazzSAMBA preferred mixtures and annotations, and the six RWC-G pilot recordings. Full mode extracts both archives, including stems, alternate takes and all RWC recordings. It still restricts the pilot manifest to 26 jazz preferred recordings and six rock candidates. Other extracted material is reserved for later study, not automatically included in the pilot.
+| Source | Role | Preparation entry points |
+| --- | --- | --- |
+| GuitarSet | Annotated guitar recordings and controlled recording-condition comparisons | `scripts/download_robustness_data.py`, `training/robustness/prepare.py` |
+| Guitar-TECHS | Synchronized DI and real microphone views, with string MIDI | `scripts/download_guitar_techs.py`, `scripts/download_guitar_techs_room.py`, `training/robustness/paired_data.py` |
+| Band100 | Multi-instrument training subset | `scripts/download_band100.py`, `scripts/audit_band100.py` |
+| GeneralUser GS renderings | Controlled 21-family chord arrangements | `scripts/setup_complex_soundfont.py`, `training/robustness/complex_data.py` |
+| JAAH | Author-provided jazz NNLS features and labels | `training/robustness/jazz_features.py` |
+| JSIR | Jazz annotation coverage audit | `scripts/audit_jazz_annotations.py`, `scripts/audit_jazz_degrees.py` |
 
-Extraction requires a verified download status, checks available disk space with a 1 GiB reserve, rejects absolute/traversal paths and symlink destinations, reads each selected member fully to validate ZIP CRC, and records SHA-256 hashes. Repeated runs reuse extracted files only when receipt hashes match. Original ZIP files are retained. Use one preparation process at a time.
+GuitarSet and Guitar-TECHS source manifests record their published CC BY 4.0 terms. Soundfont files, JAAH/JSIR assets, and other source material retain their respective upstream terms and provenance records. Source audio is not redistributed through this repository.
 
-Outputs under `datasets/`:
+## Label representation
 
-- `prepared/`: extracted source files and `extraction.json` hash receipt.
-- `prepared/sync/songs/*/preferred/annotations/chords.raw.json`: lossless raw chord symbols and source CSV fields; not a normalized chord vocabulary.
-- `manifests/recordings.jsonl`: audio metadata, SHA-256, work and recording identities, source paths, annotation provenance, review state and original split.
-- `manifests/summary.json`: counts, official jazz splits and timing review list.
-- `manifests/clips.jsonl`: non-overlapping windows of up to 30 seconds; final tails shorter than five seconds are omitted. Plans reference original audio without duplicating it.
+Audio fine-tuning preserves ChordFormer's six structural fields. Raw labels, source identifiers, and unknown fields remain distinguishable. Unspecified extensions in chart-derived jazz labels are treated as unknown in partial-label experiments, rather than automatically absent. Unspecified inversion is not evidence that the bass equals the root.
 
-JazzSAMBA timing anomalies are recorded, not silently repaired or dropped. Any affected recording has zero declared scored seconds until reviewed; annotation gaps are never inferred as no-chord. The initial six affected songs are Bernie's Tune, Chega de Saudade, Love, Misty, On Green Dolphin Street and Samba de Orfeu. Chart-aligned references should not be described as literal performed-note ground truth.
+Complex synthetic labels are checked against generated pitch classes and bass. When multiple permitted harmonic interpretations share a pitch set, conflicting fields are masked. MIDI-derived paired supervision uses actual onset groupings and stable common-note intervals. Ambiguous or invalid sections remain unknown.
 
-Keep official jazz train/val/test membership and the work identity for all future derivatives. Alternate recordings of the same work must remain in the same partition. RWC G007–G012 are pilot rock candidates; verify the source genre catalog and create reviewed chord references before formal scoring. They currently have no chord annotation and use `pilot_unassigned`.
+## Split and identity rules
 
-All clip plans start with `eligible_for_formal_evaluation=false`. Human annotation review, licensing/provenance completion, chord vocabulary conversion and an independent evaluation protocol are still required. These utilities do not establish recognition accuracy, train a model or produce final paper results. Consult original LICENSE, README and Zenodo metadata before redistributing audio.
+Partition recordings or work groups before producing clips and sound-condition variants. Related performances, transformations, and synchronized views must remain together as specified by the retained protocol. Clip counts and microphone-view counts are not independent song counts.
+
+The larger GuitarSet comparison retains 95 training, 24 validation, and 59 test performances, yielding 161/42/112 clips. The paired protocol holds out a different player/device/room setup. Complex renderings have 2,016/252/252 arrangements and different instrument programs across splits. JAAH feature learning uses 80/12/20 recordings with grouped titles. Exact protocol identities and hashes are retained in the corresponding result snapshots.
+
+## Local outputs and checks
+
+Source manifests retain URLs/versions, checksums, recording/group identity, duration, label provenance, and split. Derived caches include preprocessing configuration and input identity, preventing incompatible cache reuse. Validate finite audio, interval order, bounds, overlap, and target coverage before training.
+
+Use the downloader and preparation entry points for the intended protocol rather than mixing caches from different input representations. ChordFormer uses native CQT; JAAH's 49-dimensional feature inputs are a separate representation.
+
+The optional lightweight CPU dataset path uses `training/adapters.py` to prepare published RWC-Pop, GuitarSet, and JazzSAMBA annotations. Its root/family target alphabet and split metadata are separate from the ChordFormer research protocols.

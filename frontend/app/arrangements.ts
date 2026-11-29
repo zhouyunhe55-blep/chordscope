@@ -4,6 +4,9 @@ export function midi(key:string){const [name,oct]=key.split('/');return 12*(Numb
 export type GuitarShape={frets:(number|null)[];fingers:(number|null)[];barre?:{fret:number;from:number;to:number}};
 const shape=(frets:(number|null)[],fingers:(number|null)[],barre?:GuitarShape['barre']):GuitarShape=>({frets,fingers,barre});
 const open:Record<string,GuitarShape>={
+ 'D:sus4':shape([null,null,0,2,3,3],[null,null,0,1,3,4]),'D:sus2':shape([null,null,0,2,3,0],[null,null,0,1,3,0]),
+ 'A:sus4(b7)':shape([null,0,2,0,3,0],[null,0,1,0,3,0]),'A:7sus4':shape([null,0,2,0,3,0],[null,0,1,0,3,0]),
+ 'C:add9':shape([null,3,2,0,3,3],[null,2,1,0,3,4]),'G:maj6':shape([3,2,0,0,0,0],[2,1,0,0,0,0]),
  'E:7':shape([0,2,0,1,0,0],[0,2,0,1,0,0]),'E:min7':shape([0,2,0,0,0,0],[0,2,0,0,0,0]),'E:maj7':shape([0,2,1,1,0,0],[0,3,1,2,0,0]),
  'C:maj':shape([null,3,2,0,1,0],[null,3,2,0,1,0]),'G:maj':shape([3,2,0,0,0,3],[2,1,0,0,0,3]),
  'A:min7':shape([null,0,2,0,1,0],[null,0,2,0,1,0]),'F:maj':shape([1,3,3,2,1,1],[1,3,4,2,1,1],{fret:1,from:0,to:5}),

@@ -29,6 +29,16 @@ def test_cached_lead_sheet_shared_with_stems_and_exports(tmp_path,monkeypatch):
             assert client.get('/api/assets/'+aid+'/lead-sheet/export/json').json()==payload
         assert client.get('/api/assets/root/lead-sheet/export/wav').status_code==404
         assert client.get('/api/assets/missing/lead-sheet').status_code==404
+        # Invalid edits must not change the existing score.
+        r=client.post('/api/assets/root/lead-sheet/chords',json={'chords':[{'start':0,'end':152,'label':'invalid!'}]})
+        assert r.status_code==422
+        assert client.get('/api/assets/root/lead-sheet').json()['result']==payload
+        edited=folder/'edited';edited.mkdir()
+        revised={**payload,'edited_chords':True,'abc':'X:1\nK:C\nD4|'}
+        (edited/'result.json').write_text(json.dumps(revised),encoding='utf-8')
+        (edited/'vocal.abc').write_text(revised['abc'],encoding='utf-8')
+        assert client.get('/api/assets/vocal/lead-sheet').json()['result']==revised
+        assert client.get('/api/assets/root/lead-sheet/export/abc').text.replace('\r\n','\n')==revised['abc']
 
 
 def test_busy_gpu_does_not_start_transcription(tmp_path,monkeypatch):

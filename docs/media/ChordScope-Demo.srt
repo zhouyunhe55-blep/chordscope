@@ -1,0 +1,91 @@
+1
+00:00:00,400 --> 00:00:01,420
+Welcome to ChordScope.
+
+2
+00:00:01,960 --> 00:00:06,760
+You can upload a song, explore its chord progressions, separate vocals and instrumentals,
+
+3
+00:00:06,900 --> 00:00:08,260
+and generate a lead sheet.
+
+4
+00:00:08,760 --> 00:00:09,700
+Let me show you how it works.
+
+5
+00:00:10,720 --> 00:00:13,220
+First, upload an audio file and select its genre.
+
+6
+00:00:13,820 --> 00:00:17,620
+If you want to separate vocals and instrumentals, enable the separation option.
+
+7
+00:00:18,420 --> 00:00:21,300
+Then, click Analyze and Separate and wait for the results.
+
+8
+00:00:22,040 --> 00:00:26,220
+As the song plays, the current chord is displayed and updated in real time.
+
+9
+00:00:26,640 --> 00:00:29,625
+You can click any chord to jump to that position and listen again.
+
+10
+00:00:29,640 --> 00:00:33,440
+Guitar chord diagrams are also available as playing references.
+
+11
+00:00:34,260 --> 00:00:37,880
+After separation, you can listen to the vocal and instrumental tracks independently.
+
+12
+00:00:38,880 --> 00:00:43,260
+Each track has its own analysis page where you can review and edit the detected chords.
+
+13
+00:00:43,900 --> 00:00:48,120
+To generate a lead sheet, select lead sheet and click generate lead sheet.
+
+14
+00:00:48,600 --> 00:00:52,520
+The score displays the melody, rests, measures, and chord symbols.
+
+15
+00:00:53,200 --> 00:00:57,080
+You can switch between vocal melody and combined vocal and instrumental melodies.
+
+16
+00:00:57,660 --> 00:01:00,200
+Click a measure to revisit that section.
+
+17
+00:01:00,640 --> 00:01:06,080
+Enable Follow Playback to let the sheet move along with the music or turn it off to browse freely.
+
+18
+00:01:06,740 --> 00:01:07,700
+If a chord needs correction,
+
+19
+00:01:08,280 --> 00:01:11,680
+click Edit Chords to adjust its label or timing and save
+
+20
+00:01:11,780 --> 00:01:16,220
+You can export the sheet as ABC, MIDI, or JSON files.
+
+21
+00:01:16,820 --> 00:01:22,160
+Previous analyses are also available under recent recordings, where related tracks are grouped together.
+
+22
+00:01:22,700 --> 00:01:28,140
+ChordScope brings audio analysis, track separation, and sheet generation into one workflow.
+
+23
+00:01:28,840 --> 00:01:33,580
+You can use the results as a starting point, then listen, review, and make your own adjustments.
