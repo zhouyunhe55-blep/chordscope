@@ -1,0 +1,12 @@
+{
+  "compositions": 6,
+  "seconds": 720.0,
+  "provisional_chord_seconds": 65.89999999999978,
+  "provisional_chord_events": 85,
+  "coverage": 0.09152777777777747,
+  "maximum_audio_sum_relative_residual": 0.002937494544312358,
+  "reviewed_events": 0,
+  "training_started": false,
+  "target_100_compositions_reached": false,
+  "status": "small data/label feasibility prototype; NOT a human-verified chord dataset"
+}

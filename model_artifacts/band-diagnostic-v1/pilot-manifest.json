@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "Track00001",
+    "composition_uuid": "1a81ae092884234f3264e2f45927f00a",
+    "split": "train",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 4.750000000000001,
+        "label": "X"
+      },
+      {
+        "start": 4.750000000000001,
+        "end": 5.25,
+        "label": "D:min/1"
+      },
+      {
+        "start": 5.25,
+        "end": 6.250000000000001,
+        "label": "X"
+      },
+      {
+        "start": 6.250000000000001,
+        "end": 6.6,
+        "label": "G:7/1"
+      },
+      {
+        "start": 6.6,
+        "end": 10.65,
+        "label": "X"
+      },
+      {
+        "start": 10.65,
+        "end": 11.25,
+        "label": "C:maj/5"
+      },
+      {
+        "start": 11.25,
+        "end": 12.15,
+        "label": "X"
+      },
+      {
+        "start": 12.15,
+        "end": 12.65,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 12.65,
+        "end": 16.4,
+        "label": "X"
+      },
+      {
+        "start": 16.4,
+        "end": 17.250000000000004,
+        "label": "D:min/1"
+      },
+      {
+        "start": 17.250000000000004,
+        "end": 18.2,
+        "label": "X"
+      },
+      {
+        "start": 18.2,
+        "end": 18.650000000000002,
+        "label": "G:9/1"
+      },
+      {
+        "start": 18.650000000000002,
+        "end": 21.35,
+        "label": "X"
+      },
+      {
+        "start": 21.35,
+        "end": 21.800000000000004,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 21.800000000000004,
+        "end": 22.95,
+        "label": "X"
+      },
+      {
+        "start": 22.95,
+        "end": 23.250000000000004,
+        "label": "F:maj9/1"
+      },
+      {
+        "start": 23.250000000000004,
+        "end": 24.2,
+        "label": "X"
+      },
+      {
+        "start": 24.2,
+        "end": 25.450000000000003,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 25.450000000000003,
+        "end": 27.35,
+        "label": "X"
+      },
+      {
+        "start": 27.35,
+        "end": 28.1,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 28.1,
+        "end": 28.65,
+        "label": "X"
+      },
+      {
+        "start": 28.65,
+        "end": 29.35,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 29.35,
+        "end": 30.2,
+        "label": "X"
+      },
+      {
+        "start": 30.2,
+        "end": 31.35,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 31.35,
+        "end": 36.2,
+        "label": "X"
+      },
+      {
+        "start": 36.2,
+        "end": 36.75,
+        "label": "D:min/1"
+      },
+      {
+        "start": 36.75,
+        "end": 39.15,
+        "label": "X"
+      },
+      {
+        "start": 39.15,
+        "end": 41.1,
+        "label": "Bb:maj/1"
+      },
+      {
+        "start": 41.1,
+        "end": 41.4,
+        "label": "X"
+      },
+      {
+        "start": 41.4,
+        "end": 41.7,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 41.7,
+        "end": 42.2,
+        "label": "X"
+      },
+      {
+        "start": 42.2,
+        "end": 42.900000000000006,
+        "label": "G:7/1"
+      },
+      {
+        "start": 42.900000000000006,
+        "end": 51.300000000000004,
+        "label": "X"
+      },
+      {
+        "start": 51.300000000000004,
+        "end": 53.35,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 53.35,
+        "end": 54.15,
+        "label": "X"
+      },
+      {
+        "start": 54.15,
+        "end": 54.900000000000006,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 54.900000000000006,
+        "end": 60.15,
+        "label": "X"
+      },
+      {
+        "start": 60.15,
+        "end": 60.75000000000001,
+        "label": "D:min/1"
+      },
+      {
+        "start": 60.75000000000001,
+        "end": 63.15,
+        "label": "X"
+      },
+      {
+        "start": 63.15,
+        "end": 64.2,
+        "label": "Bb:maj/1"
+      },
+      {
+        "start": 64.2,
+        "end": 64.65,
+        "label": "X"
+      },
+      {
+        "start": 64.65,
+        "end": 65.1,
+        "label": "Bb:maj/1"
+      },
+      {
+        "start": 65.1,
+        "end": 65.4,
+        "label": "X"
+      },
+      {
+        "start": 65.4,
+        "end": 65.7,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 65.7,
+        "end": 66.2,
+        "label": "X"
+      },
+      {
+        "start": 66.2,
+        "end": 66.75,
+        "label": "G:7/1"
+      },
+      {
+        "start": 66.75,
+        "end": 73.65,
+        "label": "X"
+      },
+      {
+        "start": 73.65,
+        "end": 74.1,
+        "label": "C:7/1"
+      },
+      {
+        "start": 74.1,
+        "end": 75.85000000000001,
+        "label": "X"
+      },
+      {
+        "start": 75.85000000000001,
+        "end": 77.25,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 77.25,
+        "end": 78.10000000000001,
+        "label": "X"
+      },
+      {
+        "start": 78.10000000000001,
+        "end": 78.7,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 78.7,
+        "end": 81.20000000000002,
+        "label": "X"
+      },
+      {
+        "start": 81.20000000000002,
+        "end": 81.85,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 81.85,
+        "end": 84.20000000000002,
+        "label": "X"
+      },
+      {
+        "start": 84.20000000000002,
+        "end": 84.65,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 84.65,
+        "end": 99.15,
+        "label": "X"
+      },
+      {
+        "start": 99.15,
+        "end": 99.6,
+        "label": "A:min/1"
+      },
+      {
+        "start": 99.6,
+        "end": 105.20000000000002,
+        "label": "X"
+      },
+      {
+        "start": 105.20000000000002,
+        "end": 105.85,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 105.85,
+        "end": 111.20000000000002,
+        "label": "X"
+      },
+      {
+        "start": 111.20000000000002,
+        "end": 111.75,
+        "label": "A:min/1"
+      },
+      {
+        "start": 111.75,
+        "end": 114.60000000000001,
+        "label": "X"
+      },
+      {
+        "start": 114.60000000000001,
+        "end": 115.1,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 115.1,
+        "end": 117.15,
+        "label": "X"
+      },
+      {
+        "start": 117.15,
+        "end": 117.85,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 117.85,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 23.499999999999893,
+    "coverage": 0.19583333333333244,
+    "chord_events": 33,
+    "qualities": {
+      "min": 6,
+      "7": 4,
+      "maj": 19,
+      "9": 1,
+      "maj9": 1,
+      "maj7": 2
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S01",
+        "is_drum": true,
+        "instrument": "Drums"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S05",
+        "is_drum": false,
+        "instrument": "Organ"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S08",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S09",
+        "is_drum": false,
+        "instrument": "Organ"
+      },
+      {
+        "id": "S10",
+        "is_drum": false,
+        "instrument": "Organ"
+      }
+    ],
+    "audio": "Track00001.wav",
+    "source_audio_sha256": "e6590a50b9c4d6aa84d67e03368b42e0d79d56ba4b1244c26c5b9d6ecab89f34",
+    "source_midi_sha256": "d605f26ed872e07114703ceb2d505eeb65bca8c6483f30b77d292a8a5eb029e3",
+    "source_files_sha256": {
+      "S00.wav": "6ec16e7691fca86a802b2ae6532c9cb390f0ab4d339e84d15a0f96ab9150efb0",
+      "S00.mid": "aac8a9771598510bd0fa99a009f7fc05a9e01f73f1797359b26386c2e3d8ee21",
+      "S01.wav": "7fa2a4720f0a2cff5d424fefe821ca06fed2c8936e61fa3d0e4386cf2f8aff7f",
+      "S01.mid": "1fd7413b8f01be812d8b45ab9c7926fa849bdcfd6f6b1fe8763d59a53019bcfb",
+      "S02.wav": "92cbae23dc5cabb16c133b3a46ec2b503a84d1c460999b8dae792c83e2856023",
+      "S02.mid": "2ad837b37e946e7d7562ce433be2f8a0a27d021959e9e156c85dfca9ae2cc72e",
+      "S03.wav": "0dafc03d0630fb0b0a24da3f3e5e2c1178a069e259cc0f80fd91d4f5c5da079b",
+      "S03.mid": "cea8d708eb483f77b7a98db0dfa6991c67014b60d150bd4680ccfec1e251ba7e",
+      "S04.wav": "ef47129321bd898e1ebc6c20b461e6a7994a033427b1ed3eed3888301e91dd1d",
+      "S04.mid": "f6936bbc9fb9ef74574bea376dc7907e2a30e9ec8a2f75eb0e411ea5ab2c3f28",
+      "S05.wav": "5a6fe977b09bb6bc2926590c453f53cbbbfe9bfea4a7b678dab1fdd6a0320ba7",
+      "S05.mid": "73d83c200a274a8976efe49830e6d9efab44349f6e10f4a59b9450206f22a442",
+      "S07.wav": "fc9704059a1033bd627720f1a32d67a7ffab3075f04f5ed83aa8bcf9dfa7b3e0",
+      "S07.mid": "810d5bc58587483cf9a98e71ab606195053d7eb736e3c98477659aaf4a4a99da",
+      "S08.wav": "384e7602594084c35e35a6c48a8dd5923dc53ba9976c9755f529313102b50e87",
+      "S08.mid": "236c7e0fcd5dec62ebd1260a3e9e7ec4b55104c43513930ffa8ac26a7a75d36b",
+      "S09.wav": "b8c9ec5fbe25dc93c568e1b662734ba20f0bbac5fa2c2fe4640052d6ce240326",
+      "S09.mid": "2a2154de6fcd7135e8250561d9e72005ee97fd4b47d2407ad82a3617a6bffe6c",
+      "S10.wav": "57ffffbe09f926a23d013baec0f4d40e2a0e74ca352a78cdd1c142a6792c4dca",
+      "S10.mid": "1a7c83fe665e56c0554a9d5d8f9d248041b8fcdd85cd2b4c4b44a2cc4bc19dd4"
+    },
+    "audio_sum_gain": 0.9999966732358166,
+    "audio_sum_relative_residual": 0.0017251097597181797,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  },
+  {
+    "id": "Track00002",
+    "composition_uuid": "0c3b7bf33cd3d67970ecfc06339bfc49",
+    "split": "train",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 25.15,
+        "label": "X"
+      },
+      {
+        "start": 25.15,
+        "end": 25.85,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 25.85,
+        "end": 33.15,
+        "label": "X"
+      },
+      {
+        "start": 33.15,
+        "end": 33.85,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 33.85,
+        "end": 35.15,
+        "label": "X"
+      },
+      {
+        "start": 35.15,
+        "end": 35.85,
+        "label": "G:min/1"
+      },
+      {
+        "start": 35.85,
+        "end": 48.2,
+        "label": "X"
+      },
+      {
+        "start": 48.2,
+        "end": 48.6,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 48.6,
+        "end": 56.2,
+        "label": "X"
+      },
+      {
+        "start": 56.2,
+        "end": 56.6,
+        "label": "Bb:maj9/7"
+      },
+      {
+        "start": 56.6,
+        "end": 64.2,
+        "label": "X"
+      },
+      {
+        "start": 64.2,
+        "end": 64.6,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 64.6,
+        "end": 72.2,
+        "label": "X"
+      },
+      {
+        "start": 72.2,
+        "end": 72.6,
+        "label": "Bb:maj9/7"
+      },
+      {
+        "start": 72.6,
+        "end": 89.15,
+        "label": "X"
+      },
+      {
+        "start": 89.15,
+        "end": 89.85,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 89.85,
+        "end": 97.15,
+        "label": "X"
+      },
+      {
+        "start": 97.15,
+        "end": 97.85,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 97.85,
+        "end": 99.15,
+        "label": "X"
+      },
+      {
+        "start": 99.15,
+        "end": 99.85,
+        "label": "G:min/1"
+      },
+      {
+        "start": 99.85,
+        "end": 112.20000000000002,
+        "label": "X"
+      },
+      {
+        "start": 112.20000000000002,
+        "end": 112.6,
+        "label": "Bb:maj7/7"
+      },
+      {
+        "start": 112.6,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 6.199999999999932,
+    "coverage": 0.0516666666666661,
+    "chord_events": 11,
+    "qualities": {
+      "maj7": 7,
+      "min": 2,
+      "maj9": 2
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S01",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Synth Lead"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Synth Pad"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S05",
+        "is_drum": false,
+        "instrument": "Chromatic Percussion"
+      },
+      {
+        "id": "S06",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Brass"
+      },
+      {
+        "id": "S08",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S09",
+        "is_drum": true,
+        "instrument": "Drums"
+      }
+    ],
+    "audio": "Track00002.wav",
+    "source_audio_sha256": "06de7810c57fab9be8ace4e2fe05e24c267696993e0bddad5c1985df1ccde6a4",
+    "source_midi_sha256": "0fedda3ebff9e0ffa5ba6462eec4f1f717e3602a34722327e975d24774aebd3d",
+    "source_files_sha256": {
+      "S00.wav": "4825fb73262d082319218363f07b47481cb90ca4ce9a6b91e1eeea287cee2dd7",
+      "S00.mid": "de642e917ee595d954a7c9af162eaf32c1ffea0334e688aa585a37238e0eef45",
+      "S01.wav": "47f4bfb2d25eeeb252fdc3a1eb2f39c03bb37bda35fbf84843d1137acd0a6a92",
+      "S01.mid": "9295015ab7ca81c217fd1e01e0f475a7a87c66083756826f5272c860d841e046",
+      "S02.wav": "3fe4bbb76d718a6bf375ae16058f2de1cbf281f6373b73cdb7d94b509c424fbd",
+      "S02.mid": "f2c5a4652fe82a9f7504ee6791ce7031d0f2c5748cec82d1bd74783cf019d103",
+      "S03.wav": "ddf0546fdd8e883ad174ad0f50db55c68ced96cfc08e93b096582e07eb365daa",
+      "S03.mid": "8580364a3f519ab5e14030f029d31e54df57e152ef127388790d12b806ab84e4",
+      "S04.wav": "1faa03c7021bfd1a5151d920a3783a0d5ee2cb2357a4126eabb980adfcd7a4a5",
+      "S04.mid": "7c420cc9feb327ee8cdd5db3ec1ead2f61a709a9d01fd1ddcfc8ac17a35c5852",
+      "S05.wav": "ce9b5d1d42f03b5a98192c92bc60cc446b653c54e877fb955b7dbeccadd19782",
+      "S05.mid": "c3471a9f1fcbda514cd0fc8e09b39e8ba5f6ea209d1411980b80c56a96596cd1",
+      "S06.wav": "bd315c8e64dbe8e8ea0d8618461cf5b2242a8a20058dec20c0f49408fbd828e7",
+      "S06.mid": "61591029e972e456d666d3b33e4b1fbfcbf69c31a197b1cc524bbf380b6c47ff",
+      "S07.wav": "11f951b18a3859510fd0ab5a2a5f0595d2fa69e8295a08d24d56390d9871c3bf",
+      "S07.mid": "f1225cd2ad3cc49b81b74a7aa5c5e0305586acbf7f9398c3a198f0aa3c4c0dcb",
+      "S08.wav": "34ed27b9696c8653f012e5a08d962f0b68caba12767c08635b228bbbbcece769",
+      "S08.mid": "b448a63f4f975014c4f71863a9bde17fbc61bbf0f6971a242829ff9c59afaebc",
+      "S09.wav": "c75622dc1f64368a572f30b4a74839fb04aa7de1b62192c31f1222f72cf0309e",
+      "S09.mid": "3b768324c8be07d3ccad7a557b0028abb5cb712e5d472bc5a1c07fdd5d5aa1e8"
+    },
+    "audio_sum_gain": 0.999994521161989,
+    "audio_sum_relative_residual": 0.00194734672550112,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  },
+  {
+    "id": "Track00003",
+    "composition_uuid": "136e224ff9848e53c33322f58d58f1b3",
+    "split": "train",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 4.2,
+        "label": "X"
+      },
+      {
+        "start": 4.2,
+        "end": 4.75,
+        "label": "D:7/3"
+      },
+      {
+        "start": 4.75,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 0.5499999999999998,
+    "coverage": 0.004583333333333332,
+    "chord_events": 1,
+    "qualities": {
+      "7": 1
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S01",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S06",
+        "is_drum": true,
+        "instrument": "Drums"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S08",
+        "is_drum": false,
+        "instrument": "Guitar"
+      }
+    ],
+    "audio": "Track00003.wav",
+    "source_audio_sha256": "c628dbf30b818417c30941fccd2fa6ee8a5ad941a45fc8eb85f2d758a1922def",
+    "source_midi_sha256": "9d5a5e4d6e0123a2b35a11ce38bca31c4133d4ba3441ba70e8f4dae810161571",
+    "source_files_sha256": {
+      "S00.wav": "4d8d85fcd0b63f9af13f5729a9e29c9651566dfa52b4449b12f07ef99c58afd5",
+      "S00.mid": "30fd81a97d245bb27ebb94d750c2c5e6f0642878197eda6cbbadefa9138b41c8",
+      "S01.wav": "24459427d7dd4031188986ae4f13f2644b92b5f4974f9aa967ebaa4bbe12365c",
+      "S01.mid": "bcf885afeb0e724df84f63b7e390e3e753c468cca5b4c67628e1229b12f051ae",
+      "S02.wav": "f7455a4229a673ffdbc8cedb2f6c6c581b6c0eeb986c4be2ba5962108d3e83a5",
+      "S02.mid": "f2e5b8fb114832049f6f17225063d1edbbe16f70003947f2933ac98e61fbbbfd",
+      "S03.wav": "50bde29a1ad93bf19ad4a6441a25a451217fd9fce7af2246b1d72276b5730d3c",
+      "S03.mid": "a28c9be028663ede629aa53c53d3be94d38bdb92f5caa6b5cc82904eaa6ee111",
+      "S04.wav": "f45f431f4493f0c86fedef834107d21d9dfb3e80d1934ebfbb8d30b1101c9810",
+      "S04.mid": "c8d9b8399a5a60626cf6a4528098064cc6298bca2759de4cdc94a619ad3f96d5",
+      "S06.wav": "e197ceab1d89a43c6d6e7b43b8bfad3eaa2f6464216693aa29d90e09df7947cb",
+      "S06.mid": "bb4ed2d2c1c702b34bc1f3585e829d57e344311052bbd5d7cbf8b0f707054f70",
+      "S07.wav": "f1e6326b7c551b3dbacb995d4452dcf4e1aa9f27ed23955cf8037ed29d18aa98",
+      "S07.mid": "f22a719970fd91703c16a42ba2cb3c6d425642de672638358b95f1c594ee323f",
+      "S08.wav": "39cb6e9d20daa8f2fe73e15e72c72ae4436a13fd91408e73f9f8d2e595167021",
+      "S08.mid": "d8f04a4be4c9709e362353ae91203d79f046f678d59f2dbb8bfb46e3ad9bcf6e"
+    },
+    "audio_sum_gain": 0.9999002526699863,
+    "audio_sum_relative_residual": 0.0014196487609297037,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  },
+  {
+    "id": "Track00004",
+    "composition_uuid": "c613ddce3ded35d2e8cadf3511a1ffb9",
+    "split": "val",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 4.1000000000000005,
+        "label": "X"
+      },
+      {
+        "start": 4.1000000000000005,
+        "end": 6.05,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 6.05,
+        "end": 8.25,
+        "label": "X"
+      },
+      {
+        "start": 8.25,
+        "end": 10.200000000000001,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 10.200000000000001,
+        "end": 12.600000000000001,
+        "label": "X"
+      },
+      {
+        "start": 12.600000000000001,
+        "end": 14.4,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 14.4,
+        "end": 20.8,
+        "label": "X"
+      },
+      {
+        "start": 20.8,
+        "end": 21.250000000000004,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 21.250000000000004,
+        "end": 22.25,
+        "label": "X"
+      },
+      {
+        "start": 22.25,
+        "end": 22.550000000000004,
+        "label": "C:maj/1"
+      },
+      {
+        "start": 22.550000000000004,
+        "end": 39.6,
+        "label": "X"
+      },
+      {
+        "start": 39.6,
+        "end": 40.85,
+        "label": "D:min/1"
+      },
+      {
+        "start": 40.85,
+        "end": 46.1,
+        "label": "X"
+      },
+      {
+        "start": 46.1,
+        "end": 47.85,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 47.85,
+        "end": 48.15,
+        "label": "X"
+      },
+      {
+        "start": 48.15,
+        "end": 49.95,
+        "label": "F:7/b7"
+      },
+      {
+        "start": 49.95,
+        "end": 54.45,
+        "label": "X"
+      },
+      {
+        "start": 54.45,
+        "end": 54.900000000000006,
+        "label": "Bb:maj9/1"
+      },
+      {
+        "start": 54.900000000000006,
+        "end": 56.5,
+        "label": "X"
+      },
+      {
+        "start": 56.5,
+        "end": 58.25000000000001,
+        "label": "Bb:maj9/5"
+      },
+      {
+        "start": 58.25000000000001,
+        "end": 62.65,
+        "label": "X"
+      },
+      {
+        "start": 62.65,
+        "end": 63.25000000000001,
+        "label": "Bb:maj9/1"
+      },
+      {
+        "start": 63.25000000000001,
+        "end": 65.9,
+        "label": "X"
+      },
+      {
+        "start": 65.9,
+        "end": 67.7,
+        "label": "Bb:maj9/5"
+      },
+      {
+        "start": 67.7,
+        "end": 68.25000000000001,
+        "label": "X"
+      },
+      {
+        "start": 68.25000000000001,
+        "end": 68.75,
+        "label": "Bb:maj9/5"
+      },
+      {
+        "start": 68.75,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 16.350000000000012,
+    "coverage": 0.1362500000000001,
+    "chord_events": 13,
+    "qualities": {
+      "maj": 6,
+      "min": 1,
+      "7": 1,
+      "maj9": 5
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": false,
+        "instrument": "Synth Pad"
+      },
+      {
+        "id": "S01",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Organ"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S05",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S06",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S08",
+        "is_drum": true,
+        "instrument": "Drums"
+      }
+    ],
+    "audio": "Track00004.wav",
+    "source_audio_sha256": "d4c1c15491a38a3e2831880a3bcdbedac0b61c1f5064901b6b246017fc32fabe",
+    "source_midi_sha256": "56d9aac4929cdf4724f55f94c44b3795bd30b2c931cca79dbaa5f5ca333019ae",
+    "source_files_sha256": {
+      "S00.wav": "79aca91c4627e8dc3c49cdb8e231d066a90deea5779f74de6eb5857985ba8f2c",
+      "S00.mid": "2b6e4d2ad200b24067fc2ec81fc4d6a7c1f0c2c029c0d49c26d8d845d4f4ac98",
+      "S01.wav": "46ea162b268441e1ce0bb864799b5ca9e80e697978e9c7392585ce744f1ab593",
+      "S01.mid": "a71aebe31ab23e0d9fbde0b1342d0262b7d927f30f12f69516f7fdb6fa035edc",
+      "S02.wav": "07b68a689a681106c828679f0e3528d505d62e5254c833faaad3bd9d1ce04426",
+      "S02.mid": "45794820769edb3de87eaea046af232f1a519732e0e44839b9acf5e915ba7236",
+      "S03.wav": "51834bbf31472e0e9a3e8f1b990f009431d0aa3e677b043256c8384e31a40c10",
+      "S03.mid": "337a26fd1b0809e238284cf944b176d424869f567c2a2a796c3a235af1bd2fee",
+      "S04.wav": "feef7c2066664f77f70d103a6c4017092ca771f54244876617058e1d0f332a13",
+      "S04.mid": "ef4de6301b1fac43589c011ef030d6c350be9988d279dd5cc69492978ffb0c39",
+      "S05.wav": "3fde0d7429fef0301b95320a6db1d0b8ed193dcb75ac2144697b5eef1fe4413b",
+      "S05.mid": "815a50593851fad94441927eed42072ead1aee7bc991acc9564349de1b50c2ae",
+      "S06.wav": "1e0ee3db5c96ecf3573fc9b2135555a0ae3b31bb83d90fd9043efbd6ae3edf18",
+      "S06.mid": "247455269038235fdfd9a6d9594849f48265da906222d613a1deaed031fc79f9",
+      "S07.wav": "78fd00ffee2ee47cdb1aa6ae8942046bef518ad4b98c0741f06443ed7ddebae8",
+      "S07.mid": "ad6c31c111ca4f3052df2b2025de3321fb2771c8aa735d4f957b6002fc21119d",
+      "S08.wav": "95c9f3729d96dc929adec5662eebcaaec5f2d73549c714d0752749a6034ba6f9",
+      "S08.mid": "ae629d36c5a713aa39be63eba7d7e0dc30d147f60b14159c96a161b0b4806230"
+    },
+    "audio_sum_gain": 0.9999505368223731,
+    "audio_sum_relative_residual": 0.0013856006553396583,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  },
+  {
+    "id": "Track00005",
+    "composition_uuid": "ecda548334fd9ab77510536e75238bbd",
+    "split": "test",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 2.45,
+        "label": "X"
+      },
+      {
+        "start": 2.45,
+        "end": 2.95,
+        "label": "G:maj/1"
+      },
+      {
+        "start": 2.95,
+        "end": 3.3000000000000003,
+        "label": "X"
+      },
+      {
+        "start": 3.3000000000000003,
+        "end": 4.3999999999999995,
+        "label": "E:min/1"
+      },
+      {
+        "start": 4.3999999999999995,
+        "end": 4.750000000000001,
+        "label": "X"
+      },
+      {
+        "start": 4.750000000000001,
+        "end": 5.2,
+        "label": "E:min/1"
+      },
+      {
+        "start": 5.2,
+        "end": 5.550000000000001,
+        "label": "X"
+      },
+      {
+        "start": 5.550000000000001,
+        "end": 6.4,
+        "label": "B:min/5"
+      },
+      {
+        "start": 6.4,
+        "end": 6.950000000000001,
+        "label": "X"
+      },
+      {
+        "start": 6.950000000000001,
+        "end": 7.4,
+        "label": "G:maj/1"
+      },
+      {
+        "start": 7.4,
+        "end": 8.05,
+        "label": "X"
+      },
+      {
+        "start": 8.05,
+        "end": 10.75,
+        "label": "A:maj/1"
+      },
+      {
+        "start": 10.75,
+        "end": 21.65,
+        "label": "X"
+      },
+      {
+        "start": 21.65,
+        "end": 22.000000000000004,
+        "label": "E:min/1"
+      },
+      {
+        "start": 22.000000000000004,
+        "end": 31.0,
+        "label": "X"
+      },
+      {
+        "start": 31.0,
+        "end": 31.300000000000004,
+        "label": "B:min/1"
+      },
+      {
+        "start": 31.300000000000004,
+        "end": 40.7,
+        "label": "X"
+      },
+      {
+        "start": 40.7,
+        "end": 42.00000000000001,
+        "label": "G:maj/1"
+      },
+      {
+        "start": 42.00000000000001,
+        "end": 47.9,
+        "label": "X"
+      },
+      {
+        "start": 47.9,
+        "end": 48.25000000000001,
+        "label": "A:maj/1"
+      },
+      {
+        "start": 48.25000000000001,
+        "end": 52.25,
+        "label": "X"
+      },
+      {
+        "start": 52.25,
+        "end": 52.75000000000001,
+        "label": "D:maj/5"
+      },
+      {
+        "start": 52.75000000000001,
+        "end": 54.35,
+        "label": "X"
+      },
+      {
+        "start": 54.35,
+        "end": 54.95,
+        "label": "A:maj/1"
+      },
+      {
+        "start": 54.95,
+        "end": 56.7,
+        "label": "X"
+      },
+      {
+        "start": 56.7,
+        "end": 57.50000000000001,
+        "label": "A:maj/1"
+      },
+      {
+        "start": 57.50000000000001,
+        "end": 61.2,
+        "label": "X"
+      },
+      {
+        "start": 61.2,
+        "end": 61.7,
+        "label": "A:maj/1"
+      },
+      {
+        "start": 61.7,
+        "end": 63.4,
+        "label": "X"
+      },
+      {
+        "start": 63.4,
+        "end": 63.95000000000001,
+        "label": "D:maj/5"
+      },
+      {
+        "start": 63.95000000000001,
+        "end": 103.75000000000001,
+        "label": "X"
+      },
+      {
+        "start": 103.75000000000001,
+        "end": 104.4,
+        "label": "E:min/1"
+      },
+      {
+        "start": 104.4,
+        "end": 111.80000000000001,
+        "label": "X"
+      },
+      {
+        "start": 111.80000000000001,
+        "end": 112.2,
+        "label": "B:min/1"
+      },
+      {
+        "start": 112.2,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 12.350000000000026,
+    "coverage": 0.10291666666666689,
+    "chord_events": 17,
+    "qualities": {
+      "maj": 10,
+      "min": 7
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": true,
+        "instrument": "Drums"
+      },
+      {
+        "id": "S01",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Pipe"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S05",
+        "is_drum": false,
+        "instrument": "Chromatic Percussion"
+      },
+      {
+        "id": "S06",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Pipe"
+      },
+      {
+        "id": "S08",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S10",
+        "is_drum": false,
+        "instrument": "Pipe"
+      },
+      {
+        "id": "S11",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S12",
+        "is_drum": false,
+        "instrument": "Reed"
+      },
+      {
+        "id": "S13",
+        "is_drum": false,
+        "instrument": "Guitar"
+      }
+    ],
+    "audio": "Track00005.wav",
+    "source_audio_sha256": "2ada57d35631b349283bde7e6fa8339091520c956d5cd5f9920651280d63919f",
+    "source_midi_sha256": "9446ee61d65557ad7530af574791bc2ac5d9c9eaf662b04a7867c0840d1dfdda",
+    "source_files_sha256": {
+      "S00.wav": "6849cfdf488fd660babc640af44f9366261d3437e594df8d62289e5d8c5ee6b7",
+      "S00.mid": "de9a2a48a9ac72e074fef75d681a956cb82df23e8d8fcd208f4d55741b04a3a9",
+      "S01.wav": "3dae9ed41066217aeda23ab8606454b7eb4fa12141781c0914116fe730976c6e",
+      "S01.mid": "12b2bc0eeb61e1a25d86bc126c9a71dae231596df501b0932c3e278b67caab29",
+      "S02.wav": "bff797c66b47696637ea2dfc11aef80d63604ac96a2950cdc0c67c3b063ffd4c",
+      "S02.mid": "425d7dfe91fa0b35178899e68d1cb6bfaa474155347be03174bd06049a8a61dd",
+      "S03.wav": "34e1931eeaa1f5c8ba8411801b435c972694b9cafeb77cf5f144ac6387b4464f",
+      "S03.mid": "401d9952a044b33098c4a8558496a6d4517e91bbd98620d5b572caf374e7ba25",
+      "S04.wav": "0580553e02b750e429d1e3105009696c21f5df10182d27eeb3ea5be1c92a6eae",
+      "S04.mid": "4f13fae1fbf06f4db549daf8fadb9f65de9478b184e821ba4e5dc630cf1aaaff",
+      "S05.wav": "1234e2938f4de0573fd146dadc021d836cf925f38d7b7c58daf6a24471aa842a",
+      "S05.mid": "0cb4f81782da50975be91241ac5c6801c582e2fbc94fdf5357a523ac1b0b5142",
+      "S06.wav": "38f67b51755e96b3e35599b0680f6c02a12c0bb7c632df639dbe42b835b5ddfc",
+      "S06.mid": "16df8a8c55d7796b67956b2b9b38e53e3e05cf0bc8938793eb6fbf7504db57ca",
+      "S07.wav": "36482c61adbccd65bbd6506513741119f04a9a2e8326ce0157c00b3fde994a3f",
+      "S07.mid": "6cdad71ac818cc64af0d34e0eacb81dd917c2a06614a830046054390f88d8afe",
+      "S08.wav": "5cd664ddd8de1e47dcfc59919bafc125f511905d415dd6295d1a8a8a71c6a415",
+      "S08.mid": "ea460d1bdfe59ac63b36535b4b77418ef6a5ce7c8ba24ef2a8b55d7575105d4d",
+      "S10.wav": "fdd33850e98806246a171a7366fe34c1d8c52639cce454303d32065198383ef6",
+      "S10.mid": "450903d8691f3d1d2d4e866065fbafad68884033da1b4d1efa6f1e8708e34706",
+      "S11.wav": "633781c08d90b4df65e106dd08ea011f559bc87826d68462192a3ff63f13723f",
+      "S11.mid": "ebc089e56215f5afca3debfc8e35c93629962559883f549208f8bbeca7b9a1ff",
+      "S12.wav": "c30ac48b65e543a239920b1a8de0ec768722a26c843fd6b3e5d8629127c26abc",
+      "S12.mid": "0df0becb28534db5fbc0480a3aebfcad8fea7e66ded8ec3bd8a2ed97f929898a",
+      "S13.wav": "7131c8dabeeda86d152197feaeb84cac85fc43a1ce841fe96829dc44b34b0e6d",
+      "S13.mid": "86292e03ccfb685f811e1efc5d8ca901dbbfa6969e10fa4a0cc4560037a25912"
+    },
+    "audio_sum_gain": 0.9998993918552755,
+    "audio_sum_relative_residual": 0.002937494544312358,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  },
+  {
+    "id": "Track00006",
+    "composition_uuid": "9f5777783d38d7d494e03e75698d2d1d",
+    "split": "test",
+    "duration": 120.0,
+    "reference": [
+      {
+        "start": 0.0,
+        "end": 23.0,
+        "label": "X"
+      },
+      {
+        "start": 23.0,
+        "end": 23.550000000000004,
+        "label": "D:9/1"
+      },
+      {
+        "start": 23.550000000000004,
+        "end": 26.7,
+        "label": "X"
+      },
+      {
+        "start": 26.7,
+        "end": 27.800000000000004,
+        "label": "G:min9/b7"
+      },
+      {
+        "start": 27.800000000000004,
+        "end": 28.55,
+        "label": "X"
+      },
+      {
+        "start": 28.55,
+        "end": 29.250000000000004,
+        "label": "G:min9/b7"
+      },
+      {
+        "start": 29.250000000000004,
+        "end": 64.30000000000001,
+        "label": "X"
+      },
+      {
+        "start": 64.30000000000001,
+        "end": 65.35,
+        "label": "D:9/1"
+      },
+      {
+        "start": 65.35,
+        "end": 68.00000000000001,
+        "label": "X"
+      },
+      {
+        "start": 68.00000000000001,
+        "end": 68.45,
+        "label": "G:min9/b7"
+      },
+      {
+        "start": 68.45,
+        "end": 97.15,
+        "label": "X"
+      },
+      {
+        "start": 97.15,
+        "end": 97.6,
+        "label": "C:9/3"
+      },
+      {
+        "start": 97.6,
+        "end": 98.00000000000001,
+        "label": "X"
+      },
+      {
+        "start": 98.00000000000001,
+        "end": 98.55,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 98.55,
+        "end": 102.10000000000001,
+        "label": "X"
+      },
+      {
+        "start": 102.10000000000001,
+        "end": 103.05,
+        "label": "Bb:maj/5"
+      },
+      {
+        "start": 103.05,
+        "end": 113.00000000000001,
+        "label": "X"
+      },
+      {
+        "start": 113.00000000000001,
+        "end": 113.55,
+        "label": "F:maj/1"
+      },
+      {
+        "start": 113.55,
+        "end": 118.60000000000001,
+        "label": "X"
+      },
+      {
+        "start": 118.60000000000001,
+        "end": 119.2,
+        "label": "C:9/1"
+      },
+      {
+        "start": 119.2,
+        "end": 120.0,
+        "label": "X"
+      }
+    ],
+    "eligible_seconds": 6.949999999999921,
+    "coverage": 0.05791666666666601,
+    "chord_events": 10,
+    "qualities": {
+      "9": 4,
+      "min9": 3,
+      "maj": 3
+    },
+    "stems": [
+      {
+        "id": "S00",
+        "is_drum": true,
+        "instrument": "Drums"
+      },
+      {
+        "id": "S01",
+        "is_drum": false,
+        "instrument": "Piano"
+      },
+      {
+        "id": "S02",
+        "is_drum": false,
+        "instrument": "Brass"
+      },
+      {
+        "id": "S03",
+        "is_drum": false,
+        "instrument": "Bass"
+      },
+      {
+        "id": "S04",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S05",
+        "is_drum": false,
+        "instrument": "Strings (continued)"
+      },
+      {
+        "id": "S06",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S07",
+        "is_drum": false,
+        "instrument": "Brass"
+      },
+      {
+        "id": "S08",
+        "is_drum": false,
+        "instrument": "Brass"
+      },
+      {
+        "id": "S09",
+        "is_drum": false,
+        "instrument": "Reed"
+      },
+      {
+        "id": "S10",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S11",
+        "is_drum": false,
+        "instrument": "Guitar"
+      },
+      {
+        "id": "S12",
+        "is_drum": false,
+        "instrument": "Brass"
+      },
+      {
+        "id": "S13",
+        "is_drum": false,
+        "instrument": "Pipe"
+      },
+      {
+        "id": "S14",
+        "is_drum": false,
+        "instrument": "Chromatic Percussion"
+      }
+    ],
+    "audio": "Track00006.wav",
+    "source_audio_sha256": "46c959fd4ff102aa0eac6b2b3f998a70dcfbe3c980de4eb3452e45b21de9440d",
+    "source_midi_sha256": "ef3f767c633261b9a363b40c1c3d8c9528426bd9d77e269a681b1b46a4b86610",
+    "source_files_sha256": {
+      "S00.wav": "3dfb8f7a5bd3ef004ea5fdef475c2d8cd1fcc579d3b6b739d63a0ca95e66fcaf",
+      "S00.mid": "d00ed4cd47d07cc53b3af6f3299e60f7b5ffcc8e8839f478f8f4c9dff22467f5",
+      "S01.wav": "d78904b5ce6b4c1b7c8512abc42512ab609edde30da28e129ddf037cd8a9e06a",
+      "S01.mid": "1851d5fe7f2fba1ecd789d9baa9f96fb7c906599cee38bfcd2f206c84310cc38",
+      "S02.wav": "e6b5525d5e6ae2b5ac5445a1d54ce7ecd31a782722c1f2ff66ed2331a3c2cda3",
+      "S02.mid": "f345316187b69a709af34220982ff8e57d7f03aca003ec3ed6bbf5974571baec",
+      "S03.wav": "616ba7d9a637d4830d43338f5305f24004c06272606d1c3f4cadf983724f9fcd",
+      "S03.mid": "9c8f3099b45be72453a05053e9eb63c5e1ae328e2c280f576fe646aee3addafa",
+      "S04.wav": "0fdb8c0629ddfd0221889bfcd15321ea776244e8c58cabc17d6953624bc9a4e4",
+      "S04.mid": "f6b48496fe28e5278996f9b3b2bb2d9aafae93dd17c2ea53a83ca474a2eaf805",
+      "S05.wav": "882022f12b855c6f64da732b2b25088609c6339876e6ad0cf3c7c018538f4182",
+      "S05.mid": "0a9d3b1042a029f3d42fb6db652d258ad1d4b59631e3958cdc28b3466318d1b2",
+      "S06.wav": "8a5a27ddfada73c7c4976e8fc5f41364d73dd7f422e0f23b0ebd4324e2611840",
+      "S06.mid": "e42367a0e8a0597bd6d9e014f923fbf33f3a2bcba1029cfdb380a02af7edf12f",
+      "S07.wav": "4939ac1888824c24575e65c020c22e324aa5f49d8b9d57ef131934b7dfc196d2",
+      "S07.mid": "d078590db1216a6b32828e64f9481831c10dfe91dbb98d535d0f244d8e763495",
+      "S08.wav": "3fb2b9b687f9310b2995f512cc7defc3ca328b0d8e7c6883f0c1734a52751750",
+      "S08.mid": "3b0f92e29a665bc8d7fc1bc9548d6e8781467a2693dd28211713a7392edd2895",
+      "S09.wav": "8527a9c8143ce830cd6217163f87aeb4dd54250e6e540d18ccf6eb2b1cc227f2",
+      "S09.mid": "880914eb6bd5e344a99a9a217e42594b1c1e35e7979fbd14b886b4c58dd87bad",
+      "S10.wav": "7f8767cdeeb42e9128a7b889c54560e9f2015529d7748b80564d62c69151493d",
+      "S10.mid": "58e14583074831644187c82e11fe77f748d1ace5a4b7262906d2e5aa49859b89",
+      "S11.wav": "33d4ae2ad9fe83ca38c7e4ecb7eac64d1e1ee1f40d001cf7c92d7e49d440f9d0",
+      "S11.mid": "80ffaff2df9669c6375ce4e0e656a16f975a14062ddaf770e2234f56860c446b",
+      "S12.wav": "61f62bb9a1373567579b21ac98d5cccff47490c1966e373d25cf9fc62c33cd81",
+      "S12.mid": "e43dcccce978ad0589116a2e572def9d8d1cbb75e9217885a2344a7c5ea6f696",
+      "S13.wav": "520c7f3130c4ea752cccc84fddd518c97f85f46f04b33198f37a476cbe6b46dc",
+      "S13.mid": "31c242781b0d5fd0024058332c1e794c2b2a81308f0206e9f28e606ec1620ebc",
+      "S14.wav": "41c2ab0c4bee04b8b1271b66abfaea5da70cdedfa4ca84f53129dd78ec67a4ac",
+      "S14.mid": "4978aea65a930a561425d29ddddeb9a44f803f0339eef75dcd65a5428c7a26ce"
+    },
+    "audio_sum_gain": 0.9999918241276043,
+    "audio_sum_relative_residual": 0.001995821949094534,
+    "label_status": "provisional exact pitch-set MIDI derivation, NOT human-verified chord annotations"
+  }
+]
