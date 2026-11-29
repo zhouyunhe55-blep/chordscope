@@ -1,0 +1,421 @@
+[
+  {
+    "id": "P1_Set1_maj",
+    "split": "train",
+    "duration": 151.91668934240363,
+    "eligible_seconds": 71.77708333333314,
+    "valid_chords": 30,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 6
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.04,
+      -0.02
+    ],
+    "original_decoded_durations": [
+      152.0,
+      152.00045351473923,
+      151.91668934240363,
+      151.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.08331065759637113,
+      0.08376417233560574,
+      0.0,
+      0.04167800453515724
+    ]
+  },
+  {
+    "id": "P1_Set1_min",
+    "split": "train",
+    "duration": 151.9583673469388,
+    "eligible_seconds": 77.64687499999974,
+    "valid_chords": 30,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 4,
+      "insufficient_stable_sustain": 2
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.01,
+      -0.01
+    ],
+    "original_decoded_durations": [
+      152.0,
+      152.00045351473923,
+      151.9583673469388,
+      151.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04208616780044849,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set1_7",
+    "split": "train",
+    "duration": 203.91668934240363,
+    "eligible_seconds": 105.62083333333304,
+    "valid_chords": 44,
+    "discarded": {
+      "insufficient_stable_sustain": 2
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.02,
+      -0.04
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00045351473923,
+      203.9583673469388,
+      203.91668934240363
+    ],
+    "tail_trim_seconds": [
+      0.08331065759637113,
+      0.08376417233560574,
+      0.04167800453515724,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set1_Maj7",
+    "split": "train",
+    "duration": 203.9583673469388,
+    "eligible_seconds": 78.45729166666648,
+    "valid_chords": 34,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 15
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.01,
+      -0.01
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00045351473923,
+      203.9583673469388,
+      203.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04208616780044849,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set1_m7",
+    "split": "train",
+    "duration": 203.9583673469388,
+    "eligible_seconds": 102.06354166666634,
+    "valid_chords": 46,
+    "discarded": {
+      "insufficient_stable_sustain": 1,
+      "incomplete_or_ambiguous_pitch_set": 1
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.03,
+      0.0
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00045351473923,
+      203.9583673469388,
+      203.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04208616780044849,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set2_maj",
+    "split": "val",
+    "duration": 151.9583673469388,
+    "eligible_seconds": 96.62291666666641,
+    "valid_chords": 33,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 3
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.03,
+      -0.03
+    ],
+    "original_decoded_durations": [
+      152.0,
+      152.00036281179138,
+      151.9583673469388,
+      151.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.0419954648525902,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set2_min",
+    "split": "val",
+    "duration": 151.91668934240363,
+    "eligible_seconds": 96.8749999999998,
+    "valid_chords": 32,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 4
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.03,
+      0.0
+    ],
+    "original_decoded_durations": [
+      152.0,
+      152.00031746031746,
+      151.91668934240363,
+      151.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.08331065759637113,
+      0.08362811791383251,
+      0.0,
+      0.04167800453515724
+    ]
+  },
+  {
+    "id": "P1_Set2_7",
+    "split": "val",
+    "duration": 203.9583673469388,
+    "eligible_seconds": 125.54270833333305,
+    "valid_chords": 47,
+    "discarded": {
+      "insufficient_stable_sustain": 1
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      0.04,
+      -0.01
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00040816326532,
+      204.04167800453516,
+      203.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04204081632653356,
+      0.08331065759637113,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set2_Maj7",
+    "split": "val",
+    "duration": 203.9583673469388,
+    "eligible_seconds": 126.00937499999979,
+    "valid_chords": 44,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 4
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      0.0,
+      -0.03
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00040816326532,
+      203.9583673469388,
+      203.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04204081632653356,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P1_Set2_m7",
+    "split": "val",
+    "duration": 203.9583673469388,
+    "eligible_seconds": 127.38541666666627,
+    "valid_chords": 46,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 2
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.02,
+      0.03
+    ],
+    "original_decoded_durations": [
+      204.0,
+      204.00040816326532,
+      203.9583673469388,
+      204.04167800453516
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04204081632653356,
+      0.0,
+      0.08331065759637113
+    ]
+  },
+  {
+    "id": "P2_Set1_maj",
+    "split": "test",
+    "duration": 154.9583673469388,
+    "eligible_seconds": 97.18333333333312,
+    "valid_chords": 39,
+    "discarded": {},
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.02,
+      -0.02
+    ],
+    "original_decoded_durations": [
+      155.0,
+      154.99954648526077,
+      154.9583673469388,
+      154.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04117913832197928,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P2_Set1_min",
+    "split": "test",
+    "duration": 154.9583673469388,
+    "eligible_seconds": 99.7223958333332,
+    "valid_chords": 39,
+    "discarded": {},
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.02,
+      -0.03
+    ],
+    "original_decoded_durations": [
+      155.0,
+      154.99954648526077,
+      154.9583673469388,
+      154.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04117913832197928,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P2_Set1_7",
+    "split": "test",
+    "duration": 219.91668934240363,
+    "eligible_seconds": 114.89687499999964,
+    "valid_chords": 51,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 1
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      0.04,
+      -0.01
+    ],
+    "original_decoded_durations": [
+      220.0,
+      220.00040816326532,
+      221.04167800453516,
+      219.91668934240363
+    ],
+    "tail_trim_seconds": [
+      0.08331065759637113,
+      0.0837188208616908,
+      1.1249886621315284,
+      0.0
+    ]
+  },
+  {
+    "id": "P2_Set1_Maj7",
+    "split": "test",
+    "duration": 215.9583673469388,
+    "eligible_seconds": 87.04791666666631,
+    "valid_chords": 44,
+    "discarded": {
+      "incomplete_or_ambiguous_pitch_set": 8
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.02,
+      0.02
+    ],
+    "original_decoded_durations": [
+      216.0,
+      216.00040816326532,
+      215.9583673469388,
+      215.9583673469388
+    ],
+    "tail_trim_seconds": [
+      0.04163265306121389,
+      0.04204081632653356,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "P2_Set1_m7",
+    "split": "test",
+    "duration": 196.08666666666667,
+    "eligible_seconds": 96.11249999999966,
+    "valid_chords": 43,
+    "discarded": {
+      "insufficient_stable_sustain": 2,
+      "incomplete_or_ambiguous_pitch_set": 2
+    },
+    "envelope_lag_seconds": [
+      0.0,
+      0.0,
+      -0.04,
+      -0.03
+    ],
+    "original_decoded_durations": [
+      198.16666666666666,
+      198.16707482993198,
+      196.12897959183672,
+      196.08666666666667
+    ],
+    "tail_trim_seconds": [
+      2.079999999999984,
+      2.0804081632653038,
+      0.042312925170051585,
+      0.0
+    ]
+  }
+]

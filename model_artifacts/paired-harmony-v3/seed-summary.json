@@ -1,0 +1,1301 @@
+{
+  "paired-test": {
+    "C0__native / directinput": {
+      "root": {
+        "mean": 0.8660338539231273,
+        "standard_deviation": 0.0,
+        "minimum": 0.8660338539231273,
+        "maximum": 0.8660338539231273,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.849714766669784,
+        "standard_deviation": 0.0,
+        "minimum": 0.849714766669784,
+        "maximum": 0.849714766669784,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7078930141213879,
+        "standard_deviation": 0.0,
+        "minimum": 0.7078930141213879,
+        "maximum": 0.7078930141213879,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.3261011876928832,
+        "standard_deviation": 0.0,
+        "minimum": 0.3261011876928832,
+        "maximum": 0.3261011876928832,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.32142523145983354,
+        "standard_deviation": 0.0,
+        "minimum": 0.32142523145983354,
+        "maximum": 0.32142523145983354,
+        "runs": 1
+      }
+    },
+    "C0__reference_boundaries / directinput": {
+      "root": {
+        "mean": 0.8791265313756664,
+        "standard_deviation": 0.0,
+        "minimum": 0.8791265313756664,
+        "maximum": 0.8791265313756664,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8621528102496961,
+        "standard_deviation": 0.0,
+        "minimum": 0.8621528102496961,
+        "maximum": 0.8621528102496961,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7008323202094829,
+        "standard_deviation": 0.0,
+        "minimum": 0.7008323202094829,
+        "maximum": 0.7008323202094829,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.33334891985411014,
+        "standard_deviation": 0.0,
+        "minimum": 0.33334891985411014,
+        "maximum": 0.33334891985411014,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.32535303469559523,
+        "standard_deviation": 0.0,
+        "minimum": 0.32535303469559523,
+        "maximum": 0.32535303469559523,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native / directinput": {
+      "root": {
+        "mean": 0.9299074160665858,
+        "standard_deviation": 0.0043162563015364,
+        "minimum": 0.9247171046479007,
+        "maximum": 0.9352847657345928,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9264627949749058,
+        "standard_deviation": 0.003716200506270982,
+        "minimum": 0.9221453287197233,
+        "maximum": 0.9312166838118396,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8074908818853457,
+        "standard_deviation": 0.007578608145826777,
+        "minimum": 0.8017394557186945,
+        "maximum": 0.8181988216590294,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.47847501480719473,
+        "standard_deviation": 0.009120339125813014,
+        "minimum": 0.4701206396708127,
+        "maximum": 0.49116244271953613,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.46913868886187227,
+        "standard_deviation": 0.00807817960639088,
+        "minimum": 0.4590853829608155,
+        "maximum": 0.47886467782661557,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary / directinput": {
+      "root": {
+        "mean": 0.9292371956731819,
+        "standard_deviation": 0.004454092057767533,
+        "minimum": 0.9248106237725616,
+        "maximum": 0.9353315252969233,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9255743632906263,
+        "standard_deviation": 0.00413010449936406,
+        "minimum": 0.9215842139717574,
+        "maximum": 0.93126344337417,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8078961314255432,
+        "standard_deviation": 0.006332694250515065,
+        "minimum": 0.8025811278406435,
+        "maximum": 0.8167960347891143,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4790673025967143,
+        "standard_deviation": 0.004817420156850573,
+        "minimum": 0.47498363415318434,
+        "maximum": 0.4858318526138595,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4697309766513919,
+        "standard_deviation": 0.0033654615473124767,
+        "minimum": 0.4653511643131021,
+        "maximum": 0.47353408772093897,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native / directinput": {
+      "root": {
+        "mean": 0.9297671373795943,
+        "standard_deviation": 0.0041233344590009095,
+        "minimum": 0.9247171046479007,
+        "maximum": 0.9348171701112878,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9263381028086912,
+        "standard_deviation": 0.0035158575411876683,
+        "minimum": 0.9221453287197233,
+        "maximum": 0.9307490881885346,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8102964556251754,
+        "standard_deviation": 0.010452688525191904,
+        "minimum": 0.802534368278313,
+        "maximum": 0.8250724773216123,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4771969201034945,
+        "standard_deviation": 0.011606004284446707,
+        "minimum": 0.4646965304404751,
+        "maximum": 0.4926587487141121,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4678605941581721,
+        "standard_deviation": 0.010966111557563963,
+        "minimum": 0.45366127373047793,
+        "maximum": 0.4803609838211915,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary / directinput": {
+      "root": {
+        "mean": 0.9291125035069673,
+        "standard_deviation": 0.00421994795618158,
+        "minimum": 0.9248573833348921,
+        "maximum": 0.9348639296736183,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9254808441659653,
+        "standard_deviation": 0.0038729289473122654,
+        "minimum": 0.9216777330964183,
+        "maximum": 0.9307958477508651,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8077558527385519,
+        "standard_deviation": 0.006504604528236918,
+        "minimum": 0.8019732535303471,
+        "maximum": 0.8168427943514449,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4784594282864179,
+        "standard_deviation": 0.006857183486847788,
+        "minimum": 0.47292621341064245,
+        "maximum": 0.4881230711680539,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4691231023410955,
+        "standard_deviation": 0.005701003021407973,
+        "minimum": 0.4618909567006454,
+        "maximum": 0.4758253062751333,
+        "runs": 3
+      }
+    },
+    "C0__native / micamp": {
+      "root": {
+        "mean": 0.8590199195735528,
+        "standard_deviation": 0.0,
+        "minimum": 0.8590199195735528,
+        "maximum": 0.8590199195735528,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8459272421210138,
+        "standard_deviation": 0.0,
+        "minimum": 0.8459272421210138,
+        "maximum": 0.8459272421210138,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.6954549705414758,
+        "standard_deviation": 0.0,
+        "minimum": 0.6954549705414758,
+        "maximum": 0.6954549705414758,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.3210511549611896,
+        "standard_deviation": 0.0,
+        "minimum": 0.3210511549611896,
+        "maximum": 0.3210511549611896,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.3210511549611896,
+        "standard_deviation": 0.0,
+        "minimum": 0.3210511549611896,
+        "maximum": 0.3210511549611896,
+        "runs": 1
+      }
+    },
+    "C0__reference_boundaries / micamp": {
+      "root": {
+        "mean": 0.8786121761900308,
+        "standard_deviation": 0.0,
+        "minimum": 0.8786121761900308,
+        "maximum": 0.8786121761900308,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8606565042551203,
+        "standard_deviation": 0.0,
+        "minimum": 0.8606565042551203,
+        "maximum": 0.8606565042551203,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7040119704479566,
+        "standard_deviation": 0.0,
+        "minimum": 0.7040119704479566,
+        "maximum": 0.7040119704479566,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.33012251005330595,
+        "standard_deviation": 0.0,
+        "minimum": 0.33012251005330595,
+        "maximum": 0.33012251005330595,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.3206303189002151,
+        "standard_deviation": 0.0,
+        "minimum": 0.3206303189002151,
+        "maximum": 0.3206303189002151,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native / micamp": {
+      "root": {
+        "mean": 0.9437170734748591,
+        "standard_deviation": 0.004845327641847235,
+        "minimum": 0.9384644159730666,
+        "maximum": 0.9501543065556908,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9388229059509335,
+        "standard_deviation": 0.006280691002565359,
+        "minimum": 0.9322921537454409,
+        "maximum": 0.9473019732535304,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8081766887995262,
+        "standard_deviation": 0.004902152824329494,
+        "minimum": 0.8012718600953895,
+        "maximum": 0.8121668381183953,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4844602387854983,
+        "standard_deviation": 0.01988728890228029,
+        "minimum": 0.45875806602450203,
+        "maximum": 0.5072009725988965,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.47451603852987945,
+        "standard_deviation": 0.02310673186650359,
+        "minimum": 0.4446834377630226,
+        "maximum": 0.5009819508089405,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary / micamp": {
+      "root": {
+        "mean": 0.9437482465164128,
+        "standard_deviation": 0.004886765775288071,
+        "minimum": 0.9384644159730666,
+        "maximum": 0.9502478256803517,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9388540789924873,
+        "standard_deviation": 0.006322788911664337,
+        "minimum": 0.9322921537454409,
+        "maximum": 0.9473954923781914,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.807366189719131,
+        "standard_deviation": 0.004392136638807282,
+        "minimum": 0.8015524174693726,
+        "maximum": 0.8121668381183953,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.48185728981576736,
+        "standard_deviation": 0.019273260782542306,
+        "minimum": 0.4559524922846722,
+        "maximum": 0.5021509398672028,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.47191308956014844,
+        "standard_deviation": 0.022473806453218097,
+        "minimum": 0.4418778640231928,
+        "maximum": 0.4959319180772469,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native / micamp": {
+      "root": {
+        "mean": 0.9436703139125285,
+        "standard_deviation": 0.0048699335265172785,
+        "minimum": 0.938417656410736,
+        "maximum": 0.9501543065556908,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9389008385548179,
+        "standard_deviation": 0.006449241992762934,
+        "minimum": 0.9322453941831106,
+        "maximum": 0.9476292901898439,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8068206614919418,
+        "standard_deviation": 0.00607950239886261,
+        "minimum": 0.7982324885439073,
+        "maximum": 0.8114654446834377,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.48558246828143026,
+        "standard_deviation": 0.021407142961106813,
+        "minimum": 0.45553165622369773,
+        "maximum": 0.5037875245487703,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.47563826802581133,
+        "standard_deviation": 0.024490675091686957,
+        "minimum": 0.44145702796221836,
+        "maximum": 0.49756850275881426,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary / micamp": {
+      "root": {
+        "mean": 0.9436703139125285,
+        "standard_deviation": 0.0048699335265172785,
+        "minimum": 0.938417656410736,
+        "maximum": 0.9501543065556908,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9389008385548179,
+        "standard_deviation": 0.006449241992762934,
+        "minimum": 0.9322453941831106,
+        "maximum": 0.9476292901898439,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8069141806166028,
+        "standard_deviation": 0.00528918426078821,
+        "minimum": 0.7997287945384832,
+        "maximum": 0.8123071168053867,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.48282365410393097,
+        "standard_deviation": 0.02145380266504798,
+        "minimum": 0.45286636117085943,
+        "maximum": 0.5019639016178808,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.47287945384831204,
+        "standard_deviation": 0.024567867416564092,
+        "minimum": 0.43879173290938006,
+        "maximum": 0.49574487982792487,
+        "runs": 3
+      }
+    },
+    "C0__native / ego": {
+      "root": {
+        "mean": 0.8655662582998223,
+        "standard_deviation": 0.0,
+        "minimum": 0.8655662582998223,
+        "maximum": 0.8655662582998223,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8655662582998223,
+        "standard_deviation": 0.0,
+        "minimum": 0.8655662582998223,
+        "maximum": 0.8655662582998223,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7088282053679977,
+        "standard_deviation": 0.0,
+        "minimum": 0.7088282053679977,
+        "maximum": 0.7088282053679977,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.3093612643785654,
+        "standard_deviation": 0.0,
+        "minimum": 0.3093612643785654,
+        "maximum": 0.3093612643785654,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.3045450294585243,
+        "standard_deviation": 0.0,
+        "minimum": 0.3045450294585243,
+        "maximum": 0.3045450294585243,
+        "runs": 1
+      }
+    },
+    "C0__reference_boundaries / ego": {
+      "root": {
+        "mean": 0.8805293182455812,
+        "standard_deviation": 0.0,
+        "minimum": 0.8805293182455812,
+        "maximum": 0.8805293182455812,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8805293182455812,
+        "standard_deviation": 0.0,
+        "minimum": 0.8805293182455812,
+        "maximum": 0.8805293182455812,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7012999158327878,
+        "standard_deviation": 0.0,
+        "minimum": 0.7012999158327878,
+        "maximum": 0.7012999158327878,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.31230711680538664,
+        "standard_deviation": 0.0,
+        "minimum": 0.31230711680538664,
+        "maximum": 0.31230711680538664,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.3123071168053867,
+        "standard_deviation": 0.0,
+        "minimum": 0.3123071168053867,
+        "maximum": 0.3123071168053867,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native / ego": {
+      "root": {
+        "mean": 0.933320864116712,
+        "standard_deviation": 0.005488624599128793,
+        "minimum": 0.9255587767698494,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.933320864116712,
+        "standard_deviation": 0.005488624599128793,
+        "minimum": 0.9255587767698494,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.826132360734437,
+        "standard_deviation": 0.0026374861825835543,
+        "minimum": 0.822407182268774,
+        "maximum": 0.8281586084354252,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.44787867452227315,
+        "standard_deviation": 0.012599096795933976,
+        "minimum": 0.43243243243243246,
+        "maximum": 0.46329374357056013,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4366719660837308,
+        "standard_deviation": 0.010163248211788442,
+        "minimum": 0.4253717385205275,
+        "maximum": 0.45001402786869915,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary / ego": {
+      "root": {
+        "mean": 0.9339754979893389,
+        "standard_deviation": 0.00456283249807094,
+        "minimum": 0.9275226783877303,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.933320864116712,
+        "standard_deviation": 0.005488624599128793,
+        "minimum": 0.9255587767698494,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8265687833161882,
+        "standard_deviation": 0.0029565949611030803,
+        "minimum": 0.822407182268774,
+        "maximum": 0.8290002805573742,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4474890115028523,
+        "standard_deviation": 0.00919377504407791,
+        "minimum": 0.4391658094080239,
+        "maximum": 0.4603011315814084,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.43628230306431,
+        "standard_deviation": 0.007655854034355468,
+        "minimum": 0.42972037781726363,
+        "maximum": 0.4470214158795474,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native / ego": {
+      "root": {
+        "mean": 0.933227344992051,
+        "standard_deviation": 0.00542370611568285,
+        "minimum": 0.9255587767698494,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.933227344992051,
+        "standard_deviation": 0.00542370611568285,
+        "minimum": 0.9255587767698494,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8254153807787027,
+        "standard_deviation": 0.0026297375354760013,
+        "minimum": 0.822407182268774,
+        "maximum": 0.8288132423080521,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4475357710651828,
+        "standard_deviation": 0.01292397986387977,
+        "minimum": 0.43163751987281396,
+        "maximum": 0.46329374357056013,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4363290626266405,
+        "standard_deviation": 0.010474234738529707,
+        "minimum": 0.42457682596090907,
+        "maximum": 0.45001402786869915,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary / ego": {
+      "root": {
+        "mean": 0.9338508058231243,
+        "standard_deviation": 0.004542234143144604,
+        "minimum": 0.9274291592630693,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9331961719504974,
+        "standard_deviation": 0.005467781701753487,
+        "minimum": 0.9254652576451885,
+        "maximum": 0.9372019077901432,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8254309672994795,
+        "standard_deviation": 0.002660048808056512,
+        "minimum": 0.822313663144113,
+        "maximum": 0.8288132423080521,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4470681754418779,
+        "standard_deviation": 0.009365307281219757,
+        "minimum": 0.4383708968484055,
+        "maximum": 0.4600673337697559,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.43586146700333556,
+        "standard_deviation": 0.007761743058647586,
+        "minimum": 0.42948658000561113,
+        "maximum": 0.44678761806789496,
+        "runs": 3
+      }
+    },
+    "C0__native / exo": {
+      "root": {
+        "mean": 0.8585523239502478,
+        "standard_deviation": 0.0,
+        "minimum": 0.8585523239502478,
+        "maximum": 0.8585523239502478,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8585523239502478,
+        "standard_deviation": 0.0,
+        "minimum": 0.8585523239502478,
+        "maximum": 0.8585523239502478,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7007855606471524,
+        "standard_deviation": 0.0,
+        "minimum": 0.7007855606471524,
+        "maximum": 0.7007855606471524,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.32633498550453566,
+        "standard_deviation": 0.0,
+        "minimum": 0.32633498550453566,
+        "maximum": 0.32633498550453566,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.3263349855045357,
+        "standard_deviation": 0.0,
+        "minimum": 0.3263349855045357,
+        "maximum": 0.3263349855045357,
+        "runs": 1
+      }
+    },
+    "C0__reference_boundaries / exo": {
+      "root": {
+        "mean": 0.8805760778079118,
+        "standard_deviation": 0.0,
+        "minimum": 0.8805760778079118,
+        "maximum": 0.8805760778079118,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8805760778079118,
+        "standard_deviation": 0.0,
+        "minimum": 0.8805760778079118,
+        "maximum": 0.8805760778079118,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7157486205929112,
+        "standard_deviation": 0.0,
+        "minimum": 0.7157486205929112,
+        "maximum": 0.7157486205929112,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.32890676143271297,
+        "standard_deviation": 0.0,
+        "minimum": 0.32890676143271297,
+        "maximum": 0.32890676143271297,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.328906761432713,
+        "standard_deviation": 0.0,
+        "minimum": 0.328906761432713,
+        "maximum": 0.328906761432713,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native / exo": {
+      "root": {
+        "mean": 0.9320739424545653,
+        "standard_deviation": 0.0027024528034461687,
+        "minimum": 0.9282708313850183,
+        "maximum": 0.9343028149256524,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9320739424545653,
+        "standard_deviation": 0.0027024528034461687,
+        "minimum": 0.9282708313850183,
+        "maximum": 0.9343028149256524,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8210979145235201,
+        "standard_deviation": 0.0018377558965324754,
+        "minimum": 0.8190872533433088,
+        "maximum": 0.823529411764706,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.46521088562611057,
+        "standard_deviation": 0.003670551184286978,
+        "minimum": 0.4608622463293744,
+        "maximum": 0.4698400822968297,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.45822812431808974,
+        "standard_deviation": 0.005490925760896186,
+        "minimum": 0.453193678107173,
+        "maximum": 0.46586551949873756,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary / exo": {
+      "root": {
+        "mean": 0.9336325945322486,
+        "standard_deviation": 0.0013607666439550475,
+        "minimum": 0.9317777985598056,
+        "maximum": 0.9350042083606098,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9336325945322486,
+        "standard_deviation": 0.0013607666439550475,
+        "minimum": 0.9317777985598056,
+        "maximum": 0.9350042083606098,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8232176813491693,
+        "standard_deviation": 0.0025615061048254997,
+        "minimum": 0.8196016085289443,
+        "maximum": 0.8252127560086039,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4679073537205025,
+        "standard_deviation": 0.004114900524511587,
+        "minimum": 0.46380809875619566,
+        "maximum": 0.47353408772093897,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.46243648492783446,
+        "standard_deviation": 0.0050370754481421694,
+        "minimum": 0.45880482558683255,
+        "maximum": 0.4695595249228468,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native / exo": {
+      "root": {
+        "mean": 0.933040306742729,
+        "standard_deviation": 0.0017018596499080419,
+        "minimum": 0.9310296455625177,
+        "maximum": 0.9351912466099318,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.933040306742729,
+        "standard_deviation": 0.0017018596499080419,
+        "minimum": 0.9310296455625177,
+        "maximum": 0.9351912466099318,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8216278562299325,
+        "standard_deviation": 0.007692323049814546,
+        "minimum": 0.8153464883568691,
+        "maximum": 0.8324604881698309,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4630755322796845,
+        "standard_deviation": 0.008574343273214224,
+        "minimum": 0.4512297764892921,
+        "maximum": 0.4712428691667446,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4574020387169176,
+        "standard_deviation": 0.008171381242242474,
+        "minimum": 0.4473019732535304,
+        "maximum": 0.46731506593098293,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary / exo": {
+      "root": {
+        "mean": 0.9343807475295365,
+        "standard_deviation": 0.0018331232804001765,
+        "minimum": 0.931918077246797,
+        "maximum": 0.9363134761058637,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9343807475295365,
+        "standard_deviation": 0.0018331232804001765,
+        "minimum": 0.931918077246797,
+        "maximum": 0.9363134761058637,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.823155335266062,
+        "standard_deviation": 0.004115372809443152,
+        "minimum": 0.817403909099411,
+        "maximum": 0.8268025811278407,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.4694036597150784,
+        "standard_deviation": 0.0053015712335807335,
+        "minimum": 0.4655849621247545,
+        "maximum": 0.4769007762087347,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4639327909224103,
+        "standard_deviation": 0.006451727699800064,
+        "minimum": 0.4581034321518751,
+        "maximum": 0.4729262134106425,
+        "runs": 3
+      }
+    }
+  },
+  "clean-guard": {
+    "C0__native": {
+      "root": {
+        "mean": 0.875656437194141,
+        "standard_deviation": 0.0,
+        "minimum": 0.875656437194141,
+        "maximum": 0.875656437194141,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8970168152388893,
+        "standard_deviation": 0.0,
+        "minimum": 0.8970168152388893,
+        "maximum": 0.8970168152388893,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.8724193207112532,
+        "standard_deviation": 0.0,
+        "minimum": 0.8724193207112532,
+        "maximum": 0.8724193207112532,
+        "runs": 1
+      },
+      "tetrads": {
+        "mean": 0.5993935960580644,
+        "standard_deviation": 0.0,
+        "minimum": 0.5993935960580644,
+        "maximum": 0.5993935960580644,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.6843932332685809,
+        "standard_deviation": 0.0,
+        "minimum": 0.6843932332685809,
+        "maximum": 0.6843932332685809,
+        "runs": 1
+      },
+      "full_structure": {
+        "mean": 0.44218334847306995,
+        "standard_deviation": 0.0,
+        "minimum": 0.44218334847306995,
+        "maximum": 0.44218334847306995,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native": {
+      "root": {
+        "mean": 0.8889089523391074,
+        "standard_deviation": 0.0012482048806216756,
+        "minimum": 0.887466212039462,
+        "maximum": 0.8905111734734025,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9074366721490962,
+        "standard_deviation": 0.0016261999950466278,
+        "minimum": 0.9057378182399638,
+        "maximum": 0.9096285636962694,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8875151484366759,
+        "standard_deviation": 0.0008988426707716623,
+        "minimum": 0.8862879800752258,
+        "maximum": 0.8884158224634281,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6092584337376863,
+        "standard_deviation": 0.0010341801307080327,
+        "minimum": 0.6078772697384954,
+        "maximum": 0.6103656478527401,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.7248254600493292,
+        "standard_deviation": 0.0030717939904686535,
+        "minimum": 0.7205525193172974,
+        "maximum": 0.7276404292032779,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4702450158969371,
+        "standard_deviation": 0.0024755449222697225,
+        "minimum": 0.46685218106343945,
+        "maximum": 0.47268908820580985,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary": {
+      "root": {
+        "mean": 0.8888434336988759,
+        "standard_deviation": 0.0010906341134356572,
+        "minimum": 0.8880502951298352,
+        "maximum": 0.8903856131098395,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9072327519948628,
+        "standard_deviation": 0.0016306667706171218,
+        "minimum": 0.9059137313020331,
+        "maximum": 0.9095304776763625,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8864319647804791,
+        "standard_deviation": 0.0004461033287936306,
+        "minimum": 0.885815126211181,
+        "maximum": 0.8868550352949985,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6087051239348079,
+        "standard_deviation": 0.0008112520121361371,
+        "minimum": 0.6075804906973471,
+        "maximum": 0.609463896150789,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.7248310892619965,
+        "standard_deviation": 0.0018527343299585455,
+        "minimum": 0.7225452606014868,
+        "maximum": 0.7270831371492249,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4709260857477777,
+        "standard_deviation": 0.0013540831647889968,
+        "minimum": 0.46930631544216683,
+        "maximum": 0.47262060073477563,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native": {
+      "root": {
+        "mean": 0.8883077845378068,
+        "standard_deviation": 0.0005392428160438118,
+        "minimum": 0.8875689432460134,
+        "maximum": 0.8888407881325036,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9072786446725796,
+        "standard_deviation": 0.0018169976608028871,
+        "minimum": 0.9057051228999948,
+        "maximum": 0.9098247357360831,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8871999125273126,
+        "standard_deviation": 0.0007892148129151913,
+        "minimum": 0.8860853284192066,
+        "maximum": 0.8878078674953703,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6088018505974578,
+        "standard_deviation": 0.0007627011466686964,
+        "minimum": 0.607740294796427,
+        "maximum": 0.6094981398863061,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.7246453252439787,
+        "standard_deviation": 0.0030572845803699795,
+        "minimum": 0.7205187440412942,
+        "maximum": 0.7278261932212955,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.4698759445252525,
+        "standard_deviation": 0.002449600152420614,
+        "minimum": 0.4668179373279223,
+        "maximum": 0.47281464856937266,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary": {
+      "root": {
+        "mean": 0.8881737784265411,
+        "standard_deviation": 5.123864573603971e-05,
+        "minimum": 0.8881026974086978,
+        "maximum": 0.8882215138074209,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.9071619120915967,
+        "standard_deviation": 0.0017939773115076335,
+        "minimum": 0.9056194732423126,
+        "maximum": 0.909677606706223,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.8864432232058136,
+        "standard_deviation": 0.0005344875460464611,
+        "minimum": 0.8859840025911969,
+        "maximum": 0.8871927880550305,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6085567344142337,
+        "standard_deviation": 0.0005815511763426355,
+        "minimum": 0.6079343426310241,
+        "maximum": 0.6093335202619191,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.7239923365745834,
+        "standard_deviation": 0.002838786595143263,
+        "minimum": 0.7203329800232766,
+        "maximum": 0.727252013529241,
+        "runs": 3
+      },
+      "full_structure": {
+        "mean": 0.47011565067387245,
+        "standard_deviation": 0.0022061662059066514,
+        "minimum": 0.46757129950929915,
+        "maximum": 0.47295162351144115,
+        "runs": 3
+      }
+    }
+  },
+  "live-guard": {
+    "C0__native": {
+      "root": {
+        "mean": 0.8659263271939328,
+        "standard_deviation": 0.0,
+        "minimum": 0.8659263271939328,
+        "maximum": 0.8659263271939328,
+        "runs": 1
+      },
+      "majmin": {
+        "mean": 0.8624052004333694,
+        "standard_deviation": 0.0,
+        "minimum": 0.8624052004333694,
+        "maximum": 0.8624052004333694,
+        "runs": 1
+      },
+      "sevenths": {
+        "mean": 0.7283315276273022,
+        "standard_deviation": 0.0,
+        "minimum": 0.7283315276273022,
+        "maximum": 0.7283315276273022,
+        "runs": 1
+      },
+      "tetrads": {
+        "mean": 0.7283315276273022,
+        "standard_deviation": 0.0,
+        "minimum": 0.7283315276273022,
+        "maximum": 0.7283315276273022,
+        "runs": 1
+      },
+      "sevenths_inv": {
+        "mean": 0.727518959913326,
+        "standard_deviation": 0.0,
+        "minimum": 0.727518959913326,
+        "maximum": 0.727518959913326,
+        "runs": 1
+      }
+    },
+    "supervised_pair__native": {
+      "root": {
+        "mean": 0.8705308775731311,
+        "standard_deviation": 0.0028749879610131058,
+        "minimum": 0.8683640303358613,
+        "maximum": 0.8745937161430118,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.8564463705308775,
+        "standard_deviation": 0.008771160123655357,
+        "minimum": 0.8445287107258937,
+        "maximum": 0.8653846153846154,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.6927591188154568,
+        "standard_deviation": 0.027807579742654416,
+        "minimum": 0.6562838569880823,
+        "maximum": 0.723726977248104,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6927591188154568,
+        "standard_deviation": 0.027807579742654416,
+        "minimum": 0.6562838569880823,
+        "maximum": 0.723726977248104,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.6898699891657638,
+        "standard_deviation": 0.028400719410975682,
+        "minimum": 0.6524918743228602,
+        "maximum": 0.7212892741061756,
+        "runs": 3
+      }
+    },
+    "supervised_pair__soft_boundary": {
+      "root": {
+        "mean": 0.8689057421451788,
+        "standard_deviation": 0.0024626546942914146,
+        "minimum": 0.865655471289274,
+        "maximum": 0.8716143011917659,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.8527446731672083,
+        "standard_deviation": 0.009146039192581532,
+        "minimum": 0.8404658721560129,
+        "maximum": 0.8624052004333694,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.6902311303719756,
+        "standard_deviation": 0.026081359381824282,
+        "minimum": 0.6568255687973998,
+        "maximum": 0.7204767063921994,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6902311303719756,
+        "standard_deviation": 0.026081359381824282,
+        "minimum": 0.6568255687973998,
+        "maximum": 0.7204767063921994,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.6874322860238352,
+        "standard_deviation": 0.02588434090322157,
+        "minimum": 0.6541170097508126,
+        "maximum": 0.7172264355362946,
+        "runs": 3
+      }
+    },
+    "pair_invariant__native": {
+      "root": {
+        "mean": 0.8707114481762369,
+        "standard_deviation": 0.0027474041268874916,
+        "minimum": 0.86863488624052,
+        "maximum": 0.8745937161430118,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.8561755146262189,
+        "standard_deviation": 0.008400900552151057,
+        "minimum": 0.8450704225352113,
+        "maximum": 0.8653846153846154,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.6873420007222824,
+        "standard_deviation": 0.028356197171011007,
+        "minimum": 0.6538461538461539,
+        "maximum": 0.7231852654387866,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.6873420007222824,
+        "standard_deviation": 0.028356197171011007,
+        "minimum": 0.6538461538461539,
+        "maximum": 0.7231852654387866,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.6844528710725895,
+        "standard_deviation": 0.028891578637120018,
+        "minimum": 0.6500541711809318,
+        "maximum": 0.7207475622968581,
+        "runs": 3
+      }
+    },
+    "pair_invariant__soft_boundary": {
+      "root": {
+        "mean": 0.8689960274467317,
+        "standard_deviation": 0.002563212272766081,
+        "minimum": 0.865655471289274,
+        "maximum": 0.8718851570964247,
+        "runs": 3
+      },
+      "majmin": {
+        "mean": 0.8522932466594438,
+        "standard_deviation": 0.009124624047037021,
+        "minimum": 0.8404658721560129,
+        "maximum": 0.8626760563380282,
+        "runs": 3
+      },
+      "sevenths": {
+        "mean": 0.683820873961719,
+        "standard_deviation": 0.027316041421761708,
+        "minimum": 0.6543878656554712,
+        "maximum": 0.7202058504875406,
+        "runs": 3
+      },
+      "tetrads": {
+        "mean": 0.683820873961719,
+        "standard_deviation": 0.027316041421761708,
+        "minimum": 0.6543878656554712,
+        "maximum": 0.7202058504875406,
+        "runs": 3
+      },
+      "sevenths_inv": {
+        "mean": 0.6810220296135788,
+        "standard_deviation": 0.02705336954337062,
+        "minimum": 0.6516793066088841,
+        "maximum": 0.7169555796316359,
+        "runs": 3
+      }
+    }
+  }
+}

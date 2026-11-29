@@ -1,0 +1,430 @@
+{
+  "summary": {
+    "C0__native": {
+      "root": {
+        "accuracy": 0.875656437194141,
+        "correct_seconds": 1781.2924716553287,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.8970168152388893,
+        "correct_seconds": 1274.1075510204082,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8724193207112532,
+        "correct_seconds": 1199.548276643991,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.5993935960580644,
+        "correct_seconds": 1219.3084580498864,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6843932332685809,
+        "correct_seconds": 941.0185034013606,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.44218334847306995,
+        "correct_seconds": 899.5056009070295,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261129__native": {
+      "root": {
+        "accuracy": 0.887466212039462,
+        "correct_seconds": 1805.316349206349,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9057378182399638,
+        "correct_seconds": 1286.4947165532878,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8878416427713736,
+        "correct_seconds": 1220.753469387755,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6095323836218233,
+        "correct_seconds": 1239.9331519274376,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7205525193172974,
+        "correct_seconds": 990.7363492063491,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.46685218106343945,
+        "correct_seconds": 949.6878458049887,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261129__soft_boundary": {
+      "root": {
+        "accuracy": 0.8880943928569529,
+        "correct_seconds": 1806.5942176870747,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9062540470061924,
+        "correct_seconds": 1287.2279591836734,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8868550352949985,
+        "correct_seconds": 1219.3969160997733,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6090709849562879,
+        "correct_seconds": 1238.9945578231293,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7225452606014868,
+        "correct_seconds": 993.4763038548753,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.46930631544216683,
+        "correct_seconds": 954.6801360544217,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261129__native": {
+      "root": {
+        "accuracy": 0.8875689432460134,
+        "correct_seconds": 1805.525328798186,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9057051228999948,
+        "correct_seconds": 1286.4482766439908,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8878078674953703,
+        "correct_seconds": 1220.707029478458,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6094981398863061,
+        "correct_seconds": 1239.863492063492,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7205187440412942,
+        "correct_seconds": 990.6899092970522,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.4668179373279223,
+        "correct_seconds": 949.6181859410431,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261129__soft_boundary": {
+      "root": {
+        "accuracy": 0.8881971240635044,
+        "correct_seconds": 1806.8031972789115,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9061886563262544,
+        "correct_seconds": 1287.1350793650793,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8871927880550305,
+        "correct_seconds": 1219.8613151927436,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6093335202619191,
+        "correct_seconds": 1239.5286167800452,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7203329800232766,
+        "correct_seconds": 990.4344897959184,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.46757129950929915,
+        "correct_seconds": 951.1507029478458,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261130__native": {
+      "root": {
+        "accuracy": 0.8887494715044578,
+        "correct_seconds": 1807.9268027210883,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9096285636962694,
+        "correct_seconds": 1292.0210657596372,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8862879800752258,
+        "correct_seconds": 1218.6172335600907,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6078772697384954,
+        "correct_seconds": 1236.5662585034013,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7276404292032779,
+        "correct_seconds": 1000.4819954648526,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.47268908820580985,
+        "correct_seconds": 961.5614965986395,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261130__soft_boundary": {
+      "root": {
+        "accuracy": 0.8880502951298352,
+        "correct_seconds": 1806.5045124716553,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9095304776763625,
+        "correct_seconds": 1291.881746031746,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.885815126211181,
+        "correct_seconds": 1217.967074829932,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6075804906973471,
+        "correct_seconds": 1235.9625396825397,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7270831371492249,
+        "correct_seconds": 999.7157369614513,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.47262060073477563,
+        "correct_seconds": 961.4221768707483,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261130__native": {
+      "root": {
+        "accuracy": 0.8888407881325036,
+        "correct_seconds": 1808.1125623582766,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9098247357360831,
+        "correct_seconds": 1292.2997052154194,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8860853284192066,
+        "correct_seconds": 1218.3385941043084,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.607740294796427,
+        "correct_seconds": 1236.287619047619,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7278261932212955,
+        "correct_seconds": 1000.7374149659864,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.47281464856937266,
+        "correct_seconds": 961.8169160997733,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261130__soft_boundary": {
+      "root": {
+        "accuracy": 0.8882215138074209,
+        "correct_seconds": 1806.8528117913831,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.909677606706223,
+        "correct_seconds": 1292.0907256235828,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8859840025911969,
+        "correct_seconds": 1218.1992743764172,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6079343426310241,
+        "correct_seconds": 1236.682358276644,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.727252013529241,
+        "correct_seconds": 999.9479365079366,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.47295162351144115,
+        "correct_seconds": 962.0955555555555,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261131__native": {
+      "root": {
+        "accuracy": 0.8905111734734025,
+        "correct_seconds": 1811.51052154195,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9069436345110552,
+        "correct_seconds": 1288.2074376417233,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8884158224634281,
+        "correct_seconds": 1221.542947845805,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6103656478527401,
+        "correct_seconds": 1241.62820861678,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7262834316274125,
+        "correct_seconds": 998.6161678004535,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.471193778421562,
+        "correct_seconds": 958.5196825396825,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "supervised_pair_20261131__soft_boundary": {
+      "root": {
+        "accuracy": 0.8903856131098395,
+        "correct_seconds": 1811.2551020408162,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9059137313020331,
+        "correct_seconds": 1286.744580498866,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8866257328352579,
+        "correct_seconds": 1219.0816326530612,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.609463896150789,
+        "correct_seconds": 1239.7938321995464,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7248648700352777,
+        "correct_seconds": 996.6656916099773,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.47085134106639076,
+        "correct_seconds": 957.8230839002267,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261131__native": {
+      "root": {
+        "accuracy": 0.8885136222349034,
+        "correct_seconds": 1807.447029478458,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9063060753816606,
+        "correct_seconds": 1287.3018594104308,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8877065416673606,
+        "correct_seconds": 1220.5677097505668,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.6091671171096407,
+        "correct_seconds": 1239.1901133786848,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7255910384693467,
+        "correct_seconds": 997.6641496598639,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.4699952476784626,
+        "correct_seconds": 956.0815873015873,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    },
+    "pair_invariant_20261131__soft_boundary": {
+      "root": {
+        "accuracy": 0.8881026974086978,
+        "correct_seconds": 1806.611111111111,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "majmin": {
+        "accuracy": 0.9056194732423126,
+        "correct_seconds": 1286.3266213151928,
+        "evaluated_seconds": 1420.3831292517007
+      },
+      "sevenths": {
+        "accuracy": 0.8861528789712131,
+        "correct_seconds": 1218.4314739229026,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "tetrads": {
+        "accuracy": 0.608402340349758,
+        "correct_seconds": 1237.6343764172334,
+        "evaluated_seconds": 2034.2367120181405
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7243920161712327,
+        "correct_seconds": 996.0155328798186,
+        "evaluated_seconds": 1374.967573696145
+      },
+      "full_structure": {
+        "accuracy": 0.469824029000877,
+        "correct_seconds": 955.7332879818595,
+        "evaluated_seconds": 2034.2367120181405
+      }
+    }
+  },
+  "files": 112,
+  "selected_weights_sha256": "a91b5e43546769bfbe8fa217aa597f67f116ef694c9b24a5f02accbc889ecdfd",
+  "production_model_changed": false,
+  "metric": "reused GuitarSet held-out split chord agreement",
+  "limitations": [
+    "historical development set, not blind",
+    "unknown upstream pretraining overlap",
+    "no musician-verified concert ground truth"
+  ],
+  "source_run_report_sha256": "e7f2cb6be0fd8aa7354a3cbf9d0a1e655eca642d53f041e77ebab0aaef5aa868"
+}

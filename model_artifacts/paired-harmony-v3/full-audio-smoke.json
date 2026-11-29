@@ -1,0 +1,13 @@
+{
+  "engine": "experimental-paired-v3",
+  "method": "pair_invariant",
+  "seed": 20261129,
+  "duration": 152.0065306122449,
+  "elapsed_seconds": 3.8289999999979045,
+  "checkpoint_sha256": "361dccaf4aeb20545bbaa8c3041903cce90d8c1543b2d3745b1897178b25d4dd",
+  "audio_sha256": "96bd0b5809884865e3514277e88cfb28d1b80ef0031c8ee8f43cf3db9f1454ce",
+  "production_model_changed": false,
+  "quality": "experimental; not validated for deployment",
+  "intervals": 119,
+  "continuous_complete": true
+}

@@ -1,0 +1,3175 @@
+{
+  "summary": {
+    "C0__native": {
+      "root": {
+        "accuracy": 0.8659263271939328,
+        "correct_seconds": 319.7,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8624052004333694,
+        "correct_seconds": 318.4,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.7283315276273022,
+        "correct_seconds": 268.9,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.7283315276273022,
+        "correct_seconds": 268.9,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.727518959913326,
+        "correct_seconds": 268.59999999999997,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261129__native": {
+      "root": {
+        "accuracy": 0.8683640303358613,
+        "correct_seconds": 320.59999999999997,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8445287107258937,
+        "correct_seconds": 311.79999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6982665222101843,
+        "correct_seconds": 257.8,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6982665222101843,
+        "correct_seconds": 257.8,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6958288190682557,
+        "correct_seconds": 256.9,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261129__soft_boundary": {
+      "root": {
+        "accuracy": 0.8694474539544962,
+        "correct_seconds": 321.0,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8404658721560129,
+        "correct_seconds": 310.29999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6933911159263272,
+        "correct_seconds": 255.99999999999997,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6933911159263272,
+        "correct_seconds": 255.99999999999997,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6909534127843987,
+        "correct_seconds": 255.1,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261129__native": {
+      "root": {
+        "accuracy": 0.8689057421451787,
+        "correct_seconds": 320.79999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8450704225352113,
+        "correct_seconds": 312.0,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6849945828819068,
+        "correct_seconds": 252.9,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6849945828819068,
+        "correct_seconds": 252.9,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6825568797399784,
+        "correct_seconds": 252.0,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261129__soft_boundary": {
+      "root": {
+        "accuracy": 0.8694474539544962,
+        "correct_seconds": 321.0,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8404658721560129,
+        "correct_seconds": 310.29999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6768689057421451,
+        "correct_seconds": 249.89999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6768689057421451,
+        "correct_seconds": 249.89999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6744312026002166,
+        "correct_seconds": 248.99999999999997,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261130__native": {
+      "root": {
+        "accuracy": 0.8745937161430118,
+        "correct_seconds": 322.9,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8653846153846154,
+        "correct_seconds": 319.5,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.723726977248104,
+        "correct_seconds": 267.2,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.723726977248104,
+        "correct_seconds": 267.2,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7212892741061756,
+        "correct_seconds": 266.3,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261130__soft_boundary": {
+      "root": {
+        "accuracy": 0.8716143011917659,
+        "correct_seconds": 321.79999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8624052004333694,
+        "correct_seconds": 318.4,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.7204767063921994,
+        "correct_seconds": 266.0,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.7204767063921994,
+        "correct_seconds": 266.0,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7172264355362946,
+        "correct_seconds": 264.79999999999995,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261130__native": {
+      "root": {
+        "accuracy": 0.8745937161430118,
+        "correct_seconds": 322.9,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8653846153846154,
+        "correct_seconds": 319.5,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.7231852654387866,
+        "correct_seconds": 267.0,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.7231852654387866,
+        "correct_seconds": 267.0,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7207475622968581,
+        "correct_seconds": 266.1,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261130__soft_boundary": {
+      "root": {
+        "accuracy": 0.8718851570964247,
+        "correct_seconds": 321.9,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8626760563380282,
+        "correct_seconds": 318.5,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.7202058504875406,
+        "correct_seconds": 265.9,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.7202058504875406,
+        "correct_seconds": 265.9,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.7169555796316359,
+        "correct_seconds": 264.7,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261131__native": {
+      "root": {
+        "accuracy": 0.86863488624052,
+        "correct_seconds": 320.7,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8594257854821234,
+        "correct_seconds": 317.29999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6562838569880823,
+        "correct_seconds": 242.29999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6562838569880823,
+        "correct_seconds": 242.29999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6524918743228602,
+        "correct_seconds": 240.89999999999998,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "supervised_pair_20261131__soft_boundary": {
+      "root": {
+        "accuracy": 0.865655471289274,
+        "correct_seconds": 319.59999999999997,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8553629469122426,
+        "correct_seconds": 315.79999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6568255687973998,
+        "correct_seconds": 242.5,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6568255687973998,
+        "correct_seconds": 242.5,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6541170097508126,
+        "correct_seconds": 241.5,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261131__native": {
+      "root": {
+        "accuracy": 0.86863488624052,
+        "correct_seconds": 320.7,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8580715059588299,
+        "correct_seconds": 316.79999999999995,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6538461538461539,
+        "correct_seconds": 241.39999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6538461538461539,
+        "correct_seconds": 241.39999999999998,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6500541711809318,
+        "correct_seconds": 240.0,
+        "evaluated_seconds": 369.2
+      }
+    },
+    "pair_invariant_20261131__soft_boundary": {
+      "root": {
+        "accuracy": 0.865655471289274,
+        "correct_seconds": 319.59999999999997,
+        "evaluated_seconds": 369.2
+      },
+      "majmin": {
+        "accuracy": 0.8537378114842904,
+        "correct_seconds": 315.2,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths": {
+        "accuracy": 0.6543878656554712,
+        "correct_seconds": 241.6,
+        "evaluated_seconds": 369.2
+      },
+      "tetrads": {
+        "accuracy": 0.6543878656554712,
+        "correct_seconds": 241.6,
+        "evaluated_seconds": 369.2
+      },
+      "sevenths_inv": {
+        "accuracy": 0.6516793066088841,
+        "correct_seconds": 240.6,
+        "evaluated_seconds": 369.2
+      }
+    }
+  },
+  "records": [
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "majmin": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "tetrads": {
+          "correct_seconds": 44.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8495238095238096
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.3,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8438095238095238
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "majmin": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "tetrads": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666668
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "majmin": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "tetrads": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666668
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "majmin": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "sevenths": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "tetrads": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.6,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8304761904761905
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "majmin": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "tetrads": {
+          "correct_seconds": 43.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8342857142857142
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8266666666666668
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "majmin": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "sevenths": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "tetrads": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8552380952380954
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8457142857142859
+        },
+        "majmin": {
+          "correct_seconds": 44.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8457142857142859
+        },
+        "sevenths": {
+          "correct_seconds": 44.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8457142857142859
+        },
+        "tetrads": {
+          "correct_seconds": 44.400000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8457142857142859
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "majmin": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "sevenths": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "tetrads": {
+          "correct_seconds": 45.300000000000004,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.862857142857143
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8552380952380954
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8476190476190476
+        },
+        "majmin": {
+          "correct_seconds": 44.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8476190476190476
+        },
+        "sevenths": {
+          "correct_seconds": 44.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8476190476190476
+        },
+        "tetrads": {
+          "correct_seconds": 44.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8476190476190476
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.1,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8400000000000001
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "majmin": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "tetrads": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "majmin": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "sevenths": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "tetrads": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8285714285714286
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "majmin": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "tetrads": {
+          "correct_seconds": 44.8,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8533333333333333
+        },
+        "sevenths_inv": {
+          "correct_seconds": 44.0,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8380952380952381
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "mama-tried",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "majmin": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "sevenths": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "tetrads": {
+          "correct_seconds": 43.900000000000006,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8361904761904763
+        },
+        "sevenths_inv": {
+          "correct_seconds": 43.5,
+          "evaluated_seconds": 52.5,
+          "accuracy": 0.8285714285714286
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 52.5,
+          "unknown_reference_seconds": 67.49999999999999
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.3,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9428152492668623
+        },
+        "majmin": {
+          "correct_seconds": 64.3,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9428152492668623
+        },
+        "sevenths": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "tetrads": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.599999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7419354838709677
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.39999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9442815249266863
+        },
+        "majmin": {
+          "correct_seconds": 64.39999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9442815249266863
+        },
+        "sevenths": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "tetrads": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "majmin": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "sevenths": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "tetrads": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.39999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9442815249266863
+        },
+        "majmin": {
+          "correct_seconds": 64.39999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9442815249266863
+        },
+        "sevenths": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "tetrads": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.5,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7404692082111438
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "majmin": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "sevenths": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "tetrads": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.19999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.750733137829912
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "majmin": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "sevenths": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "tetrads": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.69999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9486803519061584
+        },
+        "majmin": {
+          "correct_seconds": 64.69999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9486803519061584
+        },
+        "sevenths": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "tetrads": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "majmin": {
+          "correct_seconds": 65.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9530791788856307
+        },
+        "sevenths": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "tetrads": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.69999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9486803519061584
+        },
+        "majmin": {
+          "correct_seconds": 64.69999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9486803519061584
+        },
+        "sevenths": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "tetrads": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "majmin": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "sevenths": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "tetrads": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.099999999999994,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.749266862170088
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "majmin": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "sevenths": {
+          "correct_seconds": 51.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.747800586510264
+        },
+        "tetrads": {
+          "correct_seconds": 51.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.747800586510264
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.0,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.747800586510264
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "majmin": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "sevenths": {
+          "correct_seconds": 50.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7463343108504399
+        },
+        "tetrads": {
+          "correct_seconds": 50.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7463343108504399
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.7463343108504399
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "el-paso",
+      "scores": {
+        "root": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "majmin": {
+          "correct_seconds": 64.89999999999999,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.9516129032258065
+        },
+        "sevenths": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "tetrads": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "sevenths_inv": {
+          "correct_seconds": 50.8,
+          "evaluated_seconds": 68.19999999999999,
+          "accuracy": 0.744868035190616
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 68.19999999999999,
+          "unknown_reference_seconds": 51.800000000000004
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "majmin": {
+          "correct_seconds": 54.99999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9353741496598639
+        },
+        "sevenths": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "tetrads": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "tetrads": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "tetrads": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.699999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7942176870748299
+        },
+        "tetrads": {
+          "correct_seconds": 46.699999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7942176870748299
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.699999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7942176870748299
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "tetrads": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.49999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7908163265306122
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "tetrads": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 55.199999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9387755102040816
+        },
+        "majmin": {
+          "correct_seconds": 55.199999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9387755102040816
+        },
+        "sevenths": {
+          "correct_seconds": 48.5,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8248299319727892
+        },
+        "tetrads": {
+          "correct_seconds": 48.5,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8248299319727892
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.19999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8197278911564624
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "tetrads": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8214285714285714
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 55.199999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9387755102040816
+        },
+        "majmin": {
+          "correct_seconds": 55.199999999999996,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.9387755102040816
+        },
+        "sevenths": {
+          "correct_seconds": 48.5,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8248299319727892
+        },
+        "tetrads": {
+          "correct_seconds": 48.5,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8248299319727892
+        },
+        "sevenths_inv": {
+          "correct_seconds": 48.19999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.8197278911564624
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "tetrads": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.39999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7891156462585033
+        },
+        "tetrads": {
+          "correct_seconds": 46.39999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7891156462585033
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.39999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7891156462585033
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "tetrads": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.0,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7823129251700681
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "not-fade-away",
+      "scores": {
+        "root": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "majmin": {
+          "correct_seconds": 54.89999999999999,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.933673469387755
+        },
+        "sevenths": {
+          "correct_seconds": 46.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7874149659863946
+        },
+        "tetrads": {
+          "correct_seconds": 46.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7874149659863946
+        },
+        "sevenths_inv": {
+          "correct_seconds": 46.3,
+          "evaluated_seconds": 58.8,
+          "accuracy": 0.7874149659863946
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 58.8,
+          "unknown_reference_seconds": 61.199999999999996
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "majmin": {
+          "correct_seconds": 32.39999999999999,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8999999999999998
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "tetrads": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.599999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8222222222222222
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "tetrads": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.599999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8222222222222222
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "tetrads": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.599999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8222222222222222
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "tetrads": {
+          "correct_seconds": 30.099999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.836111111111111
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.599999999999998,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8222222222222222
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "mama-tried--palladium-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "majmin": {
+          "correct_seconds": 32.3,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8972222222222221
+        },
+        "sevenths": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "tetrads": {
+          "correct_seconds": 30.499999999999996,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8472222222222221
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.0,
+          "evaluated_seconds": 36.0,
+          "accuracy": 0.8333333333333334
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 36.0,
+          "unknown_reference_seconds": 84.0
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "sevenths": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "tetrads": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "sevenths_inv": {
+          "correct_seconds": 54.699999999999996,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5644994840041279
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 74.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7698658410732713
+        },
+        "sevenths": {
+          "correct_seconds": 45.099999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4654282765737873
+        },
+        "tetrads": {
+          "correct_seconds": 45.099999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4654282765737873
+        },
+        "sevenths_inv": {
+          "correct_seconds": 45.099999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4654282765737873
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 72.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7502579979360166
+        },
+        "sevenths": {
+          "correct_seconds": 42.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4416924664602683
+        },
+        "tetrads": {
+          "correct_seconds": 42.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4416924664602683
+        },
+        "sevenths_inv": {
+          "correct_seconds": 42.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4416924664602683
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 74.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7698658410732713
+        },
+        "sevenths": {
+          "correct_seconds": 41.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4293085655314757
+        },
+        "tetrads": {
+          "correct_seconds": 41.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4293085655314757
+        },
+        "sevenths_inv": {
+          "correct_seconds": 41.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.4293085655314757
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 72.7,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.7502579979360166
+        },
+        "sevenths": {
+          "correct_seconds": 38.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.39731682146542824
+        },
+        "tetrads": {
+          "correct_seconds": 38.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.39731682146542824
+        },
+        "sevenths_inv": {
+          "correct_seconds": 38.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.39731682146542824
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 80.0,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8255933952528379
+        },
+        "sevenths": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "tetrads": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 80.0,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8255933952528379
+        },
+        "sevenths": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "tetrads": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.8,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5345717234262125
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 80.0,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8255933952528379
+        },
+        "sevenths": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "tetrads": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 81.5,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8410732714138286
+        },
+        "majmin": {
+          "correct_seconds": 80.0,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8255933952528379
+        },
+        "sevenths": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "tetrads": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "sevenths_inv": {
+          "correct_seconds": 51.599999999999994,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.5325077399380804
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 78.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8111455108359132
+        },
+        "sevenths": {
+          "correct_seconds": 29.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.30856553147574817
+        },
+        "tetrads": {
+          "correct_seconds": 29.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.30856553147574817
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.30856553147574817
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 78.19999999999999,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.807017543859649
+        },
+        "sevenths": {
+          "correct_seconds": 30.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31888544891640863
+        },
+        "tetrads": {
+          "correct_seconds": 30.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31888544891640863
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.9,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31888544891640863
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 78.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.805985552115583
+        },
+        "sevenths": {
+          "correct_seconds": 29.2,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.3013415892672858
+        },
+        "tetrads": {
+          "correct_seconds": 29.2,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.3013415892672858
+        },
+        "sevenths_inv": {
+          "correct_seconds": 29.2,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.3013415892672858
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "not-fade-away--buffalo-1977",
+      "scores": {
+        "root": {
+          "correct_seconds": 80.1,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8266253869969039
+        },
+        "majmin": {
+          "correct_seconds": 77.6,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.8008255933952527
+        },
+        "sevenths": {
+          "correct_seconds": 30.299999999999997,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31269349845201233
+        },
+        "tetrads": {
+          "correct_seconds": 30.299999999999997,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31269349845201233
+        },
+        "sevenths_inv": {
+          "correct_seconds": 30.299999999999997,
+          "evaluated_seconds": 96.9,
+          "accuracy": 0.31269349845201233
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 96.9,
+          "unknown_reference_seconds": 23.1
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.3,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7623239436619719
+        },
+        "majmin": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "tetrads": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths_inv": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "C0__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261129__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.49999999999999,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7658450704225351
+        },
+        "majmin": {
+          "correct_seconds": 41.599999999999994,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.732394366197183
+        },
+        "sevenths": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "tetrads": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261129__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261129__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.49999999999999,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7658450704225351
+        },
+        "majmin": {
+          "correct_seconds": 41.599999999999994,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.732394366197183
+        },
+        "sevenths": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "tetrads": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261129__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.772887323943662
+        },
+        "majmin": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "tetrads": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261130__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261130__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.772887323943662
+        },
+        "majmin": {
+          "correct_seconds": 42.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7394366197183099
+        },
+        "sevenths": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "tetrads": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.2,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7077464788732395
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261130__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261130__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7024647887323944
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261131__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.49999999999999,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7658450704225351
+        },
+        "majmin": {
+          "correct_seconds": 41.599999999999994,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.732394366197183
+        },
+        "sevenths": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "tetrads": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.698943661971831
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "supervised_pair_20261131__soft_boundary"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7693661971830985
+        },
+        "majmin": {
+          "correct_seconds": 41.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7359154929577465
+        },
+        "sevenths": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "tetrads": {
+          "correct_seconds": 40.0,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7042253521126761
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.9,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7024647887323944
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261131__native"
+    },
+    {
+      "song": "el-paso--red-rocks-1978",
+      "scores": {
+        "root": {
+          "correct_seconds": 43.49999999999999,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7658450704225351
+        },
+        "majmin": {
+          "correct_seconds": 41.599999999999994,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.732394366197183
+        },
+        "sevenths": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "tetrads": {
+          "correct_seconds": 39.8,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.7007042253521126
+        },
+        "sevenths_inv": {
+          "correct_seconds": 39.699999999999996,
+          "evaluated_seconds": 56.8,
+          "accuracy": 0.698943661971831
+        },
+        "coverage": {
+          "total_seconds": 120.0,
+          "known_reference_seconds": 56.8,
+          "unknown_reference_seconds": 63.19999999999999
+        }
+      },
+      "method": "pair_invariant_20261131__soft_boundary"
+    }
+  ],
+  "files": 6,
+  "selected_weights_sha256": "a91b5e43546769bfbe8fa217aa597f67f116ef694c9b24a5f02accbc889ecdfd",
+  "production_model_changed": false,
+  "metric": "historical weak-reference agreement, NOT concert accuracy",
+  "limitations": [
+    "historical development set, not blind",
+    "unknown upstream pretraining overlap",
+    "no musician-verified concert ground truth"
+  ],
+  "source_run_report_sha256": "a2978e5e29de7b51eb70106140040534e0248e54b5601e0c9150c51cff24b9da"
+}

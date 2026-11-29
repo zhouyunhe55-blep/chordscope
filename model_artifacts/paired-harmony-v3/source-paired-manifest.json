@@ -1,0 +1,452 @@
+[
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "train",
+    "name": "P1_chords/midi/midi_Set1_maj.mid",
+    "sha256": "d1e93e069570124d09f59c5d2c3474a8d8f7bcd7b83e43cb28ddd66bcf4bdc5b",
+    "crc32": 1213549868,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "train",
+    "name": "P1_chords/audio/directinput/directinput_Set1_maj.wav",
+    "sha256": "620e76125b9623d8256e504962f36e534a0e483ae0f602c63ec0d9e66a98ab9b",
+    "crc32": 2747411987,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "train",
+    "name": "P1_chords/audio/micamp/micamp_Set1_maj.wav",
+    "sha256": "393c6a0afbbcc6a0db08b32efd7b3f73bd27202335030c81e5e949035c6b0beb",
+    "crc32": 3430655068,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "train",
+    "name": "P1_chords/midi/midi_Set1_min.mid",
+    "sha256": "28579f1420151f5147955266afbdd53c89c83171d2710c3a3cb54c6e38ef618e",
+    "crc32": 3560515721,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "train",
+    "name": "P1_chords/audio/directinput/directinput_Set1_min.wav",
+    "sha256": "464077182dd6020b098a6d751448498ffce1219263022d03f5ca1e21178bd7df",
+    "crc32": 795053701,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "train",
+    "name": "P1_chords/audio/micamp/micamp_Set1_min.wav",
+    "sha256": "30877c6699bdc89274cd3e51724ef4982ce803f5f8e003e7af15289054811cb3",
+    "crc32": 1290802256,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "train",
+    "name": "P1_chords/midi/midi_Set1_7.mid",
+    "sha256": "4fd92587d443670b1764491ed10c3510858f0b1af6cb9ff2e03aa1b5c08cecfc",
+    "crc32": 2857519586,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "train",
+    "name": "P1_chords/audio/directinput/directinput_Set1_7.wav",
+    "sha256": "f468c0e11d19ffc38ae3a2cb7635cfd965327f928ebf110108745720ee047068",
+    "crc32": 1281478630,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "train",
+    "name": "P1_chords/audio/micamp/micamp_Set1_7.wav",
+    "sha256": "c3da13bba91f82cb5324ce73d1798d3b542cf4f48e8d9e9d5222fa624e778076",
+    "crc32": 1234535566,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "train",
+    "name": "P1_chords/midi/midi_Set1_Maj7.mid",
+    "sha256": "0826095201200b956e88fe38bb0793a3732d0f7d57b2f7e00c110ff753c0521d",
+    "crc32": 2912191522,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "train",
+    "name": "P1_chords/audio/directinput/directinput_Set1_Maj7.wav",
+    "sha256": "3b51c01f117f3d15afeb99f2f66401cc128172f60f861caeff62ae9efb472460",
+    "crc32": 416300075,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "train",
+    "name": "P1_chords/audio/micamp/micamp_Set1_Maj7.wav",
+    "sha256": "caaaa09219987c85c583bc4207ee50da1dedf321d069506c131eea1c28bc7a06",
+    "crc32": 3876027444,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "train",
+    "name": "P1_chords/midi/midi_Set1_m7.mid",
+    "sha256": "7482b23abfded2b003b66272b0e55b43365e9ecbf9c1ea9f5ef159f7ee80260f",
+    "crc32": 3690686368,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "train",
+    "name": "P1_chords/audio/directinput/directinput_Set1_m7.wav",
+    "sha256": "2a10b6de136acadd62fe90d1ca6a7d1810aa50075a17c476b0144e1ec0511def",
+    "crc32": 3014165562,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "train",
+    "name": "P1_chords/audio/micamp/micamp_Set1_m7.wav",
+    "sha256": "3656f043165bd10425f5ca012d65b69ec66000105b350952370ac37b8f665017",
+    "crc32": 1435261876,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "maj",
+    "split": "val",
+    "name": "P1_chords/midi/midi_Set2_maj.mid",
+    "sha256": "218afa91db705570577c6c36712b03a3a8b0249763bb9ee99e880094d53ec021",
+    "crc32": 4284555165,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "maj",
+    "split": "val",
+    "name": "P1_chords/audio/directinput/directinput_Set2_maj.wav",
+    "sha256": "1708255669616d2c270ee86a57f4917647be907e344e21a8f003229e4aefd688",
+    "crc32": 4200908711,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "maj",
+    "split": "val",
+    "name": "P1_chords/audio/micamp/micamp_Set2_maj.wav",
+    "sha256": "e1a23ec1f6ee1ee4497330406486102d03f13bb8d946334d9fe26fb609afc576",
+    "crc32": 3720614809,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "min",
+    "split": "val",
+    "name": "P1_chords/midi/midi_Set2_min.mid",
+    "sha256": "ebf58e61eb71a1d60d78fc5e98a2625add71d172e8994ae1202df78306f1f737",
+    "crc32": 1112157296,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "min",
+    "split": "val",
+    "name": "P1_chords/audio/directinput/directinput_Set2_min.wav",
+    "sha256": "771998f9940dcec2b0ac5ddcf1ff7ab7affe6d6f7c966336db7d6de78e373078",
+    "crc32": 3116237202,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "min",
+    "split": "val",
+    "name": "P1_chords/audio/micamp/micamp_Set2_min.wav",
+    "sha256": "0fde42480952978a02336919644e23b482e3aca6e9041ac5d152b218b8bd8ad1",
+    "crc32": 3932198860,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "7",
+    "split": "val",
+    "name": "P1_chords/midi/midi_Set2_7.mid",
+    "sha256": "ad82f049398377fe1cab21da66070eaa71b28eb09aaaa4b925d21f3c18477649",
+    "crc32": 1731075392,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "7",
+    "split": "val",
+    "name": "P1_chords/audio/directinput/directinput_Set2_7.wav",
+    "sha256": "e56278d3ec7a25cc53ca5840ca14c66e6c3d017b1763f2e3b3a786f84648204d",
+    "crc32": 883685972,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "7",
+    "split": "val",
+    "name": "P1_chords/audio/micamp/micamp_Set2_7.wav",
+    "sha256": "7a4b04e22b74c283af113e7b13bdbb28d50f5d02afb95cdc15b8322e43044e95",
+    "crc32": 2311744346,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "Maj7",
+    "split": "val",
+    "name": "P1_chords/midi/midi_Set2_Maj7.mid",
+    "sha256": "73e486d2537d9f017a160cb2f156ee76d9b0677c6434122515143ba1c37e2b22",
+    "crc32": 3204174554,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "Maj7",
+    "split": "val",
+    "name": "P1_chords/audio/directinput/directinput_Set2_Maj7.wav",
+    "sha256": "1397a190582a784e7be82cb0f789f09d0dde2b41139f5b1869543d0301610147",
+    "crc32": 3628776380,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "Maj7",
+    "split": "val",
+    "name": "P1_chords/audio/micamp/micamp_Set2_Maj7.wav",
+    "sha256": "ea2ab6627d6a529633d6261b670c6bfc519863db34740c084bb4c4de5c792769",
+    "crc32": 1053244776,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "m7",
+    "split": "val",
+    "name": "P1_chords/midi/midi_Set2_m7.mid",
+    "sha256": "12dc81fdef31af81286200442a75f90f76cbff699909a5f1082ee997dd6672d2",
+    "crc32": 3137863609,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "m7",
+    "split": "val",
+    "name": "P1_chords/audio/directinput/directinput_Set2_m7.wav",
+    "sha256": "b7d824508d83e25f665d56632740f573f54feb69cabb9b10cfac9d6393944a53",
+    "crc32": 3043587293,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "m7",
+    "split": "val",
+    "name": "P1_chords/audio/micamp/micamp_Set2_m7.wav",
+    "sha256": "738530116e569fabff3d4e205f6901f4ef1e1920f8d5647c76194b052a1b547f",
+    "crc32": 229843237,
+    "source_archive": "P1_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "test",
+    "name": "P2_chords/midi/midi_Set1_maj.mid",
+    "sha256": "c06426dbf2bcf60bf89dcfa8069ba92567e8ea7b19bd1de9784d2b966a61bdbd",
+    "crc32": 800285415,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "test",
+    "name": "P2_chords/audio/directinput/directinput_Set1_maj.wav",
+    "sha256": "23271539882e3e868f58ba42b63304a46700109a99a4165ac370af8788c1da85",
+    "crc32": 1790390197,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "maj",
+    "split": "test",
+    "name": "P2_chords/audio/micamp/micamp_Set1_maj.wav",
+    "sha256": "75b20de5b88a627108d14c079c23fdd2d1c2332a655228e544a4a6b5df823f41",
+    "crc32": 117559018,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "test",
+    "name": "P2_chords/midi/midi_Set1_min.mid",
+    "sha256": "cabe39fcabed88d5a52d95b8483854a629d9583a5eae6b8130b257f493b8e55e",
+    "crc32": 3552699862,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "test",
+    "name": "P2_chords/audio/directinput/directinput_Set1_min.wav",
+    "sha256": "e8e46e8614dc40107c6c8990d27e8fc3e6824ce9df6e11f55f9b017c699fac66",
+    "crc32": 2133872542,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "min",
+    "split": "test",
+    "name": "P2_chords/audio/micamp/micamp_Set1_min.wav",
+    "sha256": "b596c676aabfc8ab3202285022288316118b0d32aa7a36e9d0b0d056f3c231e7",
+    "crc32": 2039661080,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "test",
+    "name": "P2_chords/midi/midi_Set1_7.mid",
+    "sha256": "1f3ee5db0746e838105a8455f920db940bcd84b85828de473395ebdcfca8f559",
+    "crc32": 1965402763,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "test",
+    "name": "P2_chords/audio/directinput/directinput_Set1_7.wav",
+    "sha256": "dc34a20a2ff7897422ad4e52459a880eac6ce2aa05055848c43570a923cacc73",
+    "crc32": 2241262052,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "7",
+    "split": "test",
+    "name": "P2_chords/audio/micamp/micamp_Set1_7.wav",
+    "sha256": "8ad083bd92894739ce337ed2622594536ce1cc154ee9f6107ccd3401c333f99a",
+    "crc32": 1160773424,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "test",
+    "name": "P2_chords/midi/midi_Set1_Maj7.mid",
+    "sha256": "96552c0c485ff650cd7dfac342ce7c82b41761b02a33a9e1c5a18b3d14307d1a",
+    "crc32": 1270345131,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "test",
+    "name": "P2_chords/audio/directinput/directinput_Set1_Maj7.wav",
+    "sha256": "ab98599ff144de2128b514e32a2d3ed3d42c4a54ba06bbfe7478155d536d548d",
+    "crc32": 925025029,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "split": "test",
+    "name": "P2_chords/audio/micamp/micamp_Set1_Maj7.wav",
+    "sha256": "c0b0f7df8e98d0be643c899232c4c156c441654e86c015b809758c85a6f55e02",
+    "crc32": 1759637482,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "test",
+    "name": "P2_chords/midi/midi_Set1_m7.mid",
+    "sha256": "89d8ce3b532fd9b897ac032ae79a09cb9e4dc848d3dffe9576866cb59a2cb136",
+    "crc32": 1965996568,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "test",
+    "name": "P2_chords/audio/directinput/directinput_Set1_m7.wav",
+    "sha256": "6bf49e274cacd135c8422ee3cd7c879487ee2eac0d2ac9a81f1682793db09a4e",
+    "crc32": 171182951,
+    "source_archive": "P2_chords.zip"
+  },
+  {
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "m7",
+    "split": "test",
+    "name": "P2_chords/audio/micamp/micamp_Set1_m7.wav",
+    "sha256": "4e9c4b3cbab64e120787b39feffd75310180f4493103ca151fe609acf01c620c",
+    "crc32": 3631069153,
+    "source_archive": "P2_chords.zip"
+  }
+]

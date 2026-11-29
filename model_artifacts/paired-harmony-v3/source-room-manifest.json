@@ -1,0 +1,302 @@
+[
+  {
+    "name": "P1_chords/video/ego/ego_Set1_maj.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "maj",
+    "view": "ego",
+    "split": "train",
+    "sha256": "ab73b5a2d4b62ed153fc61f377f8d17037cc80a63a5c9e264c502c6c7a4ac906",
+    "crc32": 3783376287
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set1_maj.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "maj",
+    "view": "exo",
+    "split": "train",
+    "sha256": "269cff52fa3ef274ac2aacf9dbc0048769fa47c8ac1d4462bf1cf0848d7e160c",
+    "crc32": 3246068682
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set1_min.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "min",
+    "view": "ego",
+    "split": "train",
+    "sha256": "77128959d5127d83d6b564eceea29c7dc1e96f8afb71e107d7a70b4275b1e7e5",
+    "crc32": 2246962090
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set1_min.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "min",
+    "view": "exo",
+    "split": "train",
+    "sha256": "e90c961c7a0fd398ed36a48a43e90efd28d4da1a93efe2dd8b06f8a92a9e032a",
+    "crc32": 1905444665
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set1_7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "7",
+    "view": "ego",
+    "split": "train",
+    "sha256": "4f7e934a0d85c2c838e7febceec15a8be5553ee0ce25d66345c7964e4eefb889",
+    "crc32": 3911526773
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set1_7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "7",
+    "view": "exo",
+    "split": "train",
+    "sha256": "690a55954d95e9b1b621592f54404e99fec5aa41c6df387c0f9b47416626e11d",
+    "crc32": 1077795857
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set1_Maj7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "view": "ego",
+    "split": "train",
+    "sha256": "3c9d868f385dcac8cdb01a5f5b7306390225c30d8f4897315d6f28ed22dc760f",
+    "crc32": 4178425080
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set1_Maj7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "view": "exo",
+    "split": "train",
+    "sha256": "de2019de3967f8d772a122d148e101c41d6cdf25048b4b51bd8e73e9b394a3b9",
+    "crc32": 3236698771
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set1_m7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "m7",
+    "view": "ego",
+    "split": "train",
+    "sha256": "5d481c7341dcebafe7dba08ed37033e00cb53418792057c27467d154e3a37c2d",
+    "crc32": 1183459329
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set1_m7.mp3",
+    "player": "P1",
+    "voicing": "Set1",
+    "quality": "m7",
+    "view": "exo",
+    "split": "train",
+    "sha256": "0788a7ea0dfeb812256fe0e2ba5913056df8283429ea6689c107dd58450beb67",
+    "crc32": 1022317274
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set2_maj.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "maj",
+    "view": "ego",
+    "split": "val",
+    "sha256": "f7191b1dcb8c00c3ffda88fe88bd89b4639efd483c0d41fa24500e819cb1c33b",
+    "crc32": 2785470332
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set2_maj.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "maj",
+    "view": "exo",
+    "split": "val",
+    "sha256": "a363d6edfc80b47591405c2b225af8b39d1a2c2952b6bf7feefb6cf3959a640d",
+    "crc32": 291630633
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set2_min.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "min",
+    "view": "ego",
+    "split": "val",
+    "sha256": "e81095b7146330cee14df1fd2afff71dbd2d35ae508d0c6d07535fdc036ffd14",
+    "crc32": 1420062542
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set2_min.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "min",
+    "view": "exo",
+    "split": "val",
+    "sha256": "46dd5de0200586df92bbc03b4a9652e220589a35714e357b484b6a0e5f808abd",
+    "crc32": 1353472174
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set2_7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "7",
+    "view": "ego",
+    "split": "val",
+    "sha256": "71d3ebaa55ad8913c5f7db35088e58c241cdea883924d790a9019d077abdfc00",
+    "crc32": 596588885
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set2_7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "7",
+    "view": "exo",
+    "split": "val",
+    "sha256": "f17b06185027c3c092aacd9b4cdc54de56c24f2fea631f7bbd2ff5f0cce78688",
+    "crc32": 1891969045
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set2_Maj7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "Maj7",
+    "view": "ego",
+    "split": "val",
+    "sha256": "916793940e2c6be1d9be59247106661d704526b931a1d89228a53391b081a374",
+    "crc32": 4179833515
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set2_Maj7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "Maj7",
+    "view": "exo",
+    "split": "val",
+    "sha256": "f007d58373ad2d0b817cace25e9a502e8ad3afeb7da29d38b7dfccf5d1b8e6c9",
+    "crc32": 2454162336
+  },
+  {
+    "name": "P1_chords/video/ego/ego_Set2_m7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "m7",
+    "view": "ego",
+    "split": "val",
+    "sha256": "c3ea93f0ce87cae824f366981b364aae95d281426ebedf55fe57d906751e2585",
+    "crc32": 844557856
+  },
+  {
+    "name": "P1_chords/video/exo/exo_Set2_m7.mp3",
+    "player": "P1",
+    "voicing": "Set2",
+    "quality": "m7",
+    "view": "exo",
+    "split": "val",
+    "sha256": "0ebc9e4c5248b126f26c652bb1e265cc2d2070d951d6f2569f6ce4d93d25a356",
+    "crc32": 2868715586
+  },
+  {
+    "name": "P2_chords/video/ego/ego_Set1_maj.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "maj",
+    "view": "ego",
+    "split": "test",
+    "sha256": "38319a0cb05c128fe8caa08454901237ae644b453478c3568cd01e305df268bb",
+    "crc32": 3753364543
+  },
+  {
+    "name": "P2_chords/video/exo/exo_Set1_maj.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "maj",
+    "view": "exo",
+    "split": "test",
+    "sha256": "360b5459782d87009e2bcc64738f59b7573e7f88093f5902ee99c2d77453209b",
+    "crc32": 2443256029
+  },
+  {
+    "name": "P2_chords/video/ego/ego_Set1_min.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "min",
+    "view": "ego",
+    "split": "test",
+    "sha256": "e816e3821292fc86070c7c028fb78128312f4af215adf2dd62fc99c14fff797f",
+    "crc32": 3803170466
+  },
+  {
+    "name": "P2_chords/video/exo/exo_Set1_min.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "min",
+    "view": "exo",
+    "split": "test",
+    "sha256": "89b22e6b43b97ec6eefdfcbb047125e02261325be29da9dcf449e8a1707cc846",
+    "crc32": 1255619984
+  },
+  {
+    "name": "P2_chords/video/ego/ego_Set1_7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "7",
+    "view": "ego",
+    "split": "test",
+    "sha256": "8250e25486879e4fed9798b5b88e91e99b92f1987abaad5688c2166c9e26228e",
+    "crc32": 2019496685
+  },
+  {
+    "name": "P2_chords/video/exo/exo_Set1_7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "7",
+    "view": "exo",
+    "split": "test",
+    "sha256": "41bbc38f762e3bee677a61ef23f1b46e87ecc805b086b77c80f076a8acaebe21",
+    "crc32": 406173518
+  },
+  {
+    "name": "P2_chords/video/ego/ego_Set1_Maj7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "view": "ego",
+    "split": "test",
+    "sha256": "fcb8c32cfce55ada671a0b9486275983b1def3adc5cfb32f1e90e6ed463cccdd",
+    "crc32": 3258677075
+  },
+  {
+    "name": "P2_chords/video/exo/exo_Set1_Maj7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "Maj7",
+    "view": "exo",
+    "split": "test",
+    "sha256": "9b0f4932baf76e16be0322b54910d5638f8d36f9d057cb464a2740856c44535c",
+    "crc32": 3644672522
+  },
+  {
+    "name": "P2_chords/video/ego/ego_Set1_m7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "m7",
+    "view": "ego",
+    "split": "test",
+    "sha256": "860e718f0767bd2ede3acf1f28b2f848d8b96ce0e71db96fee360ae1706fdacd",
+    "crc32": 3991751186
+  },
+  {
+    "name": "P2_chords/video/exo/exo_Set1_m7.mp3",
+    "player": "P2",
+    "voicing": "Set1",
+    "quality": "m7",
+    "view": "exo",
+    "split": "test",
+    "sha256": "76659795d4e5b1654c5fd1b5bf63d95585d5201eac86e30a02edf102567e18f2",
+    "crc32": 3863283248
+  }
+]

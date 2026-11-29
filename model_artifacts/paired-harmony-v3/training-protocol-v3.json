@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    20261129,
+    20261130,
+    20261131
+  ],
+  "epochs": 8,
+  "steps_per_epoch": 80,
+  "methods": [
+    "supervised_pair",
+    "pair_invariant"
+  ],
+  "trainable": "first two Conformer layers, original head, pitch/boundary auxiliaries",
+  "replay_loss_weight": 0.5,
+  "replay_every_steps": 2,
+  "mean_replay_weight": 0.25,
+  "pitch_loss_weight": 0.2,
+  "boundary_loss_weight": 0.05,
+  "invariance_loss_weight": 0.15,
+  "selection": "validation chord CE at six fixed 320-frame windows per file and all four views",
+  "soft_boundary_decoding": "fixed 30*(1-0.5*boundary_score) transition cost; no test tuning",
+  "paired_manifest_sha256": "a9feebf828e30f10cf8a4cde096ca6dbbb05b440414ee143f577a3d10ed3cd4e",
+  "test_targets_loaded": false,
+  "replay": "only original train split clean GuitarSet; no previous adapted weights",
+  "source_run_report_sha256": "a94669cad7a9b43f3901c442c0eb6fe99f0e0667a68cb5c2c88a0f1351ff59bf"
+}

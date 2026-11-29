@@ -21,42 +21,43 @@ SIZE=135406622188
 
 class PublicRangeFile(io.RawIOBase):
     """Seekable bounded reader for the public ZIP64 central directory."""
-    def __init__(self,proxy):
+    def __init__(self,proxy,url=URL,size=SIZE):
         self.position=0
+        self.url,self.size=url,size
         self.opener=urllib.request.build_opener(urllib.request.ProxyHandler({'https':proxy} if proxy else None))
     def seekable(self):return True
     def tell(self):return self.position
     def seek(self,offset,whence=0):
         if whence not in (0,1,2):raise ValueError('Unknown seek mode')
-        self.position=offset if whence==0 else self.position+offset if whence==1 else SIZE+offset
-        if not 0<=self.position<=SIZE:raise ValueError('Seek outside archive')
+        self.position=offset if whence==0 else self.position+offset if whence==1 else self.size+offset
+        if not 0<=self.position<=self.size:raise ValueError('Seek outside archive')
         return self.position
     def read(self,size=-1):
-        size=SIZE-self.position if size<0 else min(size,SIZE-self.position)
+        size=self.size-self.position if size<0 else min(size,self.size-self.position)
         if size<=0:return b''
         if size>20*1024**2:raise ValueError('Refusing full archive download')
         start=self.position;end=start+size-1
-        request=urllib.request.Request(URL,headers={'Range':f'bytes={start}-{end}'})
+        request=urllib.request.Request(self.url,headers={'Range':f'bytes={start}-{end}'})
         with self.opener.open(request,timeout=90) as response:
-            if response.status!=206 or response.headers.get('Content-Range')!=f'bytes {start}-{end}/{SIZE}':
+            if response.status!=206 or response.headers.get('Content-Range')!=f'bytes {start}-{end}/{self.size}':
                 raise ValueError('Public server did not honor bounded directory read')
             data=response.read(size+1)
         if len(data)!=size:raise ValueError('Incomplete ZIP directory read')
         self.position+=size;return data
 
 
-def entry(info,proxy):
-    target=ROOT/'subset'/info['name']
-    if not target.resolve().is_relative_to((ROOT/'subset').resolve()):raise ValueError('Unsafe ZIP name')
+def entry(info,proxy,*,url=URL,archive_size=SIZE,root=ROOT):
+    target=root/'subset'/info['name']
+    if not target.resolve().is_relative_to((root/'subset').resolve()):raise ValueError('Unsafe ZIP name')
     if target.exists() and zlib.crc32(target.read_bytes())==info['crc']:return target
     opener=urllib.request.build_opener(urllib.request.ProxyHandler({'https':proxy} if proxy else None))
     def read(start,size):
         end=start+size-1
         for attempt in range(4):
             try:
-                request=urllib.request.Request(URL,headers={'Range':f'bytes={start}-{end}'})
+                request=urllib.request.Request(url,headers={'Range':f'bytes={start}-{end}'})
                 with opener.open(request,timeout=90) as response:
-                    if response.status!=206 or response.headers.get('Content-Range')!=f'bytes {start}-{end}/{SIZE}':
+                    if response.status!=206 or response.headers.get('Content-Range')!=f'bytes {start}-{end}/{archive_size}':
                         raise ValueError('Server did not honor bounded range')
                     data=response.read(size+1)
                 if len(data)!=size:raise ValueError('Incomplete byte range')

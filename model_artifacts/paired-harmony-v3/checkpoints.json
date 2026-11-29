@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "seed": 20261129,
+      "method": "supervised_pair",
+      "checkpoint": "20261129/supervised_pair.pt",
+      "sha256": "ccf47cfea144321f3fd4d12908c9095328d9a3720d07850ce4f7bb6b37e49430",
+      "best_epoch": 8
+    },
+    {
+      "seed": 20261129,
+      "method": "pair_invariant",
+      "checkpoint": "20261129/pair_invariant.pt",
+      "sha256": "361dccaf4aeb20545bbaa8c3041903cce90d8c1543b2d3745b1897178b25d4dd",
+      "best_epoch": 8
+    },
+    {
+      "seed": 20261130,
+      "method": "supervised_pair",
+      "checkpoint": "20261130/supervised_pair.pt",
+      "sha256": "4aaaaca41b772f7ac3d7bd45ab6e44028e0dea78e6a5c240e970818ba8da5f0f",
+      "best_epoch": 8
+    },
+    {
+      "seed": 20261130,
+      "method": "pair_invariant",
+      "checkpoint": "20261130/pair_invariant.pt",
+      "sha256": "0c94738834816284f1fcca0bbb54677a83f60e2d3f5b6ede79610f0221c56b42",
+      "best_epoch": 8
+    },
+    {
+      "seed": 20261131,
+      "method": "supervised_pair",
+      "checkpoint": "20261131/supervised_pair.pt",
+      "sha256": "06a204029261725e0b824f48b4e6bcf938f85810579ea07bacef55affda91971",
+      "best_epoch": 8
+    },
+    {
+      "seed": 20261131,
+      "method": "pair_invariant",
+      "checkpoint": "20261131/pair_invariant.pt",
+      "sha256": "82f40c8dc4684eddf0688b2143a82041c2c1246f953663ab25540800823e60dd",
+      "best_epoch": 8
+    }
+  ],
+  "total_steps": 3840,
+  "manifest_sha256": "a9feebf828e30f10cf8a4cde096ca6dbbb05b440414ee143f577a3d10ed3cd4e",
+  "test_targets_loaded": false,
+  "production_changed": false
+}

@@ -1,0 +1,15 @@
+{
+  "source": "https://zenodo.org/records/14963133",
+  "license": "CC BY 4.0",
+  "selection": "P1 Set1 training, P1 Set2 validation, P2 Set1 held-out player and amp",
+  "qualities": [
+    "maj",
+    "min",
+    "7",
+    "Maj7",
+    "m7"
+  ],
+  "annotation_source": "original synchronized per-string MIDI; no model-generated labels",
+  "checksum_scope": "ZIP-entry CRC32 + local SHA256, not full archive MD5",
+  "independent_live_concert_ground_truth": false
+}
