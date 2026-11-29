@@ -1,0 +1,64 @@
+{
+  "pairs": [
+    [
+      "maj",
+      "maj7",
+      11
+    ],
+    [
+      "min",
+      "min7",
+      10
+    ],
+    [
+      "7",
+      "9",
+      14
+    ],
+    [
+      "maj7",
+      "maj9",
+      14
+    ],
+    [
+      "min7",
+      "min9",
+      14
+    ]
+  ],
+  "instances_per_pair": 72,
+  "split": "indices0..47train48..59val60..71test",
+  "seed": 2026120100,
+  "source_soundfont_sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "voices": [
+    "A_clean",
+    "A_changed",
+    "B_clean",
+    "B_changed"
+  ],
+  "programs": {
+    "train": [
+      0,
+      4,
+      24,
+      26,
+      29,
+      30,
+      48,
+      52
+    ],
+    "val": [
+      2,
+      27,
+      16
+    ],
+    "test": [
+      5,
+      25,
+      17,
+      11
+    ]
+  },
+  "source_real_manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+  "production_changed": false
+}

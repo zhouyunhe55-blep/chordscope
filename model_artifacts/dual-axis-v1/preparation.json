@@ -1,0 +1,13 @@
+{
+  "paired_records": 360,
+  "paired_views": 1440,
+  "split_counts": {
+    "train": 240,
+    "val": 60,
+    "test": 60
+  },
+  "backbone_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+  "manifest_sha256": "bf007b9ba10b489fe4dbb33a21d73bd4b29481462b2a74a5789fff06f66dc8cc",
+  "real_training_records": 322,
+  "raw_concert_accuracy_not_established": true
+}
