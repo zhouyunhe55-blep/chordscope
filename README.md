@@ -30,7 +30,7 @@ Read the [technical description](docs/TECHNICAL_DESCRIPTION.md), [model card](do
 Requirements: Git, Conda, Node.js 20.9 or newer, pnpm, and a compatible NVIDIA GPU/driver for the complete workflow.
 
 ```powershell
-git clone https://github.com/zhouyunhe55-blep/aimusic.git
+git clone https://github.com/zhouyunhe55-blep/chordscope.git aimusic
 cd aimusic
 conda create --prefix .\.venv python=3.12 pip -y
 .\.venv\python.exe -m pip install -r backend/requirements.gpu.lock.txt
