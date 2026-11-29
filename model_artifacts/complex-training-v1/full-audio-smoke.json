@@ -1,0 +1,13 @@
+{
+  "engine": "experimental-complex-v1",
+  "method": "extension_presence",
+  "seed": 20261129,
+  "duration": 152.0065306122449,
+  "checkpoint_sha256": "8aa108816ba89417ae690f8e763878008b049eea8344a8acc1072a1e3ff53bcd",
+  "audio_sha256": "96bd0b5809884865e3514277e88cfb28d1b80ef0031c8ee8f43cf3db9f1454ce",
+  "elapsed_seconds": 3.4060000000026776,
+  "production_model_changed": false,
+  "quality": "experimental; not a verified transcription",
+  "intervals": 126,
+  "continuous_complete": true
+}

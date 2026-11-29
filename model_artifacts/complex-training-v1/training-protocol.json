@@ -1,0 +1,47 @@
+{
+  "methods": [
+    "uniform",
+    "balanced",
+    "extension_presence"
+  ],
+  "seeds": [
+    20261129,
+    20261130,
+    20261131
+  ],
+  "epochs": 6,
+  "steps_per_epoch": 80,
+  "source_cycle": [
+    "synth",
+    "synth",
+    "band",
+    "synth",
+    "guitar",
+    "synth",
+    "pair",
+    "band"
+  ],
+  "initialized_from": "original fold0, not previously adapted models",
+  "encoder_sha256": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+  "synth_manifest_sha256": "fad8bcfdd5d4d8b15c2f032fd7c09b6ce29af74490a1a8cdf3f4679d39ef3d17",
+  "band_manifest_sha256": "19ca363c8468d623aec1fbb332987fc2b90ba53464ff7ef59d695a420b8cec26",
+  "pitch_bce_weight": 0.1,
+  "presence_loss_weight": 0.3,
+  "presence_positive_weight": 2.0,
+  "sampling": "uniform file/frame versus uniform available family then file/frame, within same source cycle",
+  "validation": "0.7 synth +0.1 each band/guitar/pair; mean chord CE, fixed central eligible192-frame window, all views",
+  "selection": "minimum validation CE, epoch0 eligible",
+  "test_caches_loaded": false,
+  "learning_rates": {
+    "early_encoder": 3e-05,
+    "output_and_auxiliary": 0.0001
+  },
+  "clip_grad_norm": 2.0,
+  "acceptance_targets": {
+    "complex_accuracy_gain_pp": 8,
+    "triad_downgrade_reduction_pp": 8,
+    "max_simple_regression_pp": 1
+  },
+  "production_model_changed": false,
+  "source_report_sha256": "e9e785be7660279b04004b753d1ff943ebe540f76cf9dd3c899aa08e6c6c7f86"
+}

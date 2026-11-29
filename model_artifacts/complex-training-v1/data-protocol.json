@@ -1,0 +1,193 @@
+{
+  "families": {
+    "maj": [
+      0,
+      4,
+      7
+    ],
+    "min": [
+      0,
+      3,
+      7
+    ],
+    "7": [
+      0,
+      4,
+      7,
+      10
+    ],
+    "maj7": [
+      0,
+      4,
+      7,
+      11
+    ],
+    "min7": [
+      0,
+      3,
+      7,
+      10
+    ],
+    "hdim7": [
+      0,
+      3,
+      6,
+      10
+    ],
+    "dim7": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "maj(9)": [
+      0,
+      4,
+      7,
+      14
+    ],
+    "9": [
+      0,
+      4,
+      7,
+      10,
+      14
+    ],
+    "maj9": [
+      0,
+      4,
+      7,
+      11,
+      14
+    ],
+    "min9": [
+      0,
+      3,
+      7,
+      10,
+      14
+    ],
+    "11": [
+      0,
+      4,
+      7,
+      10,
+      14,
+      17
+    ],
+    "min11": [
+      0,
+      3,
+      7,
+      10,
+      14,
+      17
+    ],
+    "13": [
+      0,
+      4,
+      7,
+      10,
+      14,
+      17,
+      21
+    ],
+    "7(b9)": [
+      0,
+      4,
+      7,
+      10,
+      13
+    ],
+    "7(#9)": [
+      0,
+      4,
+      7,
+      10,
+      15
+    ],
+    "maj7(#11)": [
+      0,
+      4,
+      7,
+      11,
+      18
+    ],
+    "maj(#11)": [
+      0,
+      4,
+      7,
+      18
+    ],
+    "maj6": [
+      0,
+      4,
+      7,
+      9
+    ],
+    "min6": [
+      0,
+      3,
+      7,
+      9
+    ],
+    "sus4": [
+      0,
+      5,
+      7
+    ]
+  },
+  "instances_per_family": 120,
+  "split_indices": "0..95 train,96..107 val,108..119 test",
+  "programs": {
+    "train": [
+      0,
+      4,
+      24,
+      26,
+      29,
+      30,
+      48,
+      52
+    ],
+    "val": [
+      2,
+      27,
+      16
+    ],
+    "test": [
+      5,
+      25,
+      17,
+      11
+    ]
+  },
+  "views": [
+    "sampled_instrument",
+    "simulated_overdrive_or_room"
+  ],
+  "source_soundfont": {
+    "source": "https://github.com/mrbumpy409/GeneralUser-GS",
+    "revision": "684543d5e5efaef08d02be50dcda8d552478fa60",
+    "files": [
+      {
+        "name": "GeneralUser-GS.sf2",
+        "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+      },
+      {
+        "name": "LICENSE.txt",
+        "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+      }
+    ]
+  },
+  "synthetic_generated_arrangements_not_independent_songs": true,
+  "ambiguity": "all exact pitch-set aliases with measured MIDI bass; disagreeing chord heads ignored",
+  "no_omitted_chord_tones_in_this_first_controlled_batch": true,
+  "limitations": [
+    "single SoundFont bank",
+    "two-chord procedural grammar",
+    "not real performances or concert ground truth"
+  ],
+  "production_changed": false,
+  "source_report_sha256": "cc589776ef9c44a32486a98d608b3226a72e5b97e3c3a672adb05ace1911c124"
+}

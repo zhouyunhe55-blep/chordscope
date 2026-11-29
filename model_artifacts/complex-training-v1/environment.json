@@ -1,0 +1,9 @@
+{
+  "torch": "2.6.0+cu124",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "librosa": "0.11.0",
+  "soundfile": "0.14.0",
+  "tinysoundfont": "0.3.7",
+  "PyAudio": "0.2.14"
+}

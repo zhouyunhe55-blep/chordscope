@@ -1,0 +1,585 @@
+{
+  "model": "original ChordFormer fivefold ensemble with native HMM",
+  "input": "112 clean held-out GuitarSet segments, reused development data",
+  "source_manifest_sha256": "4d77ee372e5ac838c33a02ecb8bdaf10af326772dc445d8e98c0b77c9e144ae7",
+  "weight_hashes": {
+    "0": "2c496ad69036bd58e59a78ec1f42f60c23840c20553f08c8dd8f93b0711f5c57",
+    "1": "c6072f4237bc64472bb0efc5e6ced5a8e76b15fd5a171d6b250fe88029d6647d",
+    "2": "239a96e76da24c0d654739d2657e1f8341dd649cb052ce90437b4b22a8ff6e51",
+    "3": "0e04b933293ad7cb6895c91a63aa6940832adb46a1b895e77afd3d837a24af1b",
+    "4": "e46e18ff3f2b3f8bef8446b744f4b544d4e6d98cf937ae2b98d42bb22b3da906"
+  },
+  "overall": {
+    "root": {
+      "accuracy": 0.8830783990148505,
+      "evaluated_seconds": 2034.2367120181405
+    },
+    "tetrads": {
+      "accuracy": 0.5939098720264118,
+      "evaluated_seconds": 2034.2367120181405
+    },
+    "full_structure": {
+      "accuracy": 0.4324151111228725,
+      "evaluated_seconds": 2034.2367120181405
+    }
+  },
+  "summary": {
+    "acoustic_frame": {
+      "complex_seconds": 643.0573922905295,
+      "same_triad_seconds": 501.3344671203827,
+      "same_triad_some_extension_absent_seconds": 251.09083900232983,
+      "same_triad_all_extensions_absent_seconds": 197.92807256239098,
+      "full_correct_seconds": 203.87337868484326,
+      "full_accuracy": 0.31703760990703994,
+      "same_triad_all_extensions_absent_rate": 0.3077922358646462,
+      "same_triad_some_extension_absent_rate": 0.3904641203298515
+    },
+    "hmm": {
+      "complex_seconds": 643.0573922905295,
+      "same_triad_seconds": 501.7680952382968,
+      "same_triad_all_extensions_absent_seconds": 192.17931972792067,
+      "same_triad_some_extension_absent_seconds": 244.50616780051212,
+      "full_correct_seconds": 208.63934240366677,
+      "full_accuracy": 0.324449022598911,
+      "same_triad_all_extensions_absent_rate": 0.29885251617027553,
+      "same_triad_some_extension_absent_rate": 0.3802244880967727
+    }
+  },
+  "reference_coverage": {
+    "known_reference_seconds": 2034.236712019194,
+    "unrepresentable_reference_seconds": 408.7485941044581,
+    "representable_seconds": 1625.4881179146587,
+    "complex_seconds": 643.0573922905295,
+    "complex_not_in_decoder_vocabulary_seconds": 84.46437641722983
+  },
+  "extension_head_counts": {
+    "thirteenth_reference_seconds": 55.58589569160785,
+    "thirteenth_acoustic_absent_seconds": 54.819637188206535,
+    "seventh_reference_seconds": 491.368117914028,
+    "seventh_acoustic_absent_seconds": 143.39519274376656,
+    "ninth_reference_seconds": 92.36634920634503,
+    "ninth_acoustic_absent_seconds": 91.4839909297011,
+    "seventh_acoustic_correct_seconds": 331.1152380953448,
+    "ninth_acoustic_correct_seconds": 0.8823582766439912,
+    "eleventh_reference_seconds": 102.28460317459844,
+    "eleventh_acoustic_absent_seconds": 102.28460317459844,
+    "thirteenth_acoustic_correct_seconds": 0.7662585034013607
+  },
+  "families": {
+    "acoustic_frame / maj6": {
+      "seconds": 31.176167800452763,
+      "same_triad_all_extensions_absent_seconds": 22.73233560090675
+    },
+    "acoustic_frame / min9": {
+      "seconds": 5.131609977324247,
+      "same_triad_all_extensions_absent_seconds": 0.9752380952380957,
+      "full_correct_seconds": 0.25541950113378686
+    },
+    "acoustic_frame / sus2(7)": {
+      "seconds": 4.0170521541950155
+    },
+    "acoustic_frame / sus2(b7)": {
+      "seconds": 9.513900226757336
+    },
+    "hmm / maj6": {
+      "seconds": 31.176167800452763,
+      "same_triad_all_extensions_absent_seconds": 23.21995464852577
+    },
+    "hmm / min9": {
+      "seconds": 5.131609977324247
+    },
+    "hmm / sus2(7)": {
+      "seconds": 4.0170521541950155
+    },
+    "hmm / sus2(b7)": {
+      "seconds": 9.513900226757336
+    },
+    "acoustic_frame / min7(4)": {
+      "seconds": 5.479909297052132,
+      "same_triad_all_extensions_absent_seconds": 0.4411791383219953
+    },
+    "acoustic_frame / maj(2)": {
+      "seconds": 29.033628117913203,
+      "same_triad_all_extensions_absent_seconds": 23.321519274376108,
+      "full_correct_seconds": 0.626938775510204
+    },
+    "hmm / min7(4)": {
+      "seconds": 5.479909297052132
+    },
+    "hmm / maj(2)": {
+      "seconds": 29.033628117913203,
+      "same_triad_all_extensions_absent_seconds": 23.71625850340103
+    },
+    "acoustic_frame / maj7": {
+      "seconds": 103.72353741496117,
+      "same_triad_all_extensions_absent_seconds": 21.501678004534938,
+      "full_correct_seconds": 55.21705215419291
+    },
+    "acoustic_frame / min7": {
+      "seconds": 132.05183673468997,
+      "same_triad_all_extensions_absent_seconds": 26.646712018140093,
+      "full_correct_seconds": 60.28197278911327
+    },
+    "hmm / maj7": {
+      "seconds": 103.72353741496117,
+      "same_triad_all_extensions_absent_seconds": 17.298866213151953,
+      "full_correct_seconds": 58.70004535147163
+    },
+    "hmm / min7": {
+      "seconds": 132.05183673468997,
+      "same_triad_all_extensions_absent_seconds": 24.148752834466762,
+      "full_correct_seconds": 61.02501133786606
+    },
+    "acoustic_frame / maj(#11)": {
+      "seconds": 32.79192743764088,
+      "same_triad_all_extensions_absent_seconds": 31.09687074829857
+    },
+    "hmm / maj(#11)": {
+      "seconds": 32.79192743764088,
+      "same_triad_all_extensions_absent_seconds": 31.32907029478382
+    },
+    "acoustic_frame / 7": {
+      "seconds": 111.5305215419449,
+      "same_triad_all_extensions_absent_seconds": 12.445895691610001,
+      "full_correct_seconds": 77.4377551020375
+    },
+    "hmm / 7": {
+      "seconds": 111.5305215419449,
+      "full_correct_seconds": 79.5798639455748,
+      "same_triad_all_extensions_absent_seconds": 11.331337868480727
+    },
+    "acoustic_frame / 7(11)": {
+      "seconds": 7.1667346938774985,
+      "same_triad_all_extensions_absent_seconds": 0.8973469387755095
+    },
+    "hmm / 7(11)": {
+      "seconds": 7.1667346938774985,
+      "same_triad_all_extensions_absent_seconds": 1.9190249433106583
+    },
+    "acoustic_frame / hdim7": {
+      "seconds": 36.15346938775407,
+      "full_correct_seconds": 9.079002267573651,
+      "same_triad_all_extensions_absent_seconds": 11.284897959183674
+    },
+    "hmm / hdim7": {
+      "seconds": 36.15346938775407,
+      "full_correct_seconds": 9.334421768707443,
+      "same_triad_all_extensions_absent_seconds": 12.353015873015895
+    },
+    "acoustic_frame / sus4(b7)": {
+      "seconds": 2.1826757369614533,
+      "full_correct_seconds": 0.9752380952380957
+    },
+    "acoustic_frame / 9": {
+      "seconds": 17.955759637188194,
+      "same_triad_all_extensions_absent_seconds": 1.3699773242630395
+    },
+    "hmm / sus4(b7)": {
+      "seconds": 2.1826757369614533
+    },
+    "hmm / 9": {
+      "seconds": 17.955759637188194
+    },
+    "acoustic_frame / hdim7(b6)": {
+      "seconds": 1.277097505668935,
+      "same_triad_all_extensions_absent_seconds": 0.37151927437641713
+    },
+    "hmm / hdim7(b6)": {
+      "seconds": 1.277097505668935
+    },
+    "acoustic_frame / hdim7(11)": {
+      "seconds": 15.023310657596449,
+      "same_triad_all_extensions_absent_seconds": 2.6702947845805016
+    },
+    "hmm / hdim7(11)": {
+      "seconds": 15.023310657596449,
+      "same_triad_all_extensions_absent_seconds": 2.8328344671201844
+    },
+    "acoustic_frame / maj(#9)": {
+      "seconds": 13.111043083900265,
+      "same_triad_all_extensions_absent_seconds": 10.417528344671185
+    },
+    "hmm / maj(#9)": {
+      "seconds": 13.111043083900265,
+      "same_triad_all_extensions_absent_seconds": 10.440748299319711
+    },
+    "acoustic_frame / min(b13)": {
+      "seconds": 4.458231292517003,
+      "same_triad_all_extensions_absent_seconds": 2.345215419501136
+    },
+    "hmm / min(b13)": {
+      "seconds": 4.458231292517003,
+      "same_triad_all_extensions_absent_seconds": 2.32199546485261
+    },
+    "acoustic_frame / maj(#11,b9)": {
+      "seconds": 1.3003174603174612
+    },
+    "hmm / maj(#11,b9)": {
+      "seconds": 1.3003174603174612
+    },
+    "acoustic_frame / maj(11)": {
+      "seconds": 7.987664399092904,
+      "same_triad_all_extensions_absent_seconds": 7.941224489795853
+    },
+    "hmm / maj(11)": {
+      "seconds": 7.987664399092904,
+      "same_triad_all_extensions_absent_seconds": 7.918004535147327
+    },
+    "acoustic_frame / min(4)": {
+      "seconds": 2.0201360544217706,
+      "same_triad_all_extensions_absent_seconds": 1.90403628117914
+    },
+    "hmm / min(4)": {
+      "seconds": 2.0201360544217706,
+      "same_triad_all_extensions_absent_seconds": 1.9272562358276661
+    },
+    "acoustic_frame / sus2(6)": {
+      "seconds": 2.4613151927437666
+    },
+    "hmm / sus2(6)": {
+      "seconds": 2.4613151927437666
+    },
+    "acoustic_frame / min(b9)": {
+      "seconds": 2.1826757369614533,
+      "same_triad_all_extensions_absent_seconds": 2.113015873015875
+    },
+    "acoustic_frame / min(#11)": {
+      "seconds": 4.378752834467119,
+      "same_triad_all_extensions_absent_seconds": 4.355532879818593
+    },
+    "hmm / min(b9)": {
+      "seconds": 2.1826757369614533,
+      "same_triad_all_extensions_absent_seconds": 2.089795918367349
+    },
+    "hmm / min(#11)": {
+      "seconds": 4.378752834467119,
+      "same_triad_all_extensions_absent_seconds": 4.355532879818593
+    },
+    "acoustic_frame / sus4(b9)": {
+      "seconds": 2.577414965986397
+    },
+    "hmm / sus4(b9)": {
+      "seconds": 2.577414965986397
+    },
+    "acoustic_frame / maj(b9)": {
+      "seconds": 5.712108843537389,
+      "same_triad_all_extensions_absent_seconds": 5.712108843537389
+    },
+    "hmm / maj(b9)": {
+      "seconds": 5.712108843537389,
+      "same_triad_all_extensions_absent_seconds": 5.712108843537389
+    },
+    "acoustic_frame / maj7(b13)": {
+      "seconds": 1.5557369614512484,
+      "same_triad_all_extensions_absent_seconds": 0.25541950113378686
+    },
+    "hmm / maj7(b13)": {
+      "seconds": 1.5557369614512484
+    },
+    "acoustic_frame / maj7(11)": {
+      "seconds": 11.099138321995461,
+      "same_triad_all_extensions_absent_seconds": 2.089795918367349
+    },
+    "hmm / maj7(11)": {
+      "seconds": 11.099138321995461,
+      "same_triad_all_extensions_absent_seconds": 3.2507936507936543
+    },
+    "acoustic_frame / maj9": {
+      "seconds": 1.3003174603174612
+    },
+    "hmm / maj9": {
+      "seconds": 1.3003174603174612
+    },
+    "acoustic_frame / 11": {
+      "seconds": 2.8328344671201844,
+      "same_triad_all_extensions_absent_seconds": 0.13931972789115646
+    },
+    "hmm / 11": {
+      "seconds": 2.8328344671201844
+    },
+    "acoustic_frame / maj7(#9)": {
+      "seconds": 2.1594557823129272
+    },
+    "acoustic_frame / min7(13)": {
+      "seconds": 2.1594557823129272
+    },
+    "hmm / maj7(#9)": {
+      "seconds": 2.1594557823129272
+    },
+    "hmm / min7(13)": {
+      "seconds": 2.1594557823129272
+    },
+    "acoustic_frame / maj7(#11)": {
+      "seconds": 3.436553287981863,
+      "same_triad_all_extensions_absent_seconds": 1.0681179138322001
+    },
+    "hmm / maj7(#11)": {
+      "seconds": 3.436553287981863,
+      "same_triad_all_extensions_absent_seconds": 1.1145578231292523
+    },
+    "acoustic_frame / min11": {
+      "seconds": 4.378752834467119,
+      "same_triad_all_extensions_absent_seconds": 0.023219954648526078
+    },
+    "hmm / min11": {
+      "seconds": 4.378752834467119
+    },
+    "acoustic_frame / aug(b7)": {
+      "seconds": 5.015510204081619
+    },
+    "hmm / aug(b7)": {
+      "seconds": 5.015510204081619
+    },
+    "acoustic_frame / aug(b7,11)": {
+      "seconds": 1.277097505668935
+    },
+    "hmm / aug(b7,11)": {
+      "seconds": 1.277097505668935
+    },
+    "acoustic_frame / maj6(2)": {
+      "seconds": 4.69043083900226,
+      "same_triad_all_extensions_absent_seconds": 2.4845351473922928
+    },
+    "acoustic_frame / min(b13,4)": {
+      "seconds": 3.1114739229024977,
+      "same_triad_all_extensions_absent_seconds": 0.7894784580498868
+    },
+    "hmm / maj6(2)": {
+      "seconds": 4.69043083900226,
+      "same_triad_all_extensions_absent_seconds": 4.133151927437644
+    },
+    "hmm / min(b13,4)": {
+      "seconds": 3.1114739229024977,
+      "same_triad_all_extensions_absent_seconds": 0.7662585034013607
+    },
+    "acoustic_frame / 7(7)": {
+      "seconds": 2.136235827664401
+    },
+    "acoustic_frame / min6": {
+      "seconds": 4.695986394557813
+    },
+    "hmm / 7(7)": {
+      "seconds": 2.136235827664401
+    },
+    "hmm / min6": {
+      "seconds": 4.695986394557813
+    },
+    "acoustic_frame / min7(7)": {
+      "seconds": 2.8096145124716583,
+      "same_triad_all_extensions_absent_seconds": 0.5340589569160996
+    },
+    "hmm / min7(7)": {
+      "seconds": 2.8096145124716583
+    }
+  },
+  "most_common_omissions": [
+    {
+      "reference": "hmm / F:maj(#11)/1",
+      "prediction": "F:maj",
+      "seconds": 14.84290249433114
+    },
+    {
+      "reference": "acoustic_frame / F:maj(#11)/1",
+      "prediction": "F:maj",
+      "seconds": 14.564263038548821
+    },
+    {
+      "reference": "hmm / C#:maj6/1",
+      "prediction": "C#:maj",
+      "seconds": 11.44743764172336
+    },
+    {
+      "reference": "acoustic_frame / C#:maj6/1",
+      "prediction": "C#:maj",
+      "seconds": 10.936598639455775
+    },
+    {
+      "reference": "hmm / A#:maj(#11)/b5",
+      "prediction": "Bb:maj",
+      "seconds": 8.893242630385439
+    },
+    {
+      "reference": "acoustic_frame / A#:maj(#11)/b5",
+      "prediction": "Bb:maj",
+      "seconds": 8.870022675736912
+    },
+    {
+      "reference": "hmm / D:maj(2)/2",
+      "prediction": "D:maj",
+      "seconds": 8.701201814058905
+    },
+    {
+      "reference": "acoustic_frame / D:maj(2)/2",
+      "prediction": "D:maj",
+      "seconds": 8.445782312925113
+    },
+    {
+      "reference": "hmm / C#:maj(#9)/b3",
+      "prediction": "C#:maj",
+      "seconds": 8.01088435374143
+    },
+    {
+      "reference": "acoustic_frame / C#:maj(#9)/b3",
+      "prediction": "C#:maj",
+      "seconds": 7.987664399092904
+    },
+    {
+      "reference": "hmm / G:hdim7/1",
+      "prediction": "G:dim",
+      "seconds": 7.709024943310596
+    },
+    {
+      "reference": "hmm / E:9/1",
+      "prediction": "E:7",
+      "seconds": 7.228140589569107
+    },
+    {
+      "reference": "acoustic_frame / E:9/1",
+      "prediction": "E:7",
+      "seconds": 6.9959410430838505
+    },
+    {
+      "reference": "hmm / C:hdim7(11)/1",
+      "prediction": "C:hdim7",
+      "seconds": 6.873106575963672
+    },
+    {
+      "reference": "acoustic_frame / C:hdim7(11)/1",
+      "prediction": "C:hdim7",
+      "seconds": 6.571247165532839
+    },
+    {
+      "reference": "acoustic_frame / G:hdim7/1",
+      "prediction": "G:dim",
+      "seconds": 6.431927437641685
+    },
+    {
+      "reference": "acoustic_frame / D#:maj(b9)/b2",
+      "prediction": "Eb:maj",
+      "seconds": 5.712108843537389
+    },
+    {
+      "reference": "hmm / D#:maj(b9)/b2",
+      "prediction": "Eb:maj",
+      "seconds": 5.712108843537389
+    },
+    {
+      "reference": "hmm / C#:min7/1",
+      "prediction": "C#:min",
+      "seconds": 5.294149659863927
+    },
+    {
+      "reference": "hmm / D#:9/1",
+      "prediction": "Eb:7",
+      "seconds": 5.22448979591835
+    },
+    {
+      "reference": "acoustic_frame / C#:min7/1",
+      "prediction": "C#:min",
+      "seconds": 5.015510204081619
+    },
+    {
+      "reference": "acoustic_frame / C:maj(11)/4",
+      "prediction": "C:maj",
+      "seconds": 4.876190476190465
+    },
+    {
+      "reference": "hmm / C:maj(11)/4",
+      "prediction": "C:maj",
+      "seconds": 4.876190476190465
+    },
+    {
+      "reference": "acoustic_frame / G:maj(2)/1",
+      "prediction": "G:maj",
+      "seconds": 4.867936507936497
+    },
+    {
+      "reference": "hmm / G:maj(2)/1",
+      "prediction": "G:maj",
+      "seconds": 4.867936507936497
+    },
+    {
+      "reference": "hmm / E:hdim7/1",
+      "prediction": "E:dim",
+      "seconds": 4.643990929705208
+    },
+    {
+      "reference": "hmm / E:maj7/1",
+      "prediction": "E:maj",
+      "seconds": 4.551111111111106
+    },
+    {
+      "reference": "acoustic_frame / E:maj7/1",
+      "prediction": "E:maj",
+      "seconds": 4.4350113378684775
+    },
+    {
+      "reference": "acoustic_frame / A#:min(#11)/b5",
+      "prediction": "Bb:min",
+      "seconds": 4.355532879818593
+    },
+    {
+      "reference": "hmm / A#:min(#11)/b5",
+      "prediction": "Bb:min",
+      "seconds": 4.355532879818593
+    },
+    {
+      "reference": "acoustic_frame / E:hdim7/1",
+      "prediction": "E:dim",
+      "seconds": 4.272471655328798
+    },
+    {
+      "reference": "acoustic_frame / D#:9/1",
+      "prediction": "Eb:7",
+      "seconds": 4.133151927437644
+    },
+    {
+      "reference": "acoustic_frame / G:maj6/1",
+      "prediction": "G:maj",
+      "seconds": 4.0170521541950155
+    },
+    {
+      "reference": "hmm / G:maj6/1",
+      "prediction": "G:maj",
+      "seconds": 3.99383219954649
+    },
+    {
+      "reference": "acoustic_frame / A:maj(2)/1",
+      "prediction": "A:maj",
+      "seconds": 3.7616326530612287
+    },
+    {
+      "reference": "hmm / A:maj(2)/1",
+      "prediction": "A:maj",
+      "seconds": 3.7616326530612287
+    },
+    {
+      "reference": "acoustic_frame / D:maj6/1",
+      "prediction": "D:maj",
+      "seconds": 3.343673469387759
+    },
+    {
+      "reference": "acoustic_frame / E:7/1",
+      "prediction": "E:maj",
+      "seconds": 3.3204535147392327
+    },
+    {
+      "reference": "hmm / A#:min7/1",
+      "prediction": "Bb:min",
+      "seconds": 3.204353741496602
+    },
+    {
+      "reference": "acoustic_frame / A#:min7/1",
+      "prediction": "Bb:min",
+      "seconds": 3.134693877551024
+    }
+  ],
+  "limitations": [
+    "dataset references, not independently verified user audio",
+    "upstream pretraining overlap unknown",
+    "complex subset requires representable seventh/ninth/eleventh/thirteenth/sixth component",
+    "overall strict structure treats unrepresentable reference labels as incorrect; subset excludes them",
+    "sampled clean guitar does not establish real concert accuracy"
+  ],
+  "production_model_changed": false
+}

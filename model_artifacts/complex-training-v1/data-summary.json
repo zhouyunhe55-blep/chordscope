@@ -1,0 +1,15 @@
+{
+  "families": 21,
+  "generated_arrangements": 2520,
+  "audio_views": 5040,
+  "split_counts": {
+    "train": 2016,
+    "val": 252,
+    "test": 252
+  },
+  "ambiguous_events": 600,
+  "manifest_sha256": "fad8bcfdd5d4d8b15c2f032fd7c09b6ce29af74490a1a8cdf3f4679d39ef3d17",
+  "weights_changed": false,
+  "not_independent_real_songs": true,
+  "source_report_sha256": "28fb04404d9cc4ad2283b5e2121ca490c483482a17802a9d9ccd22e081f984f9"
+}

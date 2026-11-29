@@ -1,0 +1,15 @@
+{
+  "events": 5040,
+  "ambiguous_events": 600,
+  "arrangements": 2520,
+  "unique_note_only_normalized_fingerprints": 2520,
+  "repeated_or_transposed_note_sequences": 0,
+  "candidate_pitch_sets_and_basses_match": true,
+  "held_out_programs_disjoint": true,
+  "all_cache_sha256_verified": true,
+  "not_independent_real_songs": true,
+  "manual_concert_gold_created": false,
+  "all_generated_candidate_labels_within_native_output_heads": true,
+  "alias_catalog_scope": "declared21 families only, not every theoretical chord interpretation",
+  "source_report_sha256": "5f9e0d767906a2025fb1c139ef6a0e7e3a29047b84b8f684846bf9af04c98edd"
+}

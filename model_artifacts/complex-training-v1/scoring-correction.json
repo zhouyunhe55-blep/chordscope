@@ -1,0 +1,12 @@
+{
+  "revision": "v2 actual output-head representability",
+  "reason": "parser-readable power/single-note structures outside the six head ranges were incorrectly included in supported reference subset",
+  "previous_guitar_report_sha256": "00581434a933997b271ed5f2a38285e2194980be0a0fa8b6f40fa0900ed3866e",
+  "corrected_guitar_report_sha256": "722cbdcbfb86ef3030af854e9b2facce8f8a5669828732ec85db6895313d2f2b",
+  "selected_checkpoint_hashes_identical": true,
+  "matched_complex_seconds_unchanged": true,
+  "retraining_performed_for_correction": false,
+  "production_complex_seconds_before": 681.8705895694626,
+  "production_complex_seconds_after": 643.0573922905295,
+  "synthetic_candidates_all_in_head_ranges": true
+}

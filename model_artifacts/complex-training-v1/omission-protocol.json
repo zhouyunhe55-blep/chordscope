@@ -1,0 +1,10 @@
+{
+  "cases": 228,
+  "source_manifest_sha256": "fad8bcfdd5d4d8b15c2f032fd7c09b6ce29af74490a1a8cdf3f4679d39ef3d17",
+  "used_for_training": false,
+  "only_held_out_arrangements": true,
+  "ambiguity": "intended harmony is not unique audio truth; exact observed simple alternatives accepted",
+  "unavailable_cases": "families without a perfect fifth are excluded",
+  "production_changed": false,
+  "source_report_sha256": "649fc43b677f6e8f6989233bb5ef95516309f2875eead2a5ba3b9f2956b08ae8"
+}
