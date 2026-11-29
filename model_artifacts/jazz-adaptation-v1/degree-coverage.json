@@ -1,0 +1,17 @@
+{
+  "summary": {
+    "JAAH": {
+      "explicit_eleventh_seconds": 302.0700000000001,
+      "explicit_ninth_seconds": 1693.6900000000028,
+      "explicit_sixth_seconds": 1953.3139999999894,
+      "explicit_thirteenth_seconds": 316.05999999999943
+    },
+    "JSIR": {
+      "explicit_ninth_seconds": 3203.848999999997,
+      "explicit_sixth_seconds": 3235.0089999999996,
+      "explicit_eleventh_seconds": 4.019999999999968
+    }
+  },
+  "scope": "original annotations/JSIR valid regions before boundary exclusion; not acoustic tone-duration truth",
+  "frozen_training_data_changed": false
+}

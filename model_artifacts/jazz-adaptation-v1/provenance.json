@@ -1,0 +1,20 @@
+{
+  "sources": [
+    "https://github.com/MTG/JAAH",
+    "https://github.com/MALerLab/JSIR"
+  ],
+  "authors": "JAAH and JSIR authors; source revisions in annotation-audit.json",
+  "exported": "own aggregate experiment results, source identifiers and checksums only",
+  "not_exported": [
+    "author NNLS feature arrays",
+    "source interval annotations",
+    "audio",
+    "checkpoint binaries"
+  ],
+  "source_report_sha256": {
+    "feature-test.json": "aa0ea90000e730d09a3ad6c01ccc5ab4d2b7cd0d98633d04b9eb85ffa1caa252",
+    "training-protocol.json": "bd71cbd0ec3bdfc130f07acaa1c09b135ea51cc2e42469cf851b8f313fdfa9dc",
+    "feature-summary.json": "2f2e755bf3283e257a41caef67f15640b385953fc609954ab3a59d643a624e66"
+  },
+  "interpretation": "No physical extension precision, end-to-end accuracy or production gain established"
+}

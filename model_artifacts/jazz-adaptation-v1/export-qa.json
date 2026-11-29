@@ -1,0 +1,15 @@
+{
+  "recordings": 112,
+  "frames": 523939,
+  "tune_groups": 106,
+  "title_split_conflicts": 0,
+  "additional_conservative_alias_conflicts": {},
+  "semantic_work_identity_exhaustively_verified": false,
+  "feature_and_weight_hashes_verified": true,
+  "finite_features_and_selected_weights": true,
+  "selected_root_checkpoints": 3,
+  "selected_extension_checkpoints": 9,
+  "total_optimizer_steps": 8640,
+  "production_promoted": false,
+  "not_ChordFormer_finetuning": true
+}

@@ -1,0 +1,16 @@
+{
+  "source": "JAAH author-released NNLS chroma, not downloaded/reconstructed audio",
+  "feature_schema": "four12-bin context profiles + log-energy49",
+  "context_seconds": [
+    0.35,
+    1.2
+  ],
+  "chroma_order": "unchanged author column order; root classifier learns association, no unverified C/A relabeling",
+  "chord_boundary_exclusion_seconds": 0.15,
+  "split": "normalized-title hash from annotation audit, not adjusted for scores",
+  "unknown_extensions": "unwritten is unknown; 11/13 shorthand does not establish all lower tones as audible",
+  "known_extension_negatives": "annotated N only; no verified absence negatives inside harmonic music",
+  "purpose": "feature-only diagnostic; NOT ChordFormer fine-tuning or a production jazz engine",
+  "source_annotation_audit_sha256": "042d0b60cd40543d2943aeea7321c883207c8bf262679a6ed5a116d9b92a6a98",
+  "production_model_changed": false
+}

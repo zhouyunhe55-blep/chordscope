@@ -1,0 +1,50 @@
+{
+  "recordings": 112,
+  "tune_groups": 106,
+  "excluded": [
+    {
+      "id": "blue_7",
+      "reason": "author MBID-to-feature table does not confirm this file"
+    }
+  ],
+  "per_split": {
+    "train": {
+      "recordings": 80,
+      "tunes": 74,
+      "labeled_seconds": 13580.469467163086,
+      "positive_seconds": {
+        "seventh": 8198.362525939941,
+        "ninth": 989.6809325218201,
+        "eleventh": 124.9233627319336,
+        "sixth_thirteenth": 1251.276966392994
+      }
+    },
+    "val": {
+      "recordings": 12,
+      "tunes": 12,
+      "labeled_seconds": 2200.55509185791,
+      "positive_seconds": {
+        "seventh": 1487.3774108886719,
+        "ninth": 161.37870407104492,
+        "eleventh": 66.17687153816223,
+        "sixth_thirteenth": 215.34186100959778
+      }
+    },
+    "test": {
+      "recordings": 20,
+      "tunes": 20,
+      "labeled_seconds": 3076.6440658569336,
+      "positive_seconds": {
+        "seventh": 1868.9277572631836,
+        "ninth": 175.49642539024353,
+        "eleventh": 55.542131423950195,
+        "sixth_thirteenth": 279.7075865268707
+      }
+    }
+  },
+  "manifest_sha256": "2c4c2a92f58619ffd2c72d1b625c147713dd6c8108f826e2c443e860fb4f2d32",
+  "real_author_extracted_jazz_features": true,
+  "raw_audio_available": false,
+  "negative_harmonic_examples_verified": false,
+  "not_a_ChordFormer_checkpoint": true
+}

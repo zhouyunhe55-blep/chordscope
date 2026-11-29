@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    20261129,
+    20261130,
+    20261131
+  ],
+  "methods": [
+    "closed_flat",
+    "partial_flat",
+    "partial_root"
+  ],
+  "manifest_sha256": "2c4c2a92f58619ffd2c72d1b625c147713dd6c8108f826e2c443e860fb4f2d32",
+  "root_epochs": 6,
+  "extension_epochs": 6,
+  "steps_per_epoch": 120,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "roots": "estimated13-way root/N posterior, never gold root supplied to extension inference",
+  "root_auxiliary_quality_weight": 0.25,
+  "root_frozen_for_extensions": true,
+  "source": "author-extracted real JAAH NNLS chroma49-d context features",
+  "selection": "validation CE; roots rootCE+0.25qualityCE, extensions common partial-label CE; epoch0 eligible",
+  "extension_batch": "256 uniform frames +128 explicit-positive focus component +128 annotated N frames",
+  "unverified_absence_inside_harmonic_music_not_used_as_negative": true,
+  "closed_control": "baseline intentionally treats unspecified symbol components as zero; not adopted as acoustic truth",
+  "condition": "probability-weighted circularly shifted12-bin profiles, column-origin offset learned; absolute hidden retained",
+  "test_features_loaded_for_selection": false,
+  "model_type": "NNLS-feature diagnostic, NOT ChordFormer fine-tuning",
+  "production_model_changed": false
+}
