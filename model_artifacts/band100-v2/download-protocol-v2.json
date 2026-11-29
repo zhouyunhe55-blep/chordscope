@@ -1,0 +1,13 @@
+{
+  "source": "https://zenodo.org/records/4599666",
+  "mirror": "https://huggingface.co/datasets/J1mmymm/MIMuT_Data_v2",
+  "revision": "v2 composition-fingerprint deduplication",
+  "license_original": "CC BY 4.0",
+  "selection": "first80 distinct train,10 validation,10 test; evaluation retained before removing training duplicates",
+  "download": "mixture FLAC, metadata, all_src MIDI and per-rendered-stem MIDI; stem audio inventory only",
+  "verification": "LFS SHA256 or Git blob SHA1 from pinned mirror tree; local SHA256 for all files",
+  "official_archive_md5_verified": false,
+  "training_started": false,
+  "selection_sha256": "99c1ad4891249fd6d34528edd66e175d68d1454cba55cc6c3265ce93163392fd",
+  "original_candidate_selection_sha256": "b2d928fcb90b39bd5c488a93a2c4a2abbe2fc4c16d4e93bd31f0a2508fda392f"
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "path": "data/Slakh2100_redux/train/Track00021",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00022",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00023",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00024",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00025",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00026",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00027",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00028",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00029",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00030",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00031",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00032",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00033",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00034",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00035",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00036",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00037",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00038",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00039",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00040",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00041",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00042",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00043",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00044",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00045",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00046",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00047",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00048",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00050",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00051",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00052",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00053",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00054",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00055",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00056",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00057",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00058",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00059",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00060",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00061",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00062",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00063",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00064",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00065",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00066",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00067",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00068",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00069",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00070",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00071",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00072",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00073",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00074",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00075",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00076",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00078",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00079",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00080",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00081",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00082",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00083",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00085",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00086",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00087",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00089",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00090",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00091",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00092",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00093",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00094",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00095",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00096",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00097",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00098",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00099",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00101",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00102",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00103",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00104",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/train/Track00105",
+    "split": "train"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01501",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01502",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01503",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01504",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01505",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01507",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01508",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01509",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01510",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/validation/Track01511",
+    "split": "val"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01876",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01877",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01878",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01880",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01881",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01882",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01883",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01884",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01886",
+    "split": "test"
+  },
+  {
+    "path": "data/Slakh2100_redux/test/Track01887",
+    "split": "test"
+  }
+]

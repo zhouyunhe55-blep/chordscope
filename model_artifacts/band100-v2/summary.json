@@ -1,0 +1,43 @@
+{
+  "compositions": 100,
+  "unique_uuids": 100,
+  "unique_normalized_note_fingerprints": 100,
+  "previous_babyslakh_overlap": 0,
+  "counts": {
+    "train": 80,
+    "val": 10,
+    "test": 10
+  },
+  "seconds": 17864.64798185941,
+  "pitch_supervised_seconds": 8423.814240362812,
+  "strict_chord_supervised_seconds": 3008.1915646258503,
+  "strict_chord_events": 3184,
+  "compositions_with_distorted_guitar": 43,
+  "cache_bytes": 660923919,
+  "per_split": {
+    "train": {
+      "compositions": 80,
+      "seconds": 14264.64798185941,
+      "pitch_seconds": 6614.050975056689,
+      "chord_seconds": 2401.6399092970523
+    },
+    "val": {
+      "compositions": 10,
+      "seconds": 1800.0,
+      "pitch_seconds": 793.2633106575963,
+      "chord_seconds": 294.33614512471655
+    },
+    "test": {
+      "compositions": 10,
+      "seconds": 1800.0,
+      "pitch_seconds": 1016.4999546485261,
+      "chord_seconds": 312.2155102040816
+    }
+  },
+  "human_verified_chord_events": 0,
+  "training_started": false,
+  "production_model_changed": false,
+  "upstream_chordformer_pretraining_overlap": "unknown",
+  "manifest_sha256": "19ca363c8468d623aec1fbb332987fc2b90ba53464ff7ef59d695a420b8cec26",
+  "source_report_sha256": "bba082c78f7f38fcd2aa1901fbf714b658ac34562c9691db78521330bd3b07e1"
+}

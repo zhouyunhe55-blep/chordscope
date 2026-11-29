@@ -1,0 +1,17 @@
+{
+  "schema": "slakh100-native-cqt-rendered-midi-pitch-v1",
+  "source_protocol_sha256": "e62d1382cbf6af485457705f4da90e7c0977005b5390e410034722a33cad3729",
+  "selection_sha256": "99c1ad4891249fd6d34528edd66e175d68d1454cba55cc6c3265ce93163392fd",
+  "target_compositions": 100,
+  "max_seconds_each": 180,
+  "preserve_official_splits": true,
+  "source_kind": "sampled synthesized instrumental mixtures; not live concerts or real vocals",
+  "pitch_supervision": "union of active pitches of actually rendered harmonic stems; CC64 supported",
+  "pitch_unknown": "active bent notes or within30ms of any harmonic MIDI on/off event",
+  "chord_supervision": "strict unique complete pitch-set templates only, rest X; no prediction-filled labels",
+  "no_chord_note": "pitch silence is auxiliary note absence, not certified N chord",
+  "exact_chord_labels_human_reviewed": 0,
+  "training_started": false,
+  "production_model_changed": false,
+  "source_report_sha256": "b962dcfdb1986434502ef0a4df92065f751fe95f2746bf779ee3ce5678ead8d0"
+}

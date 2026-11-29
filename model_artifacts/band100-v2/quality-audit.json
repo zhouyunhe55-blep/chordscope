@@ -1,0 +1,119 @@
+{
+  "compositions_verified": 100,
+  "all_downloaded_hashes_rechecked": true,
+  "independent_mirdata_index_url": "https://zenodo.org/records/14009687/files/slakh_index_2100-redux.json?download=1",
+  "independent_index_md5": "7eaefceadb16f1d3621b5dce4b7867c3",
+  "independent_original_file_md5_matches": 1360,
+  "independent_source_mismatches": 0,
+  "all_cache_hashes_shapes_ranges_and_duration_weights_verified": true,
+  "per_split": {
+    "train": {
+      "audio_seconds": 14264.64575958252,
+      "pitch_active_seconds": 6066.793961524963,
+      "pitch_silence_seconds": 547.2573568820953,
+      "pitch_unknown_seconds": 7650.597238540649,
+      "chord_seconds": 2401.64003264904,
+      "all_six_chord_heads_seconds": 2401.64003264904
+    },
+    "val": {
+      "audio_seconds": 1799.9996948242188,
+      "pitch_active_seconds": 753.7197227478027,
+      "pitch_silence_seconds": 39.543585538864136,
+      "pitch_unknown_seconds": 1006.7367286682129,
+      "chord_seconds": 294.3361748456955,
+      "all_six_chord_heads_seconds": 294.3361748456955
+    },
+    "test": {
+      "audio_seconds": 1799.9996948242188,
+      "pitch_active_seconds": 964.9748764038086,
+      "pitch_silence_seconds": 51.52508306503296,
+      "pitch_unknown_seconds": 783.5000686645508,
+      "chord_seconds": 312.21550941467285,
+      "all_six_chord_heads_seconds": 312.21550941467285
+    }
+  },
+  "strict_chord_quality_seconds": {
+    "maj": 2059.049999999986,
+    "maj7": 157.84999999999894,
+    "min": 498.89999999999657,
+    "maj9": 116.9999999999993,
+    "7": 96.54999999999929,
+    "min9": 44.49999999999959,
+    "dim": 18.099999999999877,
+    "minmaj7": 0.30000000000000426,
+    "9": 15.599999999999888
+  },
+  "source_midi_meta_warnings": [
+    {
+      "recording": "Track00046",
+      "file": "all_src.mid",
+      "events": {
+        "time_signature": 13,
+        "set_tempo": 13
+      }
+    },
+    {
+      "recording": "Track00074",
+      "file": "all_src.mid",
+      "events": {
+        "key_signature": 11
+      }
+    },
+    {
+      "recording": "Track01887",
+      "file": "all_src.mid",
+      "events": {
+        "key_signature": 10
+      }
+    }
+  ],
+  "rendered_stem_nonzero_track_tempo_files": 0,
+  "timing_note": "source all_src warnings are recorded; labels use individually rendered stem MIDI; no per-track acoustic alignment measurement",
+  "loader_smoke": [
+    {
+      "split": "train",
+      "recording": "Track00021",
+      "frames": 320,
+      "pitch_valid_frames": 105,
+      "chord_valid_frames": 75
+    },
+    {
+      "split": "train",
+      "recording": "Track00105",
+      "frames": 320,
+      "pitch_valid_frames": 211,
+      "chord_valid_frames": 133
+    },
+    {
+      "split": "val",
+      "recording": "Track01501",
+      "frames": 320,
+      "pitch_valid_frames": 204,
+      "chord_valid_frames": 1
+    },
+    {
+      "split": "val",
+      "recording": "Track01511",
+      "frames": 320,
+      "pitch_valid_frames": 94,
+      "chord_valid_frames": 0
+    },
+    {
+      "split": "test",
+      "recording": "Track01876",
+      "frames": 320,
+      "pitch_valid_frames": 300,
+      "chord_valid_frames": 0
+    },
+    {
+      "split": "test",
+      "recording": "Track01887",
+      "frames": 320,
+      "pitch_valid_frames": 203,
+      "chord_valid_frames": 126
+    }
+  ],
+  "optimizer_steps": 0,
+  "production_model_changed": false,
+  "source_report_sha256": "e65cfd720b4ce25cd5b59d0c52b1ae496849e15a69612b60164f67c6577014ea"
+}

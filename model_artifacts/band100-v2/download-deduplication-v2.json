@@ -1,0 +1,37 @@
+{
+  "initial_candidates": 100,
+  "final_compositions": 100,
+  "excluded": [
+    {
+      "path": "data/Slakh2100_redux/train/Track00084",
+      "split": "train",
+      "reason": "duplicate_composition",
+      "retained_paths": [
+        "data/Slakh2100_redux/test/Track01887"
+      ]
+    },
+    {
+      "path": "data/Slakh2100_redux/train/Track00088",
+      "split": "train",
+      "reason": "duplicate_composition",
+      "retained_paths": [
+        "data/Slakh2100_redux/validation/Track01509"
+      ]
+    },
+    {
+      "path": "data/Slakh2100_redux/train/Track00100",
+      "split": "train",
+      "reason": "duplicate_composition",
+      "retained_paths": [
+        "data/Slakh2100_redux/train/Track00029"
+      ]
+    }
+  ],
+  "identity_checks": [
+    "UUID",
+    "all_src MIDI SHA256",
+    "normalized harmonic note fingerprint ignoring global transpose and leading silence"
+  ],
+  "preserved_evaluation_before_training": true,
+  "composition_relatedness_not_exhaustively_guaranteed": true
+}
