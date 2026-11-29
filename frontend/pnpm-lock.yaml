@@ -14,6 +14,9 @@ importers:
       '@vexflow-fonts/bravura':
         specifier: ^1.0.2
         version: 1.0.2
+      abcjs:
+        specifier: 6.6.3
+        version: 6.6.3
       next:
         specifier: ^16.0.0
         version: 16.4.3(@types/node@22.20.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -282,6 +285,9 @@ packages:
   '@vexflow-fonts/bravura@1.0.2':
     resolution: {integrity: sha512-n3KC5hpv1CEoZCbMJ43WeUq71cIIycOUlWe2RU5OOIIKrQ9V8n0KV8v/oX/MDHokTXvUyTo4vJ2dsoMyMBeg4w==}
 
+  abcjs@6.6.3:
+    resolution: {integrity: sha512-BerGJCY8+pvJV1+VxZn1Y/VNcuSAk8BysCbBICY0W8fgE5g4W6sA/zB5pKxcgqzY5/gObh8ugl++4ZoaTqUCkw==}
+
   baseline-browser-mapping@2.11.34:
     resolution: {integrity: sha512-Aqr8mA1kIvyJ3UY5YAY7ib8LSo1DmDMbMnVqGPtsKW1LxaFQFwn9Eb3yvq2fUKJsRvaXjnAV7R5osqETapzNiA==}
     engines: {node: '>=6.0.0'}
@@ -549,6 +555,8 @@ snapshots:
   '@vexflow-fonts/academico@1.0.1': {}
 
   '@vexflow-fonts/bravura@1.0.2': {}
+
+  abcjs@6.6.3: {}
 
   baseline-browser-mapping@2.11.34: {}
 

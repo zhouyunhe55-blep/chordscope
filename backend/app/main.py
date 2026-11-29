@@ -268,3 +268,6 @@ register(app)
 
 from .rhythm import register as register_rhythm
 register_rhythm(app)
+
+from .lead_sheet import register as register_lead_sheet
+register_lead_sheet(app)
